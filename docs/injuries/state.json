@@ -12205,6 +12205,224 @@
     "summary_en": "Barcelona disclosed details of Alejandro Balde's injury and his status for the Deportivo match.",
     "extractor": "claude"
    }
+  },
+  "title:psgfacelorientwithoutinjurednunomendes": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Nuno Mendes",
+    "club": "PSG",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "PSG will play Lorient without the injured Nuno Mendes.",
+    "extractor": "claude"
+   }
+  },
+  "title:hamzaabdelkarimhitbyfreshinjurysetbackatbarcelona": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Hamza Abdelkarim",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Hamza Abdelkarim has suffered another injury setback at Barcelona.",
+    "extractor": "claude"
+   }
+  },
+  "bobb:groin": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "title": "Huge blow for Fulham! Oscar Bobb set to miss festive period with groin injury as former Man City winger faces up to 12 games out"
+  },
+  "title:hugeblowforfulhamoscarbobbsettomissfestiveperiodwithgroininjuryasforme": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Oscar Bobb",
+    "club": "Fulham",
+    "league": "Premier League",
+    "body_part": "groin",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Oscar Bobb faces up to 12 games out for Fulham with a groin injury over the festive period.",
+    "extractor": "claude"
+   }
+  },
+  "title:anotherbarcelonastarruledoutofatlticoclash": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An unnamed Barcelona player will miss the Atlético match.",
+    "extractor": "claude"
+   }
+  },
+  "title:psgfacelorientasnunomendesmissesligue1clash": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Nuno Mendes",
+    "club": "PSG",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Nuno Mendes misses PSG's league match against Lorient.",
+    "extractor": "claude"
+   }
+  },
+  "title:psgfacelorientwithoutinjurednunomendesatparcdesprinces": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Nuno Mendes",
+    "club": "PSG",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "PSG host Lorient without the injured Nuno Mendes.",
+    "extractor": "claude"
+   }
+  },
+  "martinez:unknown": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "title": "Blow for Inter ahead of Genoa clash: Martínez out… | Yalla Shoot"
+  },
+  "title:blowforinteraheadofgenoaclashmartnezoutyallashoot": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Lautaro Martinez",
+    "club": "Inter",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Inter will be without Martínez against Genoa.",
+    "extractor": "claude"
+   }
+  },
+  "title:monacostrikerparisbrunnerruledouttofacelyonandpossiblyforseveralweeks": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Paris Brunner",
+    "club": "Monaco",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": "several weeks",
+    "summary_en": "Paris Brunner will miss Monaco's Lyon match and possibly several weeks.",
+    "extractor": "claude"
+   }
+  },
+  "title:bayernmunichnewsandrumoursdetailsemergeaboutjamalmusialaslatestinjury": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Details emerged about Musiala's latest injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:fulhamplayerexpectedtomissfestiveperiodwithgroininjury": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": null,
+    "club": "Fulham",
+    "league": "Premier League",
+    "body_part": "groin",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An unnamed Fulham player is expected to miss the festive period with a groin injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:bayerns23yearoldmidfieldersidelinedagainwithhamstringinjury": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": null,
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A 23-year-old Bayern midfielder is out again with a hamstring injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:interconfirmsalessandrobastonisinjurydefendertobeoutfor20daysdukagjini": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Alessandro Bastoni",
+    "club": "Inter",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "20 days",
+    "summary_en": "Inter confirmed Bastoni will be out for about 20 days.",
+    "extractor": "claude"
+   }
+  },
+  "title:srlothinjurycomplicatesjuventusjanuarystrikersearchsaysfabrizioromano": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Alexander Sørloth",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Sørloth's injury affects Juventus's striker search.",
+    "extractor": "claude"
+   }
+  },
+  "title:jamalmusialasustainsmuscularinjury": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bayern announced Musiala has a muscle injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:dortmundleadbayernbytwopointsaskanefacesmonthsoutinjured": {
+   "first_seen": "2026-11-28T23:28:03.259604+00:00",
+   "facts": {
+    "player": "Harry Kane",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Kane faces months out.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
