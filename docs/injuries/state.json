@@ -12973,6 +12973,254 @@
     "summary_en": "De Bruyne misses the Sassuolo trip with a muscle problem.",
     "extractor": "claude"
    }
+  },
+  "karetsas:unknown": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "title": "Dortmund boss provides update on Karetsas after new injury setback"
+  },
+  "title:dortmundbossprovidesupdateonkaretsasafternewinjurysetback": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Karetsas",
+    "club": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Dortmund's coach gave an update on Karetsas following a fresh injury setback.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonabossflickprovidesfrenkiedejonginjuryupdate": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Hansi Flick updated on Frenkie de Jong's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:justinbarcelonamidfieldertoberuledoutfortherestof2026afterinjuryvsdepo": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An unnamed Barcelona midfielder hurt against Deportivo is expected to miss the remainder of the year.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonamidfielderruledoutvsatleticomadridafterfreshinjuryblowreport": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Barcelona midfielder will reportedly miss the Atletico Madrid game with a new injury.",
+    "extractor": "claude"
+   }
+  },
+  "andrich:muscle_general": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "title": "Robert Andrich out for weeks with muscle injury at Leverkusen"
+  },
+  "title:robertandrichoutforweekswithmuscleinjuryatleverkusen": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Robert Andrich",
+    "club": "Bayer Leverkusen",
+    "league": "Bundesliga",
+    "body_part": "muscle_general",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Andrich faces several weeks out with a muscle problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:atalantaconfirmraspadorioutforleccetripasinjurylistworsens": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Giacomo Raspadori",
+    "club": "Atalanta",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Atalanta confirmed Raspadori will miss the Lecce match.",
+    "extractor": "claude"
+   }
+  },
+  "malen:foot": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "title": "Roma's Malen limps after foot injury and asks to be taken off"
+  },
+  "title:romasmalenlimpsafterfootinjuryandaskstobetakenoff": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Donyell Malen",
+    "club": "AS Roma",
+    "league": "Serie A",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Malen requested substitution after hurting his foot.",
+    "extractor": "claude"
+   }
+  },
+  "andrich:unknown": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "title": "Leverkusen dealt Robert Andrich injury blow"
+  },
+  "title:leverkusendealtrobertandrichinjuryblow": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Robert Andrich",
+    "club": "Bayer Leverkusen",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Leverkusen suffered an injury to Andrich.",
+    "extractor": "claude"
+   }
+  },
+  "title:itseemslikeitsaninjuryhansiflickoffersfrenkiedejongupdateafterbarcelon": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Flick suggested de Jong has an injury after the Deportivo win.",
+    "extractor": "claude"
+   }
+  },
+  "title:worryinginjuryupdategivenonpremierleagueclubsrecordsigning": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Premier League club's record signing received a concerning injury update.",
+    "extractor": "claude"
+   }
+  },
+  "fe:unknown": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "title": "Concern for Sunderland as Le Fee injury 'doesn't look minor'"
+  },
+  "title:concernforsunderlandaslefeeinjurydoesntlookminor": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Enzo Le Fée",
+    "club": "Sunderland",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Le Fée's injury is feared to be more than minor.",
+    "extractor": "claude"
+   }
+  },
+  "title:sunderlandstarfacingpotentialspelloutwithinjury": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": null,
+    "club": "Sunderland",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Sunderland player may face time out injured.",
+    "extractor": "claude"
+   }
+  },
+  "title:painfulblowforflickbarcelonastarforcedoffinjuredaheadofatleticoclash": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Barcelona player was forced off injured before the Atletico game.",
+    "extractor": "claude"
+   }
+  },
+  "title:frenkiedejonglimpsoutofbarcelonasclashwithdeportivo": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong limped off against Deportivo.",
+    "extractor": "claude"
+   }
+  },
+  "title:konradlaimerneedssurgeryonankleasbayernmunichinjuriesaddup": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Konrad Laimer",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "ankle",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Laimer requires ankle surgery.",
+    "extractor": "claude"
+   }
+  },
+  "camara:ankle": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "title": "Mahdi Camara doubtful for Rennes vs Toulouse with ankle injury"
+  },
+  "title:mahdicamaradoubtfulforrennesvstoulousewithankleinjury": {
+   "first_seen": "2026-11-29T23:48:33.773594+00:00",
+   "facts": {
+    "player": "Mahdi Camara",
+    "club": "Rennes",
+    "league": "Ligue 1",
+    "body_part": "ankle",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Camara is doubtful with an ankle problem.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
