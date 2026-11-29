@@ -12423,6 +12423,136 @@
     "summary_en": "Kane faces months out.",
     "extractor": "claude"
    }
+  },
+  "title:realmadridpairsettomissrealsociedadclash": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": null,
+    "club": "Real Madrid",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Two Real Madrid players will miss the Real Sociedad match following events in the loss to Alavés.",
+    "extractor": "claude"
+   }
+  },
+  "bernal:unknown": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "title": "Another Barcelona star ruled out of Atlético clash"
+  },
+  "title:twomoreinjuryconcernsbayernmunichsworriesgrowafterdrawwithhsv": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": null,
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bayern may have two new injury concerns after drawing with Hamburg.",
+    "extractor": "claude"
+   }
+  },
+  "title:hamzaabdelkarimsuffersfreshinjurysetbackaheadofbarcelonavsdeportivolac": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": "Hamza Abdelkarim",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Hamza Abdelkarim has suffered a new injury setback before the Deportivo game.",
+    "extractor": "claude"
+   }
+  },
+  "title:redcarddrawandtwoinjuriesbayernmunichleavehamburgwithfreshwounds": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": null,
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bayern picked up two injuries and a red card in a draw at Hamburg.",
+    "extractor": "claude"
+   }
+  },
+  "title:ahumantragedywejustwanttheboytohavesomepeacemaxeberlsemotionalresponse": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Max Eberl reacted emotionally to Jamal Musiala's latest injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:eberlcallsmusialainjuryahumantragedyasbayernstarfacesweeksout": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Jamal Musiala faces several weeks out with a new injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:eplawoniyiruledoutofleedsclashaslampardrevealsinjuryworries": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": "Taiwo Awoniyi",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Awoniyi will miss the Leeds match through injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:hugeblowforarsenaldavidrayamissestrainingasdoubtsgrowoverhisfitnessfor": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": "David Raya",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "David Raya missed training and is doubtful for the City game.",
+    "extractor": "claude"
+   }
+  },
+  "title:milanunconcernedbyramosinjurystrongchancehestartsagainstcagliariasamor": {
+   "first_seen": "2026-11-29T06:13:51.309370+00:00",
+   "facts": {
+    "player": "Ramos",
+    "club": "AC Milan",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Milan are not worried about Ramos's injury and he may start against Cagliari.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",

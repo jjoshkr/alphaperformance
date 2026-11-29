@@ -1,4 +1,4 @@
-# 부상 뉴스 & 재활 콘텐츠 초안 — 2026-11-29 08:28 (KST)
+# 부상 뉴스 & 재활 콘텐츠 초안 — 2026-11-29 15:13 (KST)
 
 > 자동 생성. 뉴스는 출처 링크로만 참조. 재활 단계·운동은 일반적인 진행 예시이며 **게시 전 원우 님 검토 필수**. 의료 조언 아님.
 
@@ -6,131 +6,66 @@
 
 | 신규 | 리그 | 선수 · 클럽 | 부위 | 정도 | 헤드라인 | 추출 |
 |---|---|---|---|---|---|---|
+|  | Bundesliga | Jamal Musiala · Bayern Munich | - | 미상 | [Job ain’t got nothin’ on Bayern Munich: Jamal Musiala’s latest injury compounds a growing crisis](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSnpOUTlhbHpwbDZFM1QtMmpZT29ZaVlmTHRYNDdtb0lBN0k0VzhHVkZ0V0hkY3VyUFp1MkljRWg0bzVOVnVtaExSMmVVN1NXN0FnVDZURk40cjFPWkM5N2lQNTFOVlZhM1BMR0IwdERHaXYyOVhma1BleW1uOXVnc24zWDJtVVVQMlR6MldEa0x6Mzc1NkpobnEzdk9ta3FraEFLOWF4LVEyYURQQWVkbk1QdzhmNmlaNEdPWW9tWTBlRnRTbkZNLUVQVzV6TXFUR3IyZ0VqMU1kNWljcjZGQUJ6RG1FWmlZYnZMbGFyX3JpSnhv?oc=5) (Bavarian Football Works) | claude |
+|  | Premier League | Fulham | 사타구니 / 내전근 | 중간 (2~8주) | [Fulham player expected to miss festive period with groin injury](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYUt2UDlpM20yamE4V01hSU9LVmpHTnctUVhIWWptazRFWTNOM2tfRnZKQWh2aUppZVRrX045UjBvSlEzRU4zR0MyLTJfNE9XZzE2dmJkWDRJbWFERVFNM3VNak9uc282M1BqdUtFU1N0SHZlSWlXZklDeGwzQnczMUxlYnQ2c2JoOUpGdTFtRkp2NHR5S2xPNHF2QUswXzZYaklkZWVSUTlZaWdXU0FHT1dYVTdnWHpJTktWMjVUNGlmb1VCMlFycVE1N2VoYjZzNWp5QVBoVjVFYmZBYzFOamNxRXFNcUI2Z3piejNLTGs3S0dZckY4ZG9pdw?oc=5) (TribalFootball) | claude |
+|  | Premier League | David Raya · Arsenal | - | 미상 | [New David Raya injury update ‘emerges’ as Arsenal prepare for Man City clash](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2ZiRWdrVzJWdHpDcnVERWdrNVhoNGoyMWE0UFZYVGYySFF5dXRDVUY2MTdLMmZBXy0yazRHM0RJZGxLMUEzUUhPekQwRXo1MmpIcFIwaFdnQUhHWk1HQ3p3NTJ1N2tmdHNpXzdNeFBkQm83ZHdqQ1VybFd0M1VZcVh0bnl1amJaNjZNb3F6WHVKdmFCcmV6amZiREpiRHJrZXc?oc=5) (London Evening Standard) | claude |
+| 🆕 | La Liga | Real Madrid | - | 미상 | [Real Madrid pair set to miss Real Sociedad clash](https://getfootballnewsspain.com/real-madrid-pair-set-to-miss-real-sociedad-clash/) (Get Spanish Football News) | claude |
 |  | Ligue 1 | Nuno Mendes · PSG | - | 미상 | [PSG Face Lorient Without Injured Nuno Mendes](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MYUx1cWtqSUczN3dDN0Z5eHhTNkNMRTV1RmFWNlo1UFdWcm02bGhGZkRJTlZxQ24zWDJuOE16SHN6WTlwVG8tU1Q5d0RyMV9hYmN0Q20tS29SVUJ1V0F3bWJGcnBpU09tTWhQLUNhY3c?oc=5) (www.suaralandak.co.id) | claude |
 |  | La Liga | Hamza Abdelkarim · Barcelona | - | 미상 | [Hamza Abdelkarim hit by fresh injury setback at Barcelona](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHdFQzdBZ2lYMnZrVEtqN1R1Q1pBV19EWnNqNWRUYVRLeXQ5WUNrUkN5VXFvc2RZNTlKUkxWQ3hjVWZzRDRVSk0xRGdOX1ZDekZRRjdTUE1jeU1MRzV3RDM1UU1lMVl6MldfVHVOeEFKVEg4amlnRDY5V3F3SEI1dk9ZbXhvU3A0azZfNzc2U1M3bzA?oc=5) (Yahoo Sports) | claude |
-| 🆕 | Premier League | Oscar Bobb · Fulham | 사타구니 / 내전근 | 중간 (2~8주) | [Huge blow for Fulham! Oscar Bobb set to miss festive period with groin injury as former Man City winger faces up to 12 games out](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaVhWRDktRy1iZENiOThvQnRwQlNFWlloUVRkT1ZKcm5IMl9CUjNBWENPRDFReWNaLW1nbU5YVWlqTXZ3SFZobmVNT2QxaU14cG9YSkp5ZG5zaFU3MHQxU285YXlmUE81R3hCWldZd3M1MWQxRDF1S2lGemprWVdEYldjRC0wa05rZ2tBN2pmV21Hd1ZwREh1V0kyZFNOVm1SRWRKX21ZUExvVHlpVHJMdlE2OXdVNDluelI1aG12SGVvNkNZRGtZcXJBYVVyNV80UldxTzFxcThYeXgy?oc=5) (Goal.com) | claude |
-| 🆕 | La Liga | Barcelona | - | 미상 | [Another Barcelona star ruled out of Atlético clash](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVVNHNHMtQkZIYnYxTDFvdWE3dWJjUWNxdjdtV1BncElEa19xaEhMcTVyM28yVmNaYzhzU093S1BCRTI5MHZKdFdmSnVQOW44NzNpMUZIbnlIcV9WanRRMXRDZTBHbG9QYWNkd3p4cHp2bXgtUGVtdzVhUHBPMUhaaVJxTHI3eFk?oc=5) (Yahoo) | claude |
+|  | Premier League | Oscar Bobb · Fulham | 사타구니 / 내전근 | 중간 (2~8주) | [Huge blow for Fulham! Oscar Bobb set to miss festive period with groin injury as former Man City winger faces up to 12 games out](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQenhwYjE1SnRfUXBMNV9KMGIzdXkxOThrSFd0dWlBSUpYcDhTeWFCMDZHREJFN3hnOEN6bzhNVlBNbDJNZnphRklPM2xWSXc0dDNPa2hlS1U0bjRnUmMwb0VobHZTVmp2MXJjR1ktX2ZCTE5pdkFzZ0ZNYXFtanJpVXFXSDVtTXZFcEx1WHgzUHhzRUdlQV9Md1gwVU5ZOW44c0YxVGtEZ0xWY05sYlh3aFZVSTNhRlJnUF9HLWxienlSdUJ3cWpoNXN0OW9ZbElxSFpqdWxMbVg?oc=5) (Goal.com) | claude |
+| 🆕 | La Liga | Marc Bernal · Barcelona | - | 경미 (2주 미만) | [Another Barcelona star ruled out of Atlético clash](https://getfootballnewsspain.com/another-barcelona-star-ruled-out-of-atletico-clash/) (Get Spanish Football News) | claude |
 |  | Ligue 1 | Nuno Mendes · PSG | - | 미상 | [PSG Face Lorient as Nuno Mendes Misses Ligue 1 Clash](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FaGxjSXRKckxvbmZZLUdzaVd6YzlVUHo5RWdXUUlnVi1uczhwU2t2UFlRdS1vdEtxVUdxZUJhNUVMM0JBZXlQSUtMNVZZNXk0Yl9ZNllYeTJ1cjlMRHlSekw3azBxankzSnc?oc=5) (cwibc.co.id) | claude |
 |  | Ligue 1 | Nuno Mendes · PSG | - | 미상 | [PSG Face Lorient Without Injured Nuno Mendes at Parc des Princes](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ORHJPems4dnhSTjV0Zk95MzIxVl9JNm1JazNCVURqZVMzTlNtamFVNGx4OHlCMVdBRmJHdFg2clhvamJxWWV0U0VvRUpuX2xzdVBTNnBFV2dQckNnYTlDSHM1RmFwZ25McVE?oc=5) (Demokratis.co.id) | claude |
-| 🆕 | Serie A | Lautaro Martinez · Inter | - | 미상 | [Blow for Inter ahead of Genoa clash: Martínez out… | Yalla Shoot](https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVMzUGtDYmR5WVk0TkJZb0JrR18wZ0FZaFFjUHVxWnlmU3U5My1UMHVtY2JXcFlRc0w0Q2JpYkI4S013cTBZdHBscFVnQUNwWW1PUW9XSjVacjlzbnRNQ0xJTEZROTNFQ2o4ZzdnOU9TZVp6RXp6emY1Ulc4eGJQQ2NyZnFCUWNXWHhKWlgyczhnRHJYZ0VpZlZGQV9Wb2FvZ3I5V1FB?oc=5) (YSscores) | claude |
-|  | Premier League | David Raya · Arsenal | - | 미상 | [New David Raya injury update ‘emerges’ as Arsenal prepare for Man City clash](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlVDcjgyazNxOWRZMkxjQU9Tc2VPc0VFX1phX3RyZkx6d3EzYTYxdDhramd0THNmN2Z2cEpVMW1jUjRUTW8xUGxZdk1yeU9YdVBnQ2ZEWHFuVHZCWWVETHpwNTNPcGs5OU5PWDktalBsUTV3RGZESFpBRHVfRnUzQnBBVEJFMlY5?oc=5) (Yahoo) | claude |
+|  | Serie A | Lautaro Martinez · Inter | - | 미상 | [Blow for Inter ahead of Genoa clash: Martínez out… | Yalla Shoot](https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVMzUGtDYmR5WVk0TkJZb0JrR18wZ0FZaFFjUHVxWnlmU3U5My1UMHVtY2JXcFlRc0w0Q2JpYkI4S013cTBZdHBscFVnQUNwWW1PUW9XSjVacjlzbnRNQ0xJTEZROTNFQ2o4ZzdnOU9TZVp6RXp6emY1Ulc4eGJQQ2NyZnFCUWNXWHhKWlgyczhnRHJYZ0VpZlZGQV9Wb2FvZ3I5V1FB?oc=5) (YSscores) | claude |
+| 🆕 | Bundesliga | Bayern Munich | - | 미상 | [Two more injury concerns? Bayern Munich's worries grow after draw with HSV](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVXFUR1FBVS1tU28zSmVaMXhyTENQUzFlaW5LR08xb1kzTmRHbFN6cDUzdXJyYXk5RWdGa09kQTNUYU5TdTU0NGs1MUx0bk5JcG1CV1VjcVlFWElaZUFVT2RQWWM4RjlCdzBqWUM0TmFPU3VYTjh0ZFpublVNemlncmlYdi1sdTlvX1A2ZjlNQ29mNlYwX2YzbW92X0RydVE2X0VGdnhwdkl0VGpUbWh4SlFXRzAzNFp1X19lSEFjZklLTkJpQ2I2SE9IRE0?oc=5) (LiveScore) | claude |
+|  | La Liga | Hamza Abdelkarim · Barcelona | - | 미상 | [Hamza Abdelkarim Suffers Fresh Injury Setback Ahead of Barcelona vs Deportivo La Coruna](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkZEpJeHZXaE5RYldwWnlFRnZrQWFwS0pMTi1HMVZ1a3BTeGhMMEppNlBPUzRDRHpLZlBvS284NHpWZGU4NzV5Vg?oc=5) (كورة بريك) | claude |
+| 🆕 | Bundesliga | Bayern Munich | - | 미상 | [Red card, draw and two injuries: Bayern Munich leave Hamburg with fresh wounds](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU3gzOEp1clN0MHltMEY0aG14VmJFVm1mM012NGNWN3Q2YkJjSnIxbnI0RmJ5YVppaFUtMzFJSHFmUl9yZWE1dXhieGpYZUhOdmJuREN2V3lrZEppVVMtcWRxRVYyTTVjNHlZWWVQMWFMQkJhZlpleVJudFdrMGtUSWc4MWJadkpHbTRnQWJ5clUwUGRHYXBHQnB6SElVZUp1VGRnMDduU0tqbTdKanA0Yi0zWWQzWTJFUFVtLWl3UEVaa3FKcHk0Rkd5SDQtNHZsZXc?oc=5) (LiveScore) | claude |
+|  | Premier League | Tottenham Hotspur | - | 미상 | [Roberto De Zerbi confirms Spurs injury blow ahead of Sunderland clash](https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1A1VG92YnRoSjVRSFRmelUxMGthS1BFMEJjenNpYThCMnRuVkx4Y3ozSWthZVFyOE9GRnJFMTAwb0JRNzItcUhQVWQwZXBzVE96bUZrOHZOTjR2aDFaTjdpWUhhOUR0ZGhEYWd6cjFMYzdaeHlNT1RnQ1dsRW9EMkVBQzYyOFNsRm41c01wRzBXSlh1UlpNNXdXLTZCblh4M1ViOQ?oc=5) (EPL Index) | claude |
 |  | Ligue 1 | Paris Brunner · Monaco | - | 중간 (2~8주) · "several weeks" | [Monaco striker Paris Brunner ruled out to face Lyon and possibly for several weeks](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWJuSndGZVQtS3NhZFhyQUVoRVVEdjNvdjlITVB2NnlnTHBSekJhYmd6LXl1d05KV21jS0xOU2N3dmJibFpPVElYZWZLbFNlckIxNlhrZFFPUnZpQzA3a2FjX0ROZ2tXa0NHZmE0NlJfT1RDVmtuNEExVWJza19hN1ZkQmNaTm9NblM0Z3poN1hJS2Y1?oc=5) (Yahoo Sports) | claude |
-|  | La Liga | Hamza Abdelkarim · Barcelona | - | 미상 | [Out for weeks? Worrying twist in Hamza Abdelkarim's injury raises Barcelona fears](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSUhVaTBiYVhCZXBkRGxYVVV2OG93bV9raU93RGozVWMxR0FSTEJZNmNtTzVTS0hoY25ncGZvZVVwc3MwSWlObktWd04zZUg2XzZSMm85dzItZ3RubXhuN2xLbUM0V3Y5NlFzSjc3T2R2dVNKb2VabVFZN29DcUVZOVZsTncwMUZjMkpqNjAzT1lRQ2NnSXpoWHZleWVYQnBQZGVHb2Z2R3NRMVJYQ3FiRURfMWsteFp0cG1OR2gybEJ6VnhZQjN2Vw?oc=5) (Goal.com) | claude |
+|  | La Liga | Hamza Abdelkarim · Barcelona | - | 미상 | [Out for weeks? Worrying twist in Hamza Abdelkarim's injury raises Barcelona fears](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOTZCRDRqZUoxeWFhX0lmY0h0TlZkT0NoMGtCTGpoS0dMV19vX3lzZ2lKdzFjQnJtSDFXbWpsdExQNGd4NGhiSGhnSjRrbThuMFkxcXkwQ0tlSk92NHhxYXlFWXIya2pRb0pDa3FCUDdtcklaTFpHN3M5VG1USENDQlpWUEpKUHV1c2lELTkwUmw4MDdIdXFqQUt0TVAyb1NnVlpSb3REV0lxb0U5S0lHT1RWOXBjRVNkeWdKRDVXQ2lfVGZLWWI5Uk9uN3hWM19j?oc=5) (LiveScore) | claude |
+|  | Bundesliga | Jamal Musiala · Bayern Munich | - | 미상 | ["A human tragedy! We just want the boy to have some peace!" Max Eberl's emotional response to Jamal Musiala's latest Bayern Munich injury](https://news.google.com/rss/articles/CBMimwJBVV95cUxQalZxb2o4eDlJQkF1dll3bnFPdHZmQldXOTVRWTRBWm40djZkWElJZ3BPc0Z5QmFLMkZhY3NFb1ZjRTJSNXRqTGVfa2JkcW42eDJPbnV5ODVnOGR0S3oxbThscmVxZnRZRW9iMTlEeUE2NkFUN0h3UlJ4THJobXhfcnBIZUhpbElzWXdYV0pIUW9nNy1CVHJFUFVzTnFTUzhDSVF3SUJoZkpPUkhyRFJPYks3SXJjY1ZULTVDTXB1Y3BrdHBrYjRYdkxpVEY2M2lMbTZpRWdTbjVEa1ZYU2xrU211dkJzM0c2dzVqVTd2UkN4TWs5cjdyamdvZkpwWTV6dEZFcy1ZMXpscWMyTVd1YUpYaGNJRUphT1VB?oc=5) (LiveScore) | claude |
 |  | Ligue 1 | Mads Bidstrup · Lyon | - | 미상 | [Mads Bidstrup ruled out: Lyon without him vs Monaco](https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0VHSzNjRWpTVEhEcGxXNGtfSnZqdzNuNnJXTzJ2MEpQdmVEX3A2d3BsQU1qYlpfLTFzcjhsWHRWLXh6SThNM1dIcHl1OGZjS2hUSF8xMDVWRko3MXJEbWhlYTE2OXpESWhWZEowQlZfLTctd21QYVNWMmd3VFdLeHJnZTZ3aXd0TXBFc29QNTdyLWlFeGRvMw?oc=5) (Tu Futbolero) | claude |
-|  | Premier League | Tottenham | 햄스트링 | 미상 | [Tottenham winger to miss festive period with hamstring injury](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVW9JUkxTQ0daeDlPc2tiUVdLVFk2b0d5UE9CRU50RktaVkJPMC1vMS14VEk2aEdJcjZsVU5TZkxURXRZRzFmOHZuRVNfQ2wxYVBRZDFPSnY5VjJBMjIxTG1SQkplcEdjMWo4VkkyMFczZFBxZEJSRExpMmtmQU5vMzFWZ1l5Vk45Y2JQcE9BZDE3bzRvYWZBSXlfZ3dBeHRteElWVEpJQ2VneWtPZ1VVRmQyc3FacFlSMEFXTHFoRDVuc3haUDlzOWpLYVNZdUFaRTNqb2dxcw?oc=5) (Flashscore UK) | claude |
+|  | Bundesliga | Jamal Musiala · Bayern Munich | - | 중간 (2~8주) | [Eberl calls Musiala injury a "human tragedy" as Bayern star faces weeks out](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhSVQwRTh0RTQ0eHdGbUFvMEk3WDZPMHhJWTF0dXF6bHBvZjFuTG82MHltT09uQnRJclZZVzladExpalc2MWtrRjJQek9uNE0?oc=5) (懂球帝) | claude |
+|  | Premier League | Taiwo Awoniyi | - | 미상 | [EPL: Awoniyi ruled out of Leeds clash as Lampard reveals injury worries](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHNlaWFhblJqM1dhZFRmdlFGcG1iSXRxWWdxSy1ZSGo1eENNV3ZvT1RwWnE3cWdGcEJaUXRJaHJnTlptcWF6aFl2TEZVUF9fdVp4RzA1R2ZiZFk2SkppdGwzN3I1OXcxMTBYWl9rUXFNMm8tOHdJeEc4RjdmdjZCck1Jb2NraS1kVVEwVlkyXzl1a3FQeHVUNWc2aTE5aVM1VTVkU1c1UDV3N2ppUDZJX0JvaU5KYnBST1c2UzJURlI2QmVkV2RVdw?oc=5) (Premium Times Nigeria) | claude |
 |  | Bundesliga | Jamal Musiala · Bayern Munich | - | 미상 | [Bayern Munich news and rumours: Details emerge about Jamal Musiala's latest injury](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTEpRY0w0TWxQMWdUcGk4U0UzNUd1QkxsNjAzUTVWWnk0X2lSdVNQNktrRmNRZ0w2Mm5sLS03Z09jUlF5a1g0alhtMENrWFBDRGFzNG9RNnI1MjdlQlE2NmRmZzdpY192UW5lY04zSjJzWV9acFExblBlaVNNYm5qRzFYaUpQbkNJQkhQektTQ1RGanRHa1Qyajc1RnZwaWlqT2N1em1DNTBkaWpXdk90UWFyaXBEQnpvZ3BwMmFWTERydHNxOGNQM25R?oc=5) (Goal.com) | claude |
-| 🆕 | Premier League | Fulham | 사타구니 / 내전근 | 미상 | [Fulham player expected to miss festive period with groin injury](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYUt2UDlpM20yamE4V01hSU9LVmpHTnctUVhIWWptazRFWTNOM2tfRnZKQWh2aUppZVRrX045UjBvSlEzRU4zR0MyLTJfNE9XZzE2dmJkWDRJbWFERVFNM3VNak9uc282M1BqdUtFU1N0SHZlSWlXZklDeGwzQnczMUxlYnQ2c2JoOUpGdTFtRkp2NHR5S2xPNHF2QUswXzZYaklkZWVSUTlZaWdXU0FHT1dYVTdnWHpJTktWMjVUNGlmb1VCMlFycVE1N2VoYjZzNWp5QVBoVjVFYmZBYzFOamNxRXFNcUI2Z3piejNLTGs3S0dZckY4ZG9pdw?oc=5) (TribalFootball) | claude |
 |  | Premier League | David Raya · Arsenal | - | 미상 | [Arsenal vs. Man City: Major David Raya injury update as Mikel Arteta sweats on goalkeeper before Premier League showdown](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb2xCLXhGR083a0dPTjJJVXJSOElfUUtscWpocHk0RkJKbWlkVWIzVFI5OThVMXhJakl6RVhMUHJQQjEtV1VKYlk1RWhXNlpZX1prZXQxaHJ3Wkp2c0hGZ1JxQzNqWkJGc0JyOEZhWkRDT3k4Q3NmR180YnRLSnM0aUducmxMaUtWODM4LTBaQlFfS3lFZWk1QzhaTHVqTmh5bElIUWtOTGhPU1djeDFXS0FzRlduelNaZkxsSjI0eWoxNzdGT0dOTEhhVkMwTG93ejV1ZG8ybVJFTm8?oc=5) (Sports Mole) | claude |
 |  | Bundesliga | Jamal Musiala · Bayern Munich | 햄스트링 | 미상 | [Bayern Munich's Musiala hit by hamstring injury setback](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa2lobkxGeVltVmx3MGVhX0ZjLWlyaHlqRjVHVlZwY1dSLThiaUJOYWU4Q0p0WjlvSE9GUzU5V1FCdlFJWEtuZzVuUUJfNUV0VWdTbTd6Z1NZNDVKbFZ5YVQ0dzFXRWgtTklrNWl1NGVWODNKaVZvQndNb3ZubWVFWFpOcC04TFpMN1gtLUNGeXR5eDJnZWwzclJSblpYNDVORktOTTM5LU95RUg2Wnd6U0owcXA3SkJwWDNwazdMdVVLMHMwbi1xVVVrb2xWZU42RE1ZZW5fR2xVblpyRXhHUDZ5NA?oc=5) (TribalFootball) | claude |
-|  | Premier League | Tottenham | - | 미상 | [Roberto De Zerbi confirms Spurs injury blow ahead of Sunderland clash](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnM3T2JYTnFQM2lRem1HbzhSQUhGVnhlUnFGRkpicHFHazNROWdsa08zX0tvQXRISFNPQ2lFbThHN0FuUHU1OHFLajRaMGJ4X1dYUXVFMlFmanZmc0N4TlNucmxoMWZjbmE5dGhidExpRG9wQllBYW1LeHRTYWQ2cWVYR2djOGx3QlF6WGsyMjJfQjdkamc?oc=5) (Yahoo Sports) | claude |
-|  | Ligue 1 | PSG | - | 미상 | [Injury curse hits PSG stars again: fresh blow before Lorient clash](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDNoUzVGR1RSeEZnY0phWXl2Y1lnaERsd0FDU1FRMnRIV1RYYXhHci0ybnNqY2daUElXbV9pUVkwZ2VRTGl5RGpzVWFnaXVRZGlJR1lKSXRtT05PR2dxcWZMTFVoNXdPc2pBMWpHcVAyS0VyenNqTE9MU0VwMi1wVy1RSUNzWDdlUllPT2pjUGQzSV9nbFRFbWw1dVFnM0FfQ3J3UTl2MEx2VkR0MnQ4dTNfTGFCb193Y1NRSDhhcw?oc=5) (LiveScore) | claude |
-|  | Bundesliga | Jamal Musiala · Bayern Munich | - | 미상 | [Musiala joins Kane on Bayern’s growing injury list](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RVzZ1bklFM2FmY3NNbnJBVFN6b2l2dkVObzI4SFJLUm1VcmdVUFlEM216c1JLWTBPNGhXRDlIaU5lRDFFSEVFUDU0YndpSFZfUDh6bHpYNU1Kc2J5b1ZhSXBpZzgzTnpSMV95NTRhblZNcEZOTHZmZl9tTExBZFU?oc=5) (Punch Newspapers) | claude |
-|  | Premier League | Cody Gakpo · Liverpool | - | 중간 (2~8주) · "Three Weeks" | [Gakpo Injury Update: Two to Three Weeks, Out of Everton Derby (27 November)](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEhIYTJ3MmtzXzJyQXhlNEgyeWFtck9uQUVLeTdyOEJMYlRSVmtvWkZwZjljajJzdjNlNUNYbFdKcTFSVXc4b1BvWUdKYTRRTjJFdlZWczlMa29YTm5NWFR6MVRpd3dta19kRS1WZUdlQXkxNVVNQmpYZ1l4M2tOaG0xMjZ1ajlrbDNuZ2tWWmt1dWFnQmRUdXNMTQ?oc=5) (The False 9) | claude |
-|  | Bundesliga | Jamal Musiala · Bayern Munich | 근육 (부위 미상) | 미상 | [Bayern Munich announce Musiala's muscle injury wit… | Yalla Shoot](https://news.google.com/rss/articles/CBMisAFBVV95cUxQY085SkoyM0hUUHctbnVwQ3NQR0V5djBCSzJUTmttLU9IOWJGUk5rWHdnbFpiRHNlYURqVzQ2X2ZnSWZ4SE1POTFFTzNTbVZIRF9wTzJLWkJQTnVLblRjM0hKNEJUQXFLS2tXTVZ1ald5SzNfa2tHVXd3c2dyZlJJbG8tWF9EeWFjWmRMUU44a0ZKTjdPdHZDMnc0U1dsdURzUWw4ZTUzMTFzOUdDVEZkRQ?oc=5) (YSscores) | claude |
+|  | Premier League | David Raya · Arsenal | - | 미상 | [Huge blow for Arsenal! David Raya misses training as doubts grow over his fitness for Manchester City showdown](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVMzazlFMy1QNGpFdWhwSEl1eC1jd2QwVWh1bzc3cXA1dy1JZ000ZS1QdDlvUkxKVEtfaldzd1ZJSDJ4RGJoRWpMdjN0aWlxV2Z0akw3ZzdqQUc3YkswTk91SzZ3ZldRM2FZa1ROZnZJa0J6Q0h0ZUw2N25lN1RINHJZN2h0dTFxdW1GSQ?oc=5) (Yahoo Sports) | claude |
+|  | Premier League | Manchester United | - | 미상 | [Mauricio Pochettino confirms major Man United injury scare](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZVJrVFhVV1RRZDBTOFE4cGxaaF83eTZ0S1lnMEZnb0ZjV19udk9iUnMxVEE0Q29RNUZoY2dwOHczdUdWMndXUFhqWUtPZkItX0s3NzhtbE9hZS1pMzVhTjg3M1B3N2VOUGZzdXB4UXEtZjJuODBtS0x5Zkt1LTB6Q0xJLXIzaWxFaDJULTJmZ0Z4VUg5LVREXzlR?oc=5) (Yahoo Sports) | claude |
+|  | Premier League | Savio · Tottenham Hotspur | 햄스트링 | 미상 | [Spurs' Savio to miss Christmas period with hamstring injury, says De Zerbi](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBQ1V6NE82YjZXVjlrSE9ZamFNcFpuMGhMMS1vRVhJSVNHVE1CZ0dObE9wYTh1YlIwbXROQnhfTkpFbjhzRDFsMWlSQmFmUQ?oc=5) (bdnews24.com) | claude |
+|  | Ligue 1 | Paris Saint-Germain | - | 미상 | [Injury curse hits PSG stars again: fresh blow before Lorient clash](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDNoUzVGR1RSeEZnY0phWXl2Y1lnaERsd0FDU1FRMnRIV1RYYXhHci0ybnNqY2daUElXbV9pUVkwZ2VRTGl5RGpzVWFnaXVRZGlJR1lKSXRtT05PR2dxcWZMTFVoNXdPc2pBMWpHcVAyS0VyenNqTE9MU0VwMi1wVy1RSUNzWDdlUllPT2pjUGQzSV9nbFRFbWw1dVFnM0FfQ3J3UTl2MEx2VkR0MnQ4dTNfTGFCb193Y1NRSDhhcw?oc=5) (LiveScore) | claude |
+|  | La Liga | Alexander Sorloth · Atletico Madrid | - | 미상 | [Atletico Madrid announce details of Sorloth's injury and his availability for the matches against Elche and Barcelona](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSFMza1pDaXVkRTVaMUcyelNwbk90ODZXeWRkcHJ5MFNLcVU5b1Z2OFgzeTZGVlJOQmgyN2NoSGNlb0hkQUt2dU42ZHlxdWJ2MWt5UHBhMUQzSExNbDFBRDd2RXFjTWxRU2doNEVtMFpOaFRqNlVsZlhRb3hCRTI0cmJlX3dySlRIUURISHNkTW1HbXZocU1PeTRzSS1kMFdCM2tDMkVadUZjc1RJSWNMYkVNNkZrUVJNTXZPUk9vZHNjek9PR3YxQnFTTnNMRWtIUWJ5YXBtUTJxdjhTbExaRWI3NnBYbFFHWGlxVDlNMTN6R1FwcmVkTEhuczFVQQ?oc=5) (صوت الإمارات) | claude |
 |  | Premier League | Savio · Tottenham Hotspur | 햄스트링 | 미상 | [Tottenham dealt major blow as Roberto De Zerbi rules winger Savio out of the Christmas schedule with hamstring injury](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNW5CTWs3MkZsamtEay04X3RzSzcxamRwUHcwQUZFVmpvZTVuUWVqVW41ckJRQmhQNXN4c282QkNYSGpiLWh1VU1JelgxZlp1N2Q0WFFneGZzNDV6Z0hVZ0lLZEtpZFhCM05uVDlhMGdCdmtZYWlxUlBzclhxaEprbEthQVljTURVTHhwREVSQmlhQl9J?oc=5) (Yahoo Sports) | claude |
 |  | Premier League | Bruno Fernandes · Manchester United | - | 미상 | [Man Utd blow as Pochettino gives Fernandes fitness update for Brentford](https://news.google.com/rss/articles/CBMikgFBVV95cUxQb2NKdXdYVzdCSnUxVkFzd0pVU1VyVDdnVDJJbU9hVUloTDdIRWJiTVVsOG5uVHNfYWpWbWlpd0Y1SXVTLUlQc0hvRWJjM09jS1J6aV9aM0pXdVZuQ25odk45VFk4VGFJYlMyelpLTW1jQkxiQ0d3Mi1aU2RLbFgtV1hUdWNsWGU2TllVNnpwdHZ5UQ?oc=5) (Irish Mirror) | claude |
 |  | Serie A | Kevin De Bruyne · Napoli | - | 미상 | [Napoli suffer another injury setback as De Bruyne misses Sassuolo trip](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQV9QSHg1bGNSUDRsb0YtWDZnaXhrZXplRklmWmZOcnBpd2ZCeno1ejBlQ0ZLd241LS1lOWsxWnVPQUZUckdiczNkb2VDT2t0SHFNYjBKVnpDZ1VTZEFHMlQyeFZHZF9ZQlptOXgxUGtoakZDVk5FeWcwaDJ1WUk3YWM4TXNtS3dEMDk2TVlwWkNIWXJmV2IzY21zQkJFckNUdVFEQWRaT1pIc05oeXdz0gG0AUFVX3lxTE00N3dXaGdienNlc0dVMXF1aGNfMzJTdmNUV0haVDlQUTgxWU5neGU4UTNseGE2QXYzX3UySVJqcDdab3VqSXgyYUpEU1g0Umluazh1QWZ6OVdDbWdjZWRkMXhYTTI0SmsxbDh1anhpSU9EN3FCQnM3ak9XanVZWUlaTEttNEd6UlNIbFpKa1ZoMGx6cV9fSUctaUpyQ05xVG9lOFo0Y21kdW9RYmE0SDI0cDNCMw?oc=5) (Tribuna.com) | claude |
-|  | Premier League | Savio · Tottenham Hotspur | 햄스트링 | 중증 (8주 이상 / 수술 / 파열) · "80 days" | [Spurs' Savio to miss festive fixtures after injury setback](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSU9JZWl6b3hmVXZEeUlPOEVtTUJCVElaRHFpUElwTk5hWDB4d3ZEelNhazNpakxIbFJybWdqVHRwV2U3MmxMSS14dzBSaG1aWVRwaEdhV0NmbnJLbjFfNmx6dWV0eHk0bW1nWUVOak9IZENuQ05rRUNiTXJES051TzBhTmVGU3VMekdnSUFZMzRUenM?oc=5) (Yahoo Sports) | claude |
-|  | Premier League | Savio · Tottenham Hotspur | 햄스트링 | 미상 | [Spurs' Savio to miss Christmas period with hamstring injury, says De Zerbi](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSjBPamtMbWozUlFDcDBCMHllSjIzTkVPRHhmYi0ycGNKTV95V05OcnBfQWxubnZpc0FTOFdBNmJNZk5CU214MjQ1eFVNWGp6RXN1cFpray1oZXRHa0VIQXhTTG1rbktyZFQ1NU5TWEpCQ2NYWWhaVVFoTS15TkROMndvSWdidUM4dC12b0wwcThrN3ZvWGtTSW1mSEpsel8ybTQxSDJlMmhPMGk1RmtXcjUwWTVneEt4eTNz?oc=5) (Reuters) | claude |
-| 🆕 | Bundesliga | Bayern Munich | 햄스트링 | 미상 | [Bayern's 23-year-old midfielder sidelined again with hamstring injury](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnRmVWNtWnF2MHNJcWFKcy1qRUo4V0x1LVVEUEQ0ZnNzVzN5bUdvcjNYS2EzQWRJamRDcTVUTV9UNVlQdmFsdVpISkdlTmNBZmdOMFBRZmtKNE5DN1Zoc3lGZVc3c2hmZ3ZJZGhZdVl1SjQzcXdhQzdrcEZRdUh5RkcwVGEzSFJDUndpY1R1X1RlMnZGQjVVVHMwU2lYSGlyU0ZHdnVUWjU?oc=5) (Flashscore.com) | claude |
+|  | Premier League | Savio · Tottenham Hotspur | - | 중증 (8주 이상 / 수술 / 파열) · "80 days" | [Tottenham's Savio could miss up to 80 days with injury — BBC Sport](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWRwcGRHMlZmSFdUVm9FMGtKUjBfZVBsREdLR3JYdmxET0JwRzlUY29aUTJZdjVvZEs3Z3FPbGxKMHE1dlFiWDZWZ292VVJSeG5ndFBfbW5GM084U2NoWmJJVkt3RzZaYXF0ME1GWkFCcWRQZVg0UWdFY0p0MWtwQ0VKVk5pLXlLemRmWGdicDNhYnBVd3Z0c19aTzFtcVdvSnc1elQ2MGpTOUU?oc=5) (UA.NEWS) | claude |
+|  | Bundesliga | Bayern Munich | 햄스트링 | 미상 | [Bayern's 23-year-old midfielder sidelined again with hamstring injury](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnRmVWNtWnF2MHNJcWFKcy1qRUo4V0x1LVVEUEQ0ZnNzVzN5bUdvcjNYS2EzQWRJamRDcTVUTV9UNVlQdmFsdVpISkdlTmNBZmdOMFBRZmtKNE5DN1Zoc3lGZVc3c2hmZ3ZJZGhZdVl1SjQzcXdhQzdrcEZRdUh5RkcwVGEzSFJDUndpY1R1X1RlMnZGQjVVVHMwU2lYSGlyU0ZHdnVUWjU?oc=5) (Flashscore.com) | claude |
 |  | Bundesliga | Jamal Musiala · Bayern Munich | 햄스트링 | 미상 | [Bayern Munich loses Musiala to hamstring injury ‘until further notice’](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTHQ3eDJJNlNlcW5TR3djMms0cFFaTERZOGVFRTlkZmtWeDVObVljLUtmdzRoNVpzUVRUSGt1QkRBLTVMd0lUOXJvZlFzTDFKN2ZxMmhnTGl3RlNUSFJXVl9VZE9GMFFLXzBVeU9HZV9JWW41Q1hQLW9nNWtjV2pQQl8tREtjNWxTYXJMQWJZR1pRY1cwSGVkUVhodEJDamFZOVVpM21wSVhIUXBFVHVHM09YM2UtdkhyYUlGYlFnZVN5bVBiM2dGYzhCa2NwWkpsbU9JaVkwN1VBM3I1QUHSAeQBQVVfeXFMTmNJR1dMLURKaDVkRWFQMzFoemZBWUREVjdfYVl5LTd6WjNzbHJoQk5Pcmt6dVpES0kzNThQM3NCZW9jQ3RaaDkzLVczQ2dUT29WblVVMjZTMzg5Y01vd29zZllWa014al9fTzgxNGE3SnlCcUVfUkR3cXFXQ1hNNUF1Vi1TX2pLNGdTOThENTlfTVlqZU5YeTlPamFjQTBtU3hydEpyOUszTVVVLW5oSU8zdTB2cl8yTFNuSUNGaDBNYkNMVGdNeGRaUEVDR2xhZ08yZHdGSXl0Ni1ZUFNrek44T0tI?oc=5) (Sportstar) | claude |
 |  | Serie A | Alessandro Bastoni · Inter | 허벅지 앞 (대퇴사두근) | 중간 (2~8주) · "three weeks" | [Inter confirm Alessandro Bastoni quadriceps strain as defender faces three weeks out](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZExOVy1PZkw4UWMtbk54Y0J4Y0dtbnlXUEhqMmpzdWxGUkxhZXl0c21tWlRnR1E0eXVqTXJRd0JlTjhfeVJteWZyZVJsYzQ0dVRDZmRvNHRWbDdsLTZ3Si1mLXhiNVM5dDRHcXltaFVSNXdTNENlZEJ5M2xrdVEwNHhZNEhSSUtFYkxZR1Zvak1Eajd4UUE?oc=5) (Yahoo) | claude |
 |  | Bundesliga | Jamal Musiala · Bayern Munich | 햄스트링 | 미상 | [Jamal Musiala suffers hamstring injury amid difficult spell for Bayern Munich star](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZGtaaDVGcmQ5eUpGN0Fwb3VoOWJoamJZTU0xSi1EblFVQlNLQURPT19CZXFxa1pVSnlsdnlpWW1YMms5WHdfVDRjQnY5RWw5aUlGOXRad085TjUzMGw4ZzZTOHNnVExoOWNwcC0xNVJRYjZYWWRxMEQyZHBOaVhzVE94X2h0NmdTaW1Wem1tb0NYSjJKblEycGpwaTJVYlRVZlJLczJ3?oc=5) (The Independent) | claude |
 |  | Bundesliga | Jamal Musiala · Bayern Munich | - | 미상 | [Bayern's Musiala out of action 'until further notice' due to injury](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2hJQXRualdmME9sSXUwUUVtUE1sd24ycE1xc2VwM09BUnJkckdIR3pzNjdVbDBwcUlpWkJfa0dxYkxLdHhSNjRTb0lCY0ZybDhQQ2dVTUQ3SnhvVVZTZ2d2VGYtWUlHT0psN2ZaSnlkdjRMVThqTmFBMDlTWExEOHpxVEU3bEM3TUhXTlBaMUFyLXdlZjU0?oc=5) (Yahoo Sports) | claude |
-|  | Bundesliga | Jamal Musiala · Bayern Munich | 햄스트링 | 미상 | [Musiala out 'until further notice' with hamstring injury: Bayern](https://news.google.com/rss/articles/CBMirAFBVV95cUxORmR4WGVOUTRqQjVGXzluOXQwWkUwNzhMdkFKVnJXTFE4VllGLUNCMHEySWV5M2RGWllaRW5EUzFQM0JhSjk4LVRBZXczczVod09YZGRxX08zUldwckV4eXFibXduUzdaX1lqc3FqOWhIalBzVHBDVmo1WUo0dkMyZFVYUUU2UlQ3ME52U2dCWlhCbVZNN2RGaGJ1MTd0ZGRVSFU0UUg2SDFCVW9W?oc=5) (France 24) | claude |
-|  | Serie A | Alessandro Bastoni · Inter | - | 중간 (2~8주) · "20 days" | [Inter confirms Alessandro Bastoni's injury: Defender to be out for 20 days - Dukagjini](https://news.google.com/rss/articles/CBMinAFBVV95cUxQalBsZl84Tjg5RlJaS202dDU4Uk94c0xZVU5zVlhsd0RIbUR5cFoyZWNkdWVfTTJIN25nZ0hpUW1vSmNjREVLX2hIUVlTS0dWZmZfN2dLSzU2cmdtYVp1Nks2MlFjMHJTVzYwdFpNcUZQek5sdGxVS18xN0paVlhTcXM4SjhGbHc0dkt0LTJ0ZjBhMXVxUFg1ekZMd2k?oc=5) (Dukagjini - Lajmet e fundit) | claude |
-|  | Bundesliga | Jamal Musiala · Bayern Munich | 근육 (부위 미상) | 미상 | [Bayern Munich's Jamal Musiala out with thigh injury](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcWU1RFhNUXhWMFA5N2ZYdjhRcC1NUUhRaEJwdU9KZlJHTVd4Y0k1V1hBdmVxYzd3c1VHcHl0Tk56WXdkS21QRm01aEJ3ODBISDF2eXlyYUJ3MlhDVVppTHQ1UWhVbmJXeW82VUc0eS12cnNyU2tSN2g4Q2VsS1BuZ3hBb3laZlJWS3k3M2ZFWEQzLWJQTGlPVVNRdHlTUjJfVUlSYw?oc=5) (Bundesliga | official website) | claude |
-|  | Serie A | Kevin De Bruyne · Napoli | - | 미상 | [Napoli star De Bruyne to miss Sassuolo clash](https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0pFY0ZUSzhYSDdlM25ZWjFHYUVjTXdpOEZORXZCOFdnbXBYSFdjaDk3UVZYRnJNRGUxMjAxNG55b3VZSFlGQVJHSE1wdklKMXJibTRYbndlSjd1Y2VoTGc2OFdnZkE0cFVfc1I1YWU2RTZIQzY2TXF6VkVpSGlHU2RxeWFpRTZHRHhValQ0WWhyUQ?oc=5) (Yahoo Sports) | claude |
-|  | Premier League | Savio · Tottenham Hotspur | - | 중증 (8주 이상 / 수술 / 파열) · "50 to 80 Days" | [Savio Injury Update: De Zerbi Says 50 to 80 Days Out for Spurs (27 November)](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHkyMTNGLXRLNUZjMlBreFV2aDU2SkR4MDRsSEFGRFgtN2R5d1NtRFU5WUlnd0ZrWWM5OVBnMld4dXlNUVNLNGhxSEthbHZsSmllMkx3Uk1oWWtmZFNwVUhnZW5SeUZqOV9fV2lueGpfR3NuNXhMMzAyQnRycUIteEVrLWU3N3JaR0FkZ1dsbw?oc=5) (The False 9) | claude |
+|  | Bundesliga | Jamal Musiala · Bayern Munich | 햄스트링 | 미상 | [Musiala out 'until further notice' with hamstring injury: Bayern](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWksxSXJIcGNFZ0JMdDNMUEpINTNoVFRIX1ZJaXpCd0loSWJlY1J5OTFWbmJqN0l4VFg5TGgwX000ek1NUW01MTJXQk8wWlFxSWJoUjNSNWxuSmNnSmNnUFpqZm0zQmUxTTZpa0tGekMzSDlSd0FaYmJNSWd2dnRLcm9QcmxBem1STkFKTXlXdVJaempKTUxXR25ialRCaHNu?oc=5) (RFI) | claude |
 |  | Serie A | Alexander Sørloth | - | 미상 | [Sørloth injury complicates Juventus January striker search, says Fabrizio Romano](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NVW9PeEVyTVduRlpRbl90enJDamFLNzhIUDNrMEJnR0p1TWlrNzg3aVVvVi1QUFpEd0ktWDB3TVNVaWlWWWxCWkVGZDFsQjg?oc=5) (懂球帝) | claude |
-|  | Bundesliga | Jamal Musiala · Bayern Munich | 근육 (부위 미상) | 미상 | [Jamal Musiala sustains muscular injury](https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1B4Um11MlNfYUJVRmJJbnZ0bjhxQ0oxRXZ6WWdTM2g3dEdOVF9yV3JjR3hWREFYSGpkT2ZQWVpJTnRmUEJmdzlKWkFRYjdqVmotQWRFdDlla3dFSFV6MFlsS2tISnpKQ3NGQVQtOGFMY1ZLSnNMakExR1NibHVDeA?oc=5) (FC Bayern) | claude |
-|  | Ligue 1 | Lamine Sy · Auxerre | - | 미상 · "six weeks" | [Auxerre full-back Lamine Sy to be out for ‘between six weeks and six months’ due to injury](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0U0N2dnSi01VWZVcWkxdFA1S0xKdFlFWUE2RkE0eEZnTC11eHV6dmIxa3ZOSUZaUFFSci16ZUpsQWhYeXB6cnFRODdha1k5SHc1R3JKMHFnNG54WkZiZWc3SktpaTdNMWg2Rl8yVmZRQ1pINjd3RVp3TWFQQkN6TEpiS0t0anFPa3VJ?oc=5) (Yahoo Sports) | claude |
-|  | Serie A | Alessandro Bastoni · Inter | - | 미상 | [Official: Inter provide Bastoni injury update as recovery time revealed](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcmxBLWhMczZjYkJBODlOUlVVeVFZc3U4Q25TcDQ1cDFwRm53NEYwMHNIR0ZXa01FX1kzQVEwT2hyZFBjY0NZZmZVbFFjR2JsTlFHLVR6WDVZUWNIS1I5VnFkTk5RcjExZ012OFlyVW8ybEZCN3B2aHh1Z1F5dzFsMkdNMzkwbmtIdHdSVHhmcXp2ZjRqZnMxNTZn?oc=5) (Yahoo Sports) | claude |
+|  | Serie A | Alessandro Bastoni · Inter | - | 미상 | [Official: Inter provide Bastoni injury update as recovery time revealed](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWFJoWkVCX2FRV2w3aE9zMTRhX1NlZW1WX3hsZE5Qa0dSYmNtdmJaRFJURDh4M016Qm9UbVl2VUVWUWxycmJDN3lpbFQxUXRBMTFyVUwtVkJSX19McnRDVWd5aF9DVF9SXzV4a0d5S0lDYTRMdVIxem56UExDU0lxcmR6Z1pMSGc2eEJ1Y2dYT2M2dGU4alBROFdyTlQyWDZob2Qzc1RDUkVSUktwZ2djMW5MQmd1WjhlUmstUTY2VWxtSVp4Q0F2ZVltZlh2RjZKTE8xTA?oc=5) (LiveScore) | claude |
+|  | Serie A | Ramos · AC Milan | - | 경미 (2주 미만) | [Milan unconcerned by Ramos injury: strong chance he starts against Cagliari as Amorim hopes to recover Pavlović and Modric](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZXItRlFJdTU5c25OMi1kVGpzN3A5ZjRKMVl6bHJxMGp3QTkwOHV6eTc4XzRRaEVyLXV0eFdBNTdUTEZ5N05FcmFoQlJnOENfM2M2U1ZyY2s0MDl1MjdORV82czNfUWZRQ2xmeVpMUi1FWXhqRURIR1Ztd2NReDh3NFg0YXh5MHpSR1UzMEZrN3Bqc2FnbzEwWkxWeEhsbllIUzE5djZkTnIyMURMZm1PU1gxWnNBZ0YtSXFhZl9NcjZBVlJwOE1MRl9rZ0x4Z2pzaGNuaFhoeGNuU3J5QVhyS2ZvQTRKc3poVnhxUVVmNy11N3FGS1hvRXhwTktoWjlCMjc1SWZHTXM?oc=5) (LiveScore) | claude |
 |  | Serie A | Alessandro Bastoni · Inter | 허벅지 앞 (대퇴사두근) | 중간 (2~8주) · "3 weeks" | [Bastoni, scan results bring bad news for Inter: quadriceps strain, 3 weeks out](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX0Q5Tm4xLV9ud3U1TzRCNFlCbXVBaTlxNXVNNnVhNGdrQXVSOUhIZlVXY2hjY0VQQ01KdnprTGtPcUU5R1ZDczhYVWlubDFuNFd3YjlqZnVpR3dmbGhZV3pkckxBYy16YkpPUmdWNjRtd1J4YjJpYUljNFd6cXBtenA4YTd6TDRQNFJiLXBnWE9tS0tSbk50eTBldTVGWDBfYVZDSjhPQ0dUTFZkejNmSG9VNWsyVDBN0gG-AUFVX3lxTE03LXhwX0tGbk83ZEtRbDZfcHpqRmcwc25NOFE4Y0daWUVQbWp0MWFjTXFyU1l0N0ZBWHdlQ182TktVamo0X01pRWxxTXVVVzNYSkVjaHpXRnladko5V3NfYWpsem5XVVFZTm5pZko2U3hhZ2lwLTJZTUozZ0poZDBWMkpWYzU1cUNNLXlkMDNpWUJVU3dQVXBKVXAybWMwUnFGdnFTaXJxUEVpUkh3QjJWU1FDU1VDakNyT3dUUmc?oc=5) (La Gazzetta dello Sport) | claude |
 |  | Ligue 1 | Nuno Mendes · Paris Saint-Germain | - | 미상 | [PSG full-back Nuno Mendes ruled out of Lorient match](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkpGTVMybzhnNHhjYjFINW1oXzJsRF9uWFRjRkFyNEpQR1pLQlBTeHhJcHJ4SzRoelhIZmVTNHBEM1BqT25UUWdxTUZaZzZqRk90Qnp0Q1lHOUhxaFB1dERmUlFTYWlXVENPVVEwVm5CYjdYcUxFbldrQi1sSWdMVnpjbXk5ZWxT?oc=5) (Yahoo Sports) | claude |
-|  | Ligue 1 | PSG | - | 미상 | [PSG announce new injury issue to explosive wide player who could miss tomorrow’s game](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA0U2J4ay15SWxwdGRlSHNRdmxHZkxlU005UG80eGxOdFp0UGRTdVc1bDBHcHBOWVFJUHFnVU1YR2pqakNtVDZlTjAweUEyckk3aVdkbGdkazhySFQzZ004dUR4b2p1ZnBHWEJTTUVDXzhmcVN0WWc0OFZRc251UXRoNGVSaE9zR0JpekV6MEFKczl3R1E?oc=5) (Yahoo Sports) | claude |
-|  | La Liga | Barcelona | - | 미상 | [New injury worry for Barcelona ahead of Deportivo La Coruña clash](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQREhLQ250eXVsRmMtQU9rZm11ZEtyTDNuMlRTMDUwN0JNRGFEUDRFWlhoVFNIdTlqZ1ZTdW13a1Biem9XcGpTTERXd2xLM0cxY3Y0ckNuajZscVQ2a2ozOHJMYmVPcW9CeEk4bi1wTEtoMFJEM3J3bkkxbDZxd1VtR2pTSnVROWQyX3FBX1pmd3ZCaWRCRFluRWNWZmw1OGpvVHlUN0I3dzhaVTRWNm5PR180R3BGTjNh?oc=5) (Goal.com) | claude |
-|  | Bundesliga | Harry Kane · Bayern Munich | - | 중증 (8주 이상 / 수술 / 파열) | [Dortmund lead Bayern by two points as Kane faces months out injured](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pY18yVlgwcXZfMUZ2em5LYVZfdG1FU2dpQ2ZLNnRaQVVQZDRoUDA2eG1lMmVwMnBHbzZsSEx4bEliU3Y1SkxQY3d1N2pqb0U?oc=5) (懂球帝) | claude |
-|  | Serie A | Kenneth Taylor · Lazio | 근육 (부위 미상) | 경미 (2주 미만) | [Kenneth Taylor ruled out for Torino with a thigh edema](https://news.google.com/rss/articles/CBMingFBVV95cUxQeE42TEhkYVdKMGFKRElOX1AtUElHdi1NdEVPRk5GQ09aMXA1SkZGLWZnNllMQ2EzcVRnVFc0OU1lcld4SnVLX0JwTGJsdmhTQU9MX0I2SE4yQnJlWHhWNWpSS0w1blpTZm5Fa2FZN2pzVVd2WDV5bmpOck1yQ3JDcTdzZGFZLXk4ZFQ0TEQ0ckU0TEVtR19ldnFMZTlqZw?oc=5) (Tu Futbolero) | claude |
-|  | Serie A | Lazio | - | 미상 | [Vital Lazio Midfielder Ruled Out of Torino Trip Amid Injury Fears](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb2RpZ0lzRjlJTXo1TGpjSGhCcTNBNkJ3NnhWaXRpd2dKM1AtMGJQal9kZll4emxsc0owZy1uOGFVdzJOOWtScHdJQTJfRWgzWnJ5cjJHeHBOQXR3S2VneUFYXzMzdGdESzFZOWdVSzJOc0did2U5all5VC1kSXB2SlNLNk9fcWczcmlCWWhoN3pHcElCTmtINUI3LXJHTXYzQVRPTk9BOFBfaWc0NDV3OHlvam9kVG5zLXNrNUNJbTd6d3dKdDZFdw?oc=5) (LiveScore) | claude |
+|  | Ligue 1 | Paris Saint-Germain | - | 미상 | [PSG announce new injury issue to explosive wide player who could miss tomorrow’s game](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA0U2J4ay15SWxwdGRlSHNRdmxHZkxlU005UG80eGxOdFp0UGRTdVc1bDBHcHBOWVFJUHFnVU1YR2pqakNtVDZlTjAweUEyckk3aVdkbGdkazhySFQzZ004dUR4b2p1ZnBHWEJTTUVDXzhmcVN0WWc0OFZRc251UXRoNGVSaE9zR0JpekV6MEFKczl3R1E?oc=5) (Yahoo Sports) | claude |
+|  | La Liga | Barcelona | - | 미상 | [New injury worry for Barcelona ahead of Deportivo La Coruña clash](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSF9weHJFZm15VmdSZHJWTHRIVTB6ZWJ6cmJuZzVtN3F5TGRDVllZQWtyOGJmOXVvYmxRdnhaUXhkNnZpRER5ZkV5c2ZrcUJvRXhVeDVKd09vSkpCQXR1enNEamYwNHMwVEt0UUlJYngxdy0wV0JxWE1PVk1KdXR3UEFoWkZfVWowVk1FZmFZcFhSTVZFUVpHck9zM0RvOEhjXzV1YkNqd05BbkZpS1ZtWmUyZGdsa2xsS0RCbg?oc=5) (LiveScore) | claude |
+|  | La Liga | Alexander Sorloth · Atletico Madrid | 근육 (부위 미상) | 미상 | [Atletico Striker Alexander Sorloth suffers thigh injury in Champions League victory over Viking](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlFET0FadjM3VzJrckF1TUJZNVlNZzBIRkZkRnVyZ2liSWROM3F6d1FKaDBLTkpXdTBERUhTZ1FKTHY2MHNPVDJBbUZXcVJvUktGc1ZHa3JZZUp4bUlJWUF2eVNJaTAtTTdHam1hOVdFUDByZTIySGdVcVotSkFuYVpZT0taVl92OVdEaTZVZHI2TGlQOFc5a1hxUkdMYW5rMGdDWDJraV9QRWIzOVhsNEhNSEVBcF9YVVdEb3BmbjFxVkM0RXJkSHpvU2HSAcwBQVVfeXFMTzZRRE9BWnYzN1cya3JBdU1CWTVZTWcwSEZGZEZ1cmdpYklkTjNxendRSmgwS05KV3UwREVIU2dRSkx2NjBzT1QyQW1GV3FSb1JLRnNWR2tyWWVKeG1JSVlBdnlTSWkwLU03R2ptYTlXRVAwcmUyMkhnVXFaLUpBbmFaWU9LWlZfdjlXRGk2VWRyNkxpUDhXOWtYcVJHTGFuazBnQ1gya2lfUEViMzlYbDRITUhFQXBfWFVXRG9wZm4xcVZDNEVyZEh6b1Nh?oc=5) (Tribuna.com) | claude |
 
 ## 오늘의 콘텐츠 후보 (채널 적합도 순)
 
 | 순위 | 선수 | 부위 | 적합도 | 이유 |
 |---|---|---|---|---|
-| 1 | Savio | 햄스트링 | ★★★★★ | 스프린트 부상 = 채널 주제(속도)와 직결. 시연 운동(Nordic, RDL)이 화면에 잘 보임 |
-| 2 | Oscar Bobb | 사타구니 / 내전근 | ★★★★★ | 축구 고유 부상. Copenhagen plank 3단계는 저장·공유가 많은 '따라 하는' 형식 |
-| 3 | Jamal Musiala | 햄스트링 | ★★★★★ | 스프린트 부상 = 채널 주제(속도)와 직결. 시연 운동(Nordic, RDL)이 화면에 잘 보임 |
+| 1 | Oscar Bobb | 사타구니 / 내전근 | ★★★★★ | 축구 고유 부상. Copenhagen plank 3단계는 저장·공유가 많은 '따라 하는' 형식 |
+| 2 | Jamal Musiala | 햄스트링 | ★★★★★ | 스프린트 부상 = 채널 주제(속도)와 직결. 시연 운동(Nordic, RDL)이 화면에 잘 보임 |
+| 3 | Savio | 햄스트링 | ★★★★★ | 스프린트 부상 = 채널 주제(속도)와 직결. 시연 운동(Nordic, RDL)이 화면에 잘 보임 |
 | 4 | Alessandro Bastoni | 허벅지 앞 (대퇴사두근) | ★★★★ | 킥 동작과 연결. Reverse Nordic은 시각적으로 강함 |
-| 5 | Kenneth Taylor | 근육 (부위 미상) | ★ | 부위 확인 전에는 보류 |
+| 5 | Alexander Sorloth | 근육 (부위 미상) | ★ | 부위 확인 전에는 보류 |
 
-### 1. Savio · Tottenham Hotspur — 햄스트링 (중증 (8주 이상 / 수술 / 파열))
-- [Spurs' Savio to miss festive fixtures after injury setback](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSU9JZWl6b3hmVXZEeUlPOEVtTUJCVElaRHFpUElwTk5hWDB4d3ZEelNhazNpakxIbFJybWdqVHRwV2U3MmxMSS14dzBSaG1aWVRwaEdhV0NmbnJLbjFfNmx6dWV0eHk0bW1nWUVOak9IZENuQ05rRUNiTXJES051TzBhTmVGU3VMekdnSUFZMzRUenM?oc=5) · Premier League · Yahoo Sports
-- 콘텐츠 각도: Why hamstrings tear at sprint speed, and why Nordic curls are the single most proven prevention drill.
-- 주의: A pop felt at the moment of injury, large bruising or inability to walk means imaging first; recurrence risk is highest when players return too early.
-
-**어디·무슨 근육**
-- 위치: 허벅지 뒤쪽. 엉덩이 아래 뼈(좌골결절)에서 시작해 무릎 뒤를 지나 정강이뼈·종아리뼈에 붙는다.
-- 근육: 대퇴이두근(biceps femoris, 바깥쪽) · 반건양근(semitendinosus, 안쪽 위) · 반막양근(semimembranosus, 안쪽 깊은 층). 고관절을 펴고 무릎을 굽힌다.
-- 집중: 전력 질주 중 부상은 대부분 대퇴이두근 장두(long head)다. 다리를 앞으로 뻗으며 발이 땅에 닿기 직전, 근육이 늘어나며 버티는 순간(편심성) 찢어진다. 그래서 늘어나면서 버티는 힘(Nordic curl, RDL)과 고관절 신전력, 골반 안정이 핵심이다.
-
-**촬영할 단계:** Phase 1 · Protect & activate (days 1–7) — 통증 없이 근육을 깨운다. 붓기·통증 관리, 등척성(움직임 없이 힘주기)으로 근육 위축 방지, 정상 보행 회복.
-1. Pain-free isometric hamstring holds (bridge position, 5×20s) — 영상 촬영 필요
-2. Gentle hip hinge with no load — 영상 촬영 필요
-3. Walking at normal pace, no running — 영상 촬영 필요
-
-<details><summary>전체 3단계</summary>
-
-- **Phase 1 · Protect & activate (days 1–7)** — 통증 없이 근육을 깨운다. 붓기·통증 관리, 등척성(움직임 없이 힘주기)으로 근육 위축 방지, 정상 보행 회복.: Pain-free isometric hamstring holds (bridge position, 5×20s) · Gentle hip hinge with no load · Walking at normal pace, no running
-- **Phase 2 · Rebuild strength & length (weeks 2–4)** — 늘어난 길이에서 버티는 힘을 만든다. 대퇴이두근 편심성 근력 + 고관절 신전력. 재발 방지의 핵심 단계.: Single-leg Romanian deadlift (bodyweight → light load) · Nordic hamstring curl, eccentric only, 3×4–6 · Sliding leg curls on a towel or slider
-- **Phase 3 · Return to sprinting (weeks 4+)** — 부상 당시 속도까지 단계적으로 노출한다. 60%→90% 스프린트, 감속·방향 전환까지 통과해야 복귀.: Progressive sprint build-ups: 60% → 70% → 80% → 90% over sessions · A-skips and high-speed leg swings · Deceleration and change-of-direction drills at full speed
-
-</details>
-
-**캡션 (EN)**
-```
-Savio (Tottenham Hotspur): hamstring injury. Here's what the comeback usually looks like.
-
-Most hamstring rehab has 3 stages. This is the one that gets rushed:
-Phase 1 · Protect & activate (days 1–7)
-1. Pain-free isometric hamstring holds (bridge position, 5×20s)
-2. Gentle hip hinge with no load
-3. Walking at normal pace, no running
-
-⚠️ General training education, not medical advice. Injured? See a physio first.
-
-💬 Comment SPEED for my 6-week speed program (for healthy players).
-```
-**캡션 (ES)**
-```
-Savio (Tottenham Hotspur): lesión de isquiotibiales. Así suele ser la vuelta.
-
-La rehabilitación de isquiotibiales tiene 3 fases. Esta es la que más se apresura:
-1. Pain-free isometric hamstring holds (bridge position, 5×20s)
-2. Gentle hip hinge with no load
-3. Walking at normal pace, no running
-
-⚠️ Educación general, no consejo médico. ¿Lesionado? Consulta a un fisio primero.
-
-💬 Comenta VELOCIDAD para mi programa de velocidad de 6 semanas (para jugadores sanos).
-```
-**캡션 (DE)**
-```
-Savio (Tottenham Hotspur): Verletzung an der Oberschenkelrückseite (Hamstrings). So sieht das Comeback meistens aus.
-
-Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
-Phase 1 · Protect & activate (days 1–7)
-1. Pain-free isometric hamstring holds (bridge position, 5×20s)
-2. Gentle hip hinge with no load
-3. Walking at normal pace, no running
-
-⚠️ Allgemeine Trainingsinfo, kein medizinischer Rat. Verletzt? Erst zum Physio.
-
-💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
-```
-
-### 2. Oscar Bobb · Fulham — 사타구니 / 내전근 (중간 (2~8주))
-- [Huge blow for Fulham! Oscar Bobb set to miss festive period with groin injury as former Man City winger faces up to 12 games out](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaVhWRDktRy1iZENiOThvQnRwQlNFWlloUVRkT1ZKcm5IMl9CUjNBWENPRDFReWNaLW1nbU5YVWlqTXZ3SFZobmVNT2QxaU14cG9YSkp5ZG5zaFU3MHQxU285YXlmUE81R3hCWldZd3M1MWQxRDF1S2lGemprWVdEYldjRC0wa05rZ2tBN2pmV21Hd1ZwREh1V0kyZFNOVm1SRWRKX21ZUExvVHlpVHJMdlE2OXdVNDluelI1aG12SGVvNkNZRGtZcXJBYVVyNV80UldxTzFxcThYeXgy?oc=5) · Premier League · Goal.com
+### 1. Oscar Bobb · Fulham — 사타구니 / 내전근 (중간 (2~8주))
+- [Huge blow for Fulham! Oscar Bobb set to miss festive period with groin injury as former Man City winger faces up to 12 games out](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQenhwYjE1SnRfUXBMNV9KMGIzdXkxOThrSFd0dWlBSUpYcDhTeWFCMDZHREJFN3hnOEN6bzhNVlBNbDJNZnphRklPM2xWSXc0dDNPa2hlS1U0bjRnUmMwb0VobHZTVmp2MXJjR1ktX2ZCTE5pdkFzZ0ZNYXFtanJpVXFXSDVtTXZFcEx1WHgzUHhzRUdlQV9Md1gwVU5ZOW44c0YxVGtEZ0xWY05sYlh3aFZVSTNhRlJnUF9HLWxienlSdUJ3cWpoNXN0OW9ZbElxSFpqdWxMbVg?oc=5) · Premier League · Goal.com
 - 콘텐츠 각도: The Copenhagen plank cut groin injuries by ~40% in studies. Show the 3 levels.
 - 주의: Pain with coughing or deep core pressure can mean a sports hernia rather than a muscle strain.
 
@@ -194,7 +129,7 @@ Phase 2 · Strength
 💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
 ```
 
-### 3. Jamal Musiala · Bayern Munich — 햄스트링 (미상)
+### 2. Jamal Musiala · Bayern Munich — 햄스트링 (미상)
 - [Bayern Munich's Musiala hit by hamstring injury setback](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa2lobkxGeVltVmx3MGVhX0ZjLWlyaHlqRjVHVlZwY1dSLThiaUJOYWU4Q0p0WjlvSE9GUzU5V1FCdlFJWEtuZzVuUUJfNUV0VWdTbTd6Z1NZNDVKbFZ5YVQ0dzFXRWgtTklrNWl1NGVWODNKaVZvQndNb3ZubWVFWFpOcC04TFpMN1gtLUNGeXR5eDJnZWwzclJSblpYNDVORktOTTM5LU95RUg2Wnd6U0owcXA3SkJwWDNwazdMdVVLMHMwbi1xVVVrb2xWZU42RE1ZZW5fR2xVblpyRXhHUDZ5NA?oc=5) · Bundesliga · TribalFootball
 - 콘텐츠 각도: Why hamstrings tear at sprint speed, and why Nordic curls are the single most proven prevention drill.
 - 주의: A pop felt at the moment of injury, large bruising or inability to walk means imaging first; recurrence risk is highest when players return too early.
@@ -247,6 +182,71 @@ La rehabilitación de isquiotibiales tiene 3 fases. Esta es la que más se apres
 **캡션 (DE)**
 ```
 Jamal Musiala (Bayern Munich): Verletzung an der Oberschenkelrückseite (Hamstrings). So sieht das Comeback meistens aus.
+
+Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
+Phase 2 · Rebuild strength & length (weeks 2–4)
+1. Single-leg Romanian deadlift (bodyweight → light load)
+2. Nordic hamstring curl, eccentric only, 3×4–6
+3. Sliding leg curls on a towel or slider
+
+⚠️ Allgemeine Trainingsinfo, kein medizinischer Rat. Verletzt? Erst zum Physio.
+
+💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
+```
+
+### 3. Savio · Tottenham Hotspur — 햄스트링 (미상)
+- [Spurs' Savio to miss Christmas period with hamstring injury, says De Zerbi](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBQ1V6NE82YjZXVjlrSE9ZamFNcFpuMGhMMS1vRVhJSVNHVE1CZ0dObE9wYTh1YlIwbXROQnhfTkpFbjhzRDFsMWlSQmFmUQ?oc=5) · Premier League · bdnews24.com
+- 콘텐츠 각도: Why hamstrings tear at sprint speed, and why Nordic curls are the single most proven prevention drill.
+- 주의: A pop felt at the moment of injury, large bruising or inability to walk means imaging first; recurrence risk is highest when players return too early.
+
+**어디·무슨 근육**
+- 위치: 허벅지 뒤쪽. 엉덩이 아래 뼈(좌골결절)에서 시작해 무릎 뒤를 지나 정강이뼈·종아리뼈에 붙는다.
+- 근육: 대퇴이두근(biceps femoris, 바깥쪽) · 반건양근(semitendinosus, 안쪽 위) · 반막양근(semimembranosus, 안쪽 깊은 층). 고관절을 펴고 무릎을 굽힌다.
+- 집중: 전력 질주 중 부상은 대부분 대퇴이두근 장두(long head)다. 다리를 앞으로 뻗으며 발이 땅에 닿기 직전, 근육이 늘어나며 버티는 순간(편심성) 찢어진다. 그래서 늘어나면서 버티는 힘(Nordic curl, RDL)과 고관절 신전력, 골반 안정이 핵심이다.
+
+**촬영할 단계:** Phase 2 · Rebuild strength & length (weeks 2–4) — 늘어난 길이에서 버티는 힘을 만든다. 대퇴이두근 편심성 근력 + 고관절 신전력. 재발 방지의 핵심 단계.
+1. Single-leg Romanian deadlift (bodyweight → light load) — 영상 촬영 필요
+2. Nordic hamstring curl, eccentric only, 3×4–6 — 영상 촬영 필요
+3. Sliding leg curls on a towel or slider — 영상 촬영 필요
+
+<details><summary>전체 3단계</summary>
+
+- **Phase 1 · Protect & activate (days 1–7)** — 통증 없이 근육을 깨운다. 붓기·통증 관리, 등척성(움직임 없이 힘주기)으로 근육 위축 방지, 정상 보행 회복.: Pain-free isometric hamstring holds (bridge position, 5×20s) · Gentle hip hinge with no load · Walking at normal pace, no running
+- **Phase 2 · Rebuild strength & length (weeks 2–4)** — 늘어난 길이에서 버티는 힘을 만든다. 대퇴이두근 편심성 근력 + 고관절 신전력. 재발 방지의 핵심 단계.: Single-leg Romanian deadlift (bodyweight → light load) · Nordic hamstring curl, eccentric only, 3×4–6 · Sliding leg curls on a towel or slider
+- **Phase 3 · Return to sprinting (weeks 4+)** — 부상 당시 속도까지 단계적으로 노출한다. 60%→90% 스프린트, 감속·방향 전환까지 통과해야 복귀.: Progressive sprint build-ups: 60% → 70% → 80% → 90% over sessions · A-skips and high-speed leg swings · Deceleration and change-of-direction drills at full speed
+
+</details>
+
+**캡션 (EN)**
+```
+Savio (Tottenham Hotspur): hamstring injury. Here's what the comeback usually looks like.
+
+Most hamstring rehab has 3 stages. This is the one that gets rushed:
+Phase 2 · Rebuild strength & length (weeks 2–4)
+1. Single-leg Romanian deadlift (bodyweight → light load)
+2. Nordic hamstring curl, eccentric only, 3×4–6
+3. Sliding leg curls on a towel or slider
+
+⚠️ General training education, not medical advice. Injured? See a physio first.
+
+💬 Comment SPEED for my 6-week speed program (for healthy players).
+```
+**캡션 (ES)**
+```
+Savio (Tottenham Hotspur): lesión de isquiotibiales. Así suele ser la vuelta.
+
+La rehabilitación de isquiotibiales tiene 3 fases. Esta es la que más se apresura:
+1. Single-leg Romanian deadlift (bodyweight → light load)
+2. Nordic hamstring curl, eccentric only, 3×4–6
+3. Sliding leg curls on a towel or slider
+
+⚠️ Educación general, no consejo médico. ¿Lesionado? Consulta a un fisio primero.
+
+💬 Comenta VELOCIDAD para mi programa de velocidad de 6 semanas (para jugadores sanos).
+```
+**캡션 (DE)**
+```
+Savio (Tottenham Hotspur): Verletzung an der Oberschenkelrückseite (Hamstrings). So sieht das Comeback meistens aus.
 
 Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
 Phase 2 · Rebuild strength & length (weeks 2–4)
@@ -324,8 +324,8 @@ Phase 2 · Strength
 💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
 ```
 
-### 5. Kenneth Taylor · Lazio — 근육 (부위 미상) (경미 (2주 미만))
-- [Kenneth Taylor ruled out for Torino with a thigh edema](https://news.google.com/rss/articles/CBMingFBVV95cUxQeE42TEhkYVdKMGFKRElOX1AtUElHdi1NdEVPRk5GQ09aMXA1SkZGLWZnNllMQ2EzcVRnVFc0OU1lcld4SnVLX0JwTGJsdmhTQU9MX0I2SE4yQnJlWHhWNWpSS0w1blpTZm5Fa2FZN2pzVVd2WDV5bmpOck1yQ3JDcTdzZGFZLXk4ZFQ0TEQ0ckU0TEVtR19ldnFMZTlqZw?oc=5) · Serie A · Tu Futbolero
+### 5. Alexander Sorloth · Atletico Madrid — 근육 (부위 미상) (미상)
+- [Atletico Striker Alexander Sorloth suffers thigh injury in Champions League victory over Viking](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlFET0FadjM3VzJrckF1TUJZNVlNZzBIRkZkRnVyZ2liSWROM3F6d1FKaDBLTkpXdTBERUhTZ1FKTHY2MHNPVDJBbUZXcVJvUktGc1ZHa3JZZUp4bUlJWUF2eVNJaTAtTTdHam1hOVdFUDByZTIySGdVcVotSkFuYVpZT0taVl92OVdEaTZVZHI2TGlQOFc5a1hxUkdMYW5rMGdDWDJraV9QRWIzOVhsNEhNSEVBcF9YVVdEb3BmbjFxVkM0RXJkSHpvU2HSAcwBQVVfeXFMTzZRRE9BWnYzN1cya3JBdU1CWTVZTWcwSEZGZEZ1cmdpYklkTjNxendRSmgwS05KV3UwREVIU2dRSkx2NjBzT1QyQW1GV3FSb1JLRnNWR2tyWWVKeG1JSVlBdnlTSWkwLU03R2ptYTlXRVAwcmUyMkhnVXFaLUpBbmFaWU9LWlZfdjlXRGk2VWRyNkxpUDhXOWtYcVJHTGFuazBnQ1gya2lfUEViMzlYbDRITUhFQXBfWFVXRG9wZm4xcVZDNEVyZEh6b1Nh?oc=5) · La Liga · Tribuna.com
 - 콘텐츠 각도: Follow-up post once the club confirms the exact muscle.
 - 주의: Wait for the specific diagnosis before any detailed content.
 
@@ -334,10 +334,10 @@ Phase 2 · Strength
 - 근육: 미확정.
 - 집중: 정확한 부위가 확인되면 해당 항목으로 다시 알림이 간다. 그전에는 상세 콘텐츠를 만들지 않는다.
 
-**촬영할 단계:** Phase 3 · Speed — 스프린트와 포지션별 동작 복귀.
-1. Sprint build-ups — 영상 촬영 필요
-2. Plyometrics — 영상 촬영 필요
-3. Position-specific drills — 영상 촬영 필요
+**촬영할 단계:** Phase 2 · Eccentric strength — 해당 근육의 편심성 근력.
+1. Slow eccentric loading of the muscle — 영상 촬영 필요
+2. Single-leg strength work — 영상 촬영 필요
+3. Core — 영상 촬영 필요
 
 <details><summary>전체 3단계</summary>
 
@@ -349,13 +349,13 @@ Phase 2 · Strength
 
 **캡션 (EN)**
 ```
-Kenneth Taylor (Lazio): muscle (unspecified) injury. Here's what the comeback usually looks like.
+Alexander Sorloth (Atletico Madrid): muscle (unspecified) injury. Here's what the comeback usually looks like.
 
 Most muscle (unspecified) rehab has 3 stages. This is the one that gets rushed:
-Phase 3 · Speed
-1. Sprint build-ups
-2. Plyometrics
-3. Position-specific drills
+Phase 2 · Eccentric strength
+1. Slow eccentric loading of the muscle
+2. Single-leg strength work
+3. Core
 
 ⚠️ General training education, not medical advice. Injured? See a physio first.
 
@@ -363,12 +363,12 @@ Phase 3 · Speed
 ```
 **캡션 (ES)**
 ```
-Kenneth Taylor (Lazio): lesión de muscular. Así suele ser la vuelta.
+Alexander Sorloth (Atletico Madrid): lesión de muscular. Así suele ser la vuelta.
 
 La rehabilitación de muscular tiene 3 fases. Esta es la que más se apresura:
-1. Sprint build-ups
-2. Plyometrics
-3. Position-specific drills
+1. Slow eccentric loading of the muscle
+2. Single-leg strength work
+3. Core
 
 ⚠️ Educación general, no consejo médico. ¿Lesionado? Consulta a un fisio primero.
 
@@ -376,13 +376,13 @@ La rehabilitación de muscular tiene 3 fases. Esta es la que más se apresura:
 ```
 **캡션 (DE)**
 ```
-Kenneth Taylor (Lazio): Verletzung an der Muskel. So sieht das Comeback meistens aus.
+Alexander Sorloth (Atletico Madrid): Verletzung an der Muskel. So sieht das Comeback meistens aus.
 
 Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
-Phase 3 · Speed
-1. Sprint build-ups
-2. Plyometrics
-3. Position-specific drills
+Phase 2 · Eccentric strength
+1. Slow eccentric loading of the muscle
+2. Single-leg strength work
+3. Core
 
 ⚠️ Allgemeine Trainingsinfo, kein medizinischer Rat. Verletzt? Erst zum Physio.
 
@@ -391,12 +391,17 @@ Phase 3 · Speed
 
 ## 선수 미확인 (알림 보내지 않음)
 
-- La Liga: [Another Barcelona star ruled out of Atlético clash](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVVNHNHMtQkZIYnYxTDFvdWE3dWJjUWNxdjdtV1BncElEa19xaEhMcTVyM28yVmNaYzhzU093S1BCRTI5MHZKdFdmSnVQOW44NzNpMUZIbnlIcV9WanRRMXRDZTBHbG9QYWNkd3p4cHp2bXgtUGVtdzVhUHBPMUhaaVJxTHI3eFk?oc=5) (Yahoo)
-- Premier League: [Tottenham winger to miss festive period with hamstring injury](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVW9JUkxTQ0daeDlPc2tiUVdLVFk2b0d5UE9CRU50RktaVkJPMC1vMS14VEk2aEdJcjZsVU5TZkxURXRZRzFmOHZuRVNfQ2wxYVBRZDFPSnY5VjJBMjIxTG1SQkplcEdjMWo4VkkyMFczZFBxZEJSRExpMmtmQU5vMzFWZ1l5Vk45Y2JQcE9BZDE3bzRvYWZBSXlfZ3dBeHRteElWVEpJQ2VneWtPZ1VVRmQyc3FacFlSMEFXTHFoRDVuc3haUDlzOWpLYVNZdUFaRTNqb2dxcw?oc=5) (Flashscore UK)
 - Premier League: [Fulham player expected to miss festive period with groin injury](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYUt2UDlpM20yamE4V01hSU9LVmpHTnctUVhIWWptazRFWTNOM2tfRnZKQWh2aUppZVRrX045UjBvSlEzRU4zR0MyLTJfNE9XZzE2dmJkWDRJbWFERVFNM3VNak9uc282M1BqdUtFU1N0SHZlSWlXZklDeGwzQnczMUxlYnQ2c2JoOUpGdTFtRkp2NHR5S2xPNHF2QUswXzZYaklkZWVSUTlZaWdXU0FHT1dYVTdnWHpJTktWMjVUNGlmb1VCMlFycVE1N2VoYjZzNWp5QVBoVjVFYmZBYzFOamNxRXFNcUI2Z3piejNLTGs3S0dZckY4ZG9pdw?oc=5) (TribalFootball)
-- Premier League: [Roberto De Zerbi confirms Spurs injury blow ahead of Sunderland clash](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnM3T2JYTnFQM2lRem1HbzhSQUhGVnhlUnFGRkpicHFHazNROWdsa08zX0tvQXRISFNPQ2lFbThHN0FuUHU1OHFLajRaMGJ4X1dYUXVFMlFmanZmc0N4TlNucmxoMWZjbmE5dGhidExpRG9wQllBYW1LeHRTYWQ2cWVYR2djOGx3QlF6WGsyMjJfQjdkamc?oc=5) (Yahoo Sports)
+- La Liga: [Real Madrid pair set to miss Real Sociedad clash](https://getfootballnewsspain.com/real-madrid-pair-set-to-miss-real-sociedad-clash/) (Get Spanish Football News)
+- Bundesliga: [Two more injury concerns? Bayern Munich's worries grow after draw with HSV](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVXFUR1FBVS1tU28zSmVaMXhyTENQUzFlaW5LR08xb1kzTmRHbFN6cDUzdXJyYXk5RWdGa09kQTNUYU5TdTU0NGs1MUx0bk5JcG1CV1VjcVlFWElaZUFVT2RQWWM4RjlCdzBqWUM0TmFPU3VYTjh0ZFpublVNemlncmlYdi1sdTlvX1A2ZjlNQ29mNlYwX2YzbW92X0RydVE2X0VGdnhwdkl0VGpUbWh4SlFXRzAzNFp1X19lSEFjZklLTkJpQ2I2SE9IRE0?oc=5) (LiveScore)
+- Bundesliga: [Red card, draw and two injuries: Bayern Munich leave Hamburg with fresh wounds](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU3gzOEp1clN0MHltMEY0aG14VmJFVm1mM012NGNWN3Q2YkJjSnIxbnI0RmJ5YVppaFUtMzFJSHFmUl9yZWE1dXhieGpYZUhOdmJuREN2V3lrZEppVVMtcWRxRVYyTTVjNHlZWWVQMWFMQkJhZlpleVJudFdrMGtUSWc4MWJadkpHbTRnQWJ5clUwUGRHYXBHQnB6SElVZUp1VGRnMDduU0tqbTdKanA0Yi0zWWQzWTJFUFVtLWl3UEVaa3FKcHk0Rkd5SDQtNHZsZXc?oc=5) (LiveScore)
+- Premier League: [Roberto De Zerbi confirms Spurs injury blow ahead of Sunderland clash](https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1A1VG92YnRoSjVRSFRmelUxMGthS1BFMEJjenNpYThCMnRuVkx4Y3ozSWthZVFyOE9GRnJFMTAwb0JRNzItcUhQVWQwZXBzVE96bUZrOHZOTjR2aDFaTjdpWUhhOUR0ZGhEYWd6cjFMYzdaeHlNT1RnQ1dsRW9EMkVBQzYyOFNsRm41c01wRzBXSlh1UlpNNXdXLTZCblh4M1ViOQ?oc=5) (EPL Index)
+- Premier League: [Mauricio Pochettino confirms major Man United injury scare](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZVJrVFhVV1RRZDBTOFE4cGxaaF83eTZ0S1lnMEZnb0ZjV19udk9iUnMxVEE0Q29RNUZoY2dwOHczdUdWMndXUFhqWUtPZkItX0s3NzhtbE9hZS1pMzVhTjg3M1B3N2VOUGZzdXB4UXEtZjJuODBtS0x5Zkt1LTB6Q0xJLXIzaWxFaDJULTJmZ0Z4VUg5LVREXzlR?oc=5) (Yahoo Sports)
 - Ligue 1: [Injury curse hits PSG stars again: fresh blow before Lorient clash](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDNoUzVGR1RSeEZnY0phWXl2Y1lnaERsd0FDU1FRMnRIV1RYYXhHci0ybnNqY2daUElXbV9pUVkwZ2VRTGl5RGpzVWFnaXVRZGlJR1lKSXRtT05PR2dxcWZMTFVoNXdPc2pBMWpHcVAyS0VyenNqTE9MU0VwMi1wVy1RSUNzWDdlUllPT2pjUGQzSV9nbFRFbWw1dVFnM0FfQ3J3UTl2MEx2VkR0MnQ4dTNfTGFCb193Y1NRSDhhcw?oc=5) (LiveScore)
 - Bundesliga: [Bayern's 23-year-old midfielder sidelined again with hamstring injury](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnRmVWNtWnF2MHNJcWFKcy1qRUo4V0x1LVVEUEQ0ZnNzVzN5bUdvcjNYS2EzQWRJamRDcTVUTV9UNVlQdmFsdVpISkdlTmNBZmdOMFBRZmtKNE5DN1Zoc3lGZVc3c2hmZ3ZJZGhZdVl1SjQzcXdhQzdrcEZRdUh5RkcwVGEzSFJDUndpY1R1X1RlMnZGQjVVVHMwU2lYSGlyU0ZHdnVUWjU?oc=5) (Flashscore.com)
 - Ligue 1: [PSG announce new injury issue to explosive wide player who could miss tomorrow’s game](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA0U2J4ay15SWxwdGRlSHNRdmxHZkxlU005UG80eGxOdFp0UGRTdVc1bDBHcHBOWVFJUHFnVU1YR2pqakNtVDZlTjAweUEyckk3aVdkbGdkazhySFQzZ004dUR4b2p1ZnBHWEJTTUVDXzhmcVN0WWc0OFZRc251UXRoNGVSaE9zR0JpekV6MEFKczl3R1E?oc=5) (Yahoo Sports)
-- La Liga: [New injury worry for Barcelona ahead of Deportivo La Coruña clash](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQREhLQ250eXVsRmMtQU9rZm11ZEtyTDNuMlRTMDUwN0JNRGFEUDRFWlhoVFNIdTlqZ1ZTdW13a1Biem9XcGpTTERXd2xLM0cxY3Y0ckNuajZscVQ2a2ozOHJMYmVPcW9CeEk4bi1wTEtoMFJEM3J3bkkxbDZxd1VtR2pTSnVROWQyX3FBX1pmd3ZCaWRCRFluRWNWZmw1OGpvVHlUN0I3dzhaVTRWNm5PR180R3BGTjNh?oc=5) (Goal.com)
-- Serie A: [Vital Lazio Midfielder Ruled Out of Torino Trip Amid Injury Fears](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb2RpZ0lzRjlJTXo1TGpjSGhCcTNBNkJ3NnhWaXRpd2dKM1AtMGJQal9kZll4emxsc0owZy1uOGFVdzJOOWtScHdJQTJfRWgzWnJ5cjJHeHBOQXR3S2VneUFYXzMzdGdESzFZOWdVSzJOc0did2U5all5VC1kSXB2SlNLNk9fcWczcmlCWWhoN3pHcElCTmtINUI3LXJHTXYzQVRPTk9BOFBfaWc0NDV3OHlvam9kVG5zLXNrNUNJbTd6d3dKdDZFdw?oc=5) (LiveScore)
+- La Liga: [New injury worry for Barcelona ahead of Deportivo La Coruña clash](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSF9weHJFZm15VmdSZHJWTHRIVTB6ZWJ6cmJuZzVtN3F5TGRDVllZQWtyOGJmOXVvYmxRdnhaUXhkNnZpRER5ZkV5c2ZrcUJvRXhVeDVKd09vSkpCQXR1enNEamYwNHMwVEt0UUlJYngxdy0wV0JxWE1PVk1KdXR3UEFoWkZfVWowVk1FZmFZcFhSTVZFUVpHck9zM0RvOEhjXzV1YkNqd05BbkZpS1ZtWmUyZGdsa2xsS0RCbg?oc=5) (LiveScore)
+
+## 수집 오류
+
+- Google News 'Premier League ruled out injured': HTTP Error 429: Too Many Requests
