@@ -1,135 +1,134 @@
-# 주간 릴스 기획 — 2026-W48 (2026-11-23 생성)
+# 주간 릴스 기획 — 2026-W49 (2026-11-30 생성)
 
 > Claude가 작성한 초안. 게시 전 원우 님이 대사·운동을 검토. 선수 영상·사진 사용 금지, 의료 조언 아님 문구 유지.
 
 | 요일 | 슬롯 | 패턴 | 제목 |
 |---|---|---|---|
-| 화 | 1 | injury_react | 케인 발목 부상 리액션: 발목 염좌 재활 3단계 시연 |
-| 목 | 2 | stop_doing | 빨라지고 싶으면 높은 박스 점프 그만하세요: 첫 3걸음용 플라이오 |
-| 금 | 3 | test_yourself | 한 발 카프레이즈 25개 셀프 테스트 |
+| 화 | 1 | injury_react | [부상 리액트] 오스카 밥 사타구니(내전근) 부상, 복귀 3단계 로드맵 |
+| 목 | 2 | pov_session | [POV 세션] U-20 국가대표와 첫 3스텝 가속 훈련 |
+| 금 | 3 | mechanism_breakdown | [메커니즘] 강한 컷 한 번, 무릎이 안으로 무너질 때 |
 
-## 화 · 케인 발목 부상 리액션: 발목 염좌 재활 3단계 시연
-- 훅 EN: **Kane out for months with an ankle. Here's what rehab looks like.**
-- 훅 DE: Kane monatelang raus mit dem Knöchel. So läuft die Reha.
-- 훅 ES: Kane, meses fuera por el tobillo. Así es la rehabilitación.
-- 왜 통하나: @niklas.sportphysio·@e3rehab처럼 화제 부상 뉴스를 해부학 설명과 단계별 시연으로 바꾸는 패턴이에요. 스타 선수 클립은 팔로워 17명에 그쳤지만 Stability 데모는 51명을 얻었기 때문에, 선수 이름은 훅에만 쓰고 화면은 원우 님의 균형·호핑 시연이 중심이 되도록 짰어요.
-- 주의: 케인 선수 경기 영상·사진·구단 로고 사용 금지, 기사는 링크 참조만. 실제 진단명(하이 앵클 여부 등)은 보도되지 않았다면 단정하지 말 것. '일반 재활 흐름이며 의료 조언 아님' 문구를 화면과 캡션 모두에 유지.
-
-**구성 (초 단위)**
-| 초 | 화면에서 하는 것 | 한국어 대사 | 화면 자막 (EN) |
-|---|---|---|---|
-| 0-3 | 도르트문트 공원 잔디에서 정면 클로즈업, 휴대폰에 기사 헤드라인 텍스트만 보여주고(사진 없음) 바로 내림 | 해리 케인 선수가 발목 부상으로 몇 달 결장한다는 보도가 나왔어요. 여기 도르트문트에서 분데스리가 소식 보자마자 정리해 봤어요. | Kane: out 'several months' (ankle) — reported |
-| 3-9 | 맨발로 앉아 본인 발목 바깥 복사뼈 아래를 손가락으로 짚고, 발을 천천히 안쪽으로 꺾는 동작을 보여줌 | 발이 안쪽으로 꺾이면 바깥쪽 인대, 그러니까 ATFL이랑 CFL이 늘어나거나 찢어져요. 복사뼈 위쪽이 아프면 하이 앵클이라고 해서 회복이 더 오래 걸려요. | Outer ligaments: ATFL + CFL. Above the bone = high ankle |
-| 9-14 | 종아리 바깥쪽 비골근을 손으로 쓸어내리며 가리킴 | 인대는 한번 늘어나면 원래대로 잘 돌아오지 않아요. 그래서 종아리 바깥 근육인 비골근하고 균형 감각이 그 역할을 대신해 줘야 해요. | Ligaments stretch. Muscles + balance must take over. |
-| 14-22 | 빠른 컷: 앉아서 발목 알파벳 → 밴드 외번 → 한 발 서기 눈 뜨고에서 눈 감기로 전환 | 초반엔 통증 없는 범위에서 움직이고, 2주 차쯤부터는 밴드로 비골근을 키우고 한 발 균형을 눈 감고까지 가져가는 게 일반적인 흐름이에요. | Phase 1: move pain-free → Phase 2: strength + balance |
-| 22-27 | 측면 호핑 후 한 발로 딱 멈춰 2초 버티는 착지 3회, 측면 앵글 | 마지막이 방향 전환 단계예요. 발목 염좌가 자꾸 재발하는 이유가 바로 이 단계를 건너뛰기 때문이에요. | Phase 3: hops + stuck landings. Skip this = re-injury risk |
-| 27-30 | 카메라 쪽으로 걸어오며 손가락으로 댓글 가리킴 | 일반적인 재활 흐름이고 케인 선수 실제 프로그램도, 의료 조언도 아니에요. 단계별 체크리스트 받고 싶으면 댓글에 SPEED 남겨 주세요. | Comment SPEED (EN) / VELOCIDAD (ES) · Not medical advice |
-
-**운동**
-1. Band eversion/inversion — 3×15 each direction, pain-free · 무릎은 고정하고 발목만 바깥으로 천천히 밀어요
-2. Single-leg balance, eyes open → closed — 3×30s per leg · 발가락으로 바닥을 잡고, 눈 감아도 골반이 흔들리지 않게요
-3. Lateral hops with stuck landings — 3×5 per side, only after pain-free balance · 착지하면 무릎 살짝 굽혀서 2초 동안 그대로 멈춰요
-
-**촬영 메모**
-- 도르트문트 공원 잔디(배경에 지역 느낌), 정면 아이레벨 9:16 클로즈업
-- 앉은 자세 발목 해부학 설명: 바닥 높이 로우앵글, 맨발
-- 소품: 미니 저항 밴드, 휴대폰(기사 헤드라인 텍스트만, 선수 사진 노출 금지)
-- 호핑 착지: 측면 무릎 높이 앵글, 슬로모션 1컷
-
-**캡션 EN**
-```
-Harry Kane reportedly out 'several months' with an ankle injury. Here's how ankle sprain rehab generally progresses: protect & move → strength & balance → return to cutting. Ligaments don't fully bounce back, so peroneals and balance have to do the job. Source linked in bio/comments. General education, not medical advice and not Kane's actual program. Comment SPEED for the phase checklist.
-```
-**캡션 DE**
-```
-Harry Kane fällt laut Berichten 'mehrere Monate' mit einer Knöchelverletzung aus. So verläuft eine Sprunggelenk-Reha im Allgemeinen: schützen & bewegen → Kraft & Balance → zurück zu Richtungswechseln. Keine medizinische Beratung und nicht Kanes echtes Programm. Kommentiere SPEED für die Checkliste.
-```
-**캡션 ES**
-```
-Según la prensa, Harry Kane estará fuera 'varios meses' por una lesión de tobillo. Así suele progresar la rehabilitación de un esguince: proteger y mover → fuerza y equilibrio → volver a los cambios de dirección. Información general, no es consejo médico ni el programa real de Kane. Comenta VELOCIDAD y te mando la checklist.
-```
-해시태그: #anklerehab #anklesprain #returntoplay #footballrehab #bundesliga #footballfitness #injuryprevention #fisioterapiadeportiva #readaptacion #dortmund
-
-## 목 · 빨라지고 싶으면 높은 박스 점프 그만하세요: 첫 3걸음용 플라이오
-- 훅 EN: **Stop doing high box jumps if you want to get faster.**
-- 훅 DE: Hör auf mit hohen Box Jumps, wenn du schneller werden willst.
-- 훅 ES: Deja de hacer saltos al cajón alto si quieres ser más rápido.
-- 왜 통하나: 'Stop doing X' 반론형 훅은 @tomjoycefitness·@ycg_performance_official 같은 S&C 계정에서 댓글 논쟁을 만드는 검증된 패턴이에요. 채널에서 팔로워를 가장 많이 가져온 Plyometrics(126명) 데모를 가속(첫 3걸음) 주제와 묶어서 노장비로 시연해요.
-- 주의: 벤치 점프 시연 시 미끄럽지 않은 고정 벤치 사용, 안전 확인. '박스 점프는 나쁘다'로 단정하지 말고 목적 차이로 표현. 음악은 인스타 라이브러리 음원만 사용.
+## 화 · [부상 리액트] 오스카 밥 사타구니(내전근) 부상, 복귀 3단계 로드맵
+- 훅 EN: **Up to 12 games out with a groin injury? Here's the rebuild.**
+- 훅 DE: Bis zu 12 Spiele raus mit Leiste? So läuft der Aufbau.
+- 훅 ES: ¿Hasta 12 partidos fuera por la ingle? Así se reconstruye.
+- 왜 통하나: @e3rehab·@niklas.sportphysio식 '해부학 짚기 → 단계별 시연' 포맷에 뉴스 24시간 훅을 얹어, 스타 이름 대신 원우 님 시연이 화면을 채우게 했습니다. 채널 데이터상 스타 클립은 팔로워 17명에 그쳤지만 Stability(51) 시연이 잘 먹혔기 때문에, 선수는 첫 1초 텍스트로만 쓰고 나머지는 안정성·내전근 드릴 시연으로 구성합니다.
+- 주의: 선수 경기 영상·사진·구단 로고 사용 금지, 기사 링크로만 참조. '최대 12경기'는 보도 인용임을 명시하고 진단·복귀일 예측 금지. 'Not medical advice' 문구 영상·캡션 모두 유지. 뉴스 발생 24시간 이내 게시, 캐러셀과 릴스 동시 업로드, 캐러셀 마지막 장에 CTA.
 
 **구성 (초 단위)**
 | 초 | 화면에서 하는 것 | 한국어 대사 | 화면 자막 (EN) |
 |---|---|---|---|
-| 0-3 | 높은 벤치 위로 점프한 뒤 깊게 쪼그려 착지, 화면에 빨간 X 표시 | 빨라지고 싶어서 높은 박스 점프만 하고 계시다면, 잠깐만요. | ❌ High box jumps for speed |
-| 3-9 | 벤치 위 착지 자세를 정지 화면처럼 유지하며 무릎 각도를 손으로 가리킴 | 높은 박스는 사실 점프 높이보다 무릎을 얼마나 끌어올리느냐 테스트예요. 그리고 축구 첫 3걸음은 지면에 닿는 시간이 아주 짧고 몸이 앞으로 기울어져 있어요. | Sprint = short ground contact + forward lean |
-| 9-15 | 제자리 포고 호핑, 발목 클로즈업 슬로모션 | 대신 이거 하세요. 첫 번째, 포고 호핑. 무릎은 거의 안 굽히고 발목 스프링으로 바닥을 빠르게 튕겨요. | ✅ 1. Pogo hops — quick, stiff ankles |
-| 15-21 | 제자리 멀리뛰기 후 착지에서 2초 정지, 측면 앵글 | 두 번째, 브로드 점프 후 착지에서 멈추기. 위가 아니라 앞으로 미는 힘을 만드는 거예요. | ✅ 2. Broad jump + stick |
-| 21-27 | 벽에 손 짚고 45도 기울인 채 무릎 교대로 들어올리는 월 드라이브 → 바로 3걸음 스타트 | 세 번째, 벽 짚고 드라이브. 첫 3걸음 각도를 몸에 익히고 바로 짧게 출발해 보세요. | ✅ 3. Wall drive → 3-step start |
-| 27-30 | 카메라 앞으로 다가와 손가락으로 댓글 가리킴 | 박스 점프가 나쁜 건 아니고, 목적이 다르다는 거예요. 첫 3걸음 프로그램 받고 싶으면 댓글에 SPEED 남겨 주세요. | Comment SPEED / VELOCIDAD for the first-3-steps plan |
+| 0-2 | 정면 미디엄샷, 원우 님이 자신의 허벅지 안쪽 위를 손으로 짚으며 카메라를 봄 | 풀럼의 오스카 밥 선수가 사타구니 부상으로 최대 12경기까지 빠질 수 있다는 보도가 나왔어요. | Groin injury: up to 12 games out (reports) |
+| 2-8 | 허벅지 안쪽에 키네시오 테이프로 치골→허벅지 안쪽 라인을 표시하며 설명 | 내전근은 골반 앞 아래 치골에서 허벅지 안쪽으로 내려가는 근육이에요. 특히 장내전근을 제일 자주 다치는데요, 킥하고 옆으로 밀고 방향 바꿀 때 골반을 잡아주는 역할을 해요. | Adductor longus = most commonly hurt |
+| 8-14 | 바닥에 누워 무릎 사이 공 끼우고 조이기, 이어서 데드버그 | 1단계는 진정시키기예요. 공을 무릎 사이에 끼우고 아프지 않은 선에서 30초씩 조여주고, 데드버그로 복근을 같이 깨워요. | Phase 1 · Calm it down |
+| 14-21 | 벤치에서 코펜하겐 플랭크 숏레버(무릎 지지) → 롱레버(발목 지지) 전환 시연, 측면 클로즈업 | 2단계는 근력이에요. 코펜하겐 플랭크를 무릎으로 짧게 시작해서 발목까지 길게 늘려가요. 이 운동이 내전근 부상을 크게 줄였다는 연구도 있어요. | Phase 2 · Copenhagen: short → long lever |
+| 21-27 | 잔디에서 래터럴 셔플 → 크로스오버 스텝 → 짧은 패스 킥 | 3단계는 축구 부하예요. 옆으로 움직이는 스텝부터 시작해서, 짧은 패스에서 긴 패스로 킥을 천천히 늘려가요. | Phase 3 · Shuffles → passes → cutting |
+| 27-30 | 카메라 앞으로 걸어와 정면 마무리 | 단계별 전체 플랜이 필요하시면 댓글에 SPEED 남겨주세요. 개인 상태는 꼭 전문가와 확인하세요. | Comment SPEED · Not medical advice |
 
 **운동**
-1. Pogo hops — 3×15 contacts, full rest · 발뒤꿈치는 살짝 떠 있고, 바닥이 뜨겁다고 생각하고 빠르게 튕겨요
-2. Broad jump + stick — 3×4, rest 60s · 팔을 크게 써서 앞으로 밀고, 착지에서 무릎이 안으로 모이지 않게요
-3. Wall drive → 3-step start — 3×6 drives + 1 start per side · 머리부터 뒤꿈치까지 일직선, 발은 엉덩이 아래로 찍어요
+1. Adductor isometric ball squeeze — 5×30s, pain ≤3/10 · 숨 참지 말고, 아프지 않은 힘으로만 조여주세요.
+2. Copenhagen plank (short → long lever) — 3×15-20s each side, short lever first · 골반이 처지지 않게 몸을 일자로, 무릎 지지부터 시작하세요.
+3. Lateral lunge, slow — 3×6 each side, 3s down · 엉덩이를 뒤로 빼고 안쪽 허벅지가 늘어나는 걸 느끼면서 천천히 내려가세요.
 
 **촬영 메모**
-- 축구장 사이드라인 또는 공원, 공원 벤치를 박스 대용으로 사용
-- 정면 전신 9:16 + 발목 바닥 높이 슬로모션 1컷
-- 월 드라이브는 측면 허리 높이 앵글로 몸 각도 강조
-- 소품: 콘 2개(3걸음 거리 표시)
+- 도르트문트 실내 체육관: 정면 미디엄샷(해부학 설명), 매트·축구공·키네시오 테이프
+- 벤치 옆 측면 로우앵글: 코펜하겐 플랭크 숏→롱 레버
+- 인조잔디 구장 와이드샷: 셔플·크로스오버·패스 킥, 콘 4개
+- 캐러셀용 세로 스틸컷 6장(해부도 텍스트·Phase 1~3·마지막 장 CTA) 같은 세션에서 촬영
 
 **캡션 EN**
 ```
-High box jumps aren't bad — they just don't train what your first 3 steps need: short ground contact and pushing forward. Try pogo hops, broad jump + stick, and wall drives. Which one surprised you? Comment SPEED for the full first-3-steps plan. Not medical advice; train within your ability.
+Reports say Oscar Bobb (Fulham) could miss up to 12 games with a groin injury (source linked in bio/stories, no footage used). Groin = adductors, the muscles that hold your pelvis when you kick and cut. Here's a typical 3-phase path: calm it down → strength (Copenhagen plank) → football loads. Swipe the carousel for the full breakdown. Comment SPEED and I'll send you the plan. Educational only, not medical advice. See a qualified professional for your own injury.
 ```
 **캡션 DE**
 ```
-Hohe Box Jumps sind nicht schlecht – sie trainieren nur nicht, was deine ersten 3 Schritte brauchen: kurze Bodenkontakte und Vortrieb nach vorne. Probier Pogo Hops, Broad Jump + Stick und Wall Drives. Kommentiere SPEED für den kompletten Plan. Keine medizinische Beratung.
+Laut Berichten fällt Oscar Bobb (Fulham) mit einer Leistenverletzung bis zu 12 Spiele aus (Quelle verlinkt, keine Spielszenen). Leiste = Adduktoren – sie stabilisieren dein Becken beim Schuss und Richtungswechsel. Typischer Aufbau in 3 Phasen: beruhigen → Kraft (Copenhagen Plank) → Fußballbelastung. Swipe durchs Karussell. Kommentiere SPEED für den Plan. Nur zur Info, keine medizinische Beratung.
 ```
 **캡션 ES**
 ```
-Los saltos al cajón alto no son malos, pero no entrenan lo que piden tus primeros 3 pasos: contactos cortos y empuje hacia delante. Prueba pogo hops, salto horizontal con aterrizaje y wall drives. Comenta VELOCIDAD y te mando el plan completo. No es consejo médico.
+Según informes, Oscar Bobb (Fulham) podría perderse hasta 12 partidos por una lesión en la ingle (fuente enlazada, sin imágenes de partidos). Ingle = aductores, los músculos que sujetan tu pelvis al chutar y cambiar de dirección. Ruta típica en 3 fases: calmar → fuerza (plancha Copenhague) → cargas de fútbol. Desliza el carrusel. Comenta VELOCIDAD y te envío el plan. Solo educativo, no es consejo médico.
 ```
-해시태그: #footballspeed #acceleration #plyometrics #speedtraining #footballtraining #firststep #nogymworkout #entrenamientofutbol #velocidad #soccertraining
+해시태그: #groininjury #adductor #copenhagenplank #footballrehab #returntoplay #lesiondeaductor #readaptacion #fussballreha #premierleague #alphafootballrehab
 
-## 금 · 한 발 카프레이즈 25개 셀프 테스트
-- 훅 EN: **Can you do 25 single-leg calf raises? If not, watch this.**
-- 훅 DE: Schaffst du 25 einbeinige Wadenheben? Wenn nicht, schau zu.
-- 훅 ES: ¿Puedes hacer 25 elevaciones de talón a una pierna? Mira esto.
-- 왜 통하나: @e3rehab·@medspired에서 자주 쓰는 셀프 테스트 챌린지로, 시청자가 직접 해보고 댓글에 숫자를 남기게 만드는 참여형 포맷이에요. 화요일 발목 리액션과 연결되는 종아리·발목 주제이고, Stability 데모(51명)처럼 원우 님 실사 시연이 화면 대부분을 차지해요.
-- 주의: 기준 숫자(20/25)는 일반적인 참고치로 표현하고 진단처럼 말하지 말 것. 아킬레스·종아리 통증이 있는 사람은 테스트하지 말라는 문구 권장. '의료 조언 아님' 화면·캡션 유지.
+## 목 · [POV 세션] U-20 국가대표와 첫 3스텝 가속 훈련
+- 훅 EN: **POV: speed session with a U-20 international.**
+- 훅 DE: POV: Speed-Training mit einem U-20-Nationalspieler.
+- 훅 ES: POV: sesión de velocidad con un internacional sub-20.
+- 왜 통하나: @ycg_performance_official·@marcusriosofficial식 '실제 세션 POV' 포맷으로 U-20 코칭이라는 차별점을 신뢰 장치로 씁니다. 채널 최고 성과인 Plyometrics(팔로워 126)를 세션 중심 드릴로 넣고, 원우 님이 먼저 시연하는 구조로 실사 70% 이상을 지킵니다.
+- 주의: U-20 선수(미성년일 경우 보호자 포함) 서면 촬영·게시 동의 필수, 얼굴·실명·소속팀 노출 여부를 동의서에 명시. 대표팀·협회 엠블럼이 있는 훈련복은 피하기. 실제 경기 장면 사용 금지. 의료 표현 없음.
 
 **구성 (초 단위)**
 | 초 | 화면에서 하는 것 | 한국어 대사 | 화면 자막 (EN) |
 |---|---|---|---|
-| 0-3 | 계단 끝에 한 발로 서서 카프레이즈 시작, 화면에 카운터 0/25 | 한 발 카프레이즈 25개, 지금 같이 해 보세요. | Single-leg calf raise test: 0/25 |
-| 3-10 | 정확한 자세로 반복하며 카운터 빠르게 올라감(속도 편집), 손가락 하나만 벽에 대기 | 규칙은 간단해요. 손가락 하나로만 벽 짚고, 끝까지 올라가고 끝까지 내려가요. 무릎은 펴고, 반동은 금지예요. | Rules: full range · knee straight · no bouncing |
-| 10-15 | 카운터 25 도달 후 카메라 보며 종아리 가리킴, 화면에 기준표 | 20개 아래이거나 좌우 차이가 크면 종아리랑 발목 쪽 힘이 부족할 수 있다는 신호예요. 질주하고 방향 바꿀 때 이 근육이 정말 많이 버텨 줘요. | <20 or big L/R gap? Your calves need work |
-| 15-21 | 한 발 카프레이즈를 3초 동안 천천히 내리는 시연, 측면 클로즈업 | 첫 번째, 천천히 내리는 한 발 카프레이즈. 올라갈 땐 한 번에, 내려올 땐 3초 세면서요. | Fix 1: Slow single-leg calf raise (3s down) |
-| 21-26 | 벽에 기대 무릎 굽힌 카프레이즈 → 포고 호핑으로 연결 | 두 번째, 무릎 굽히고 카프레이즈로 가자미근까지 챙기고요. 통증 없이 되면 마지막으로 포고 호핑으로 탄성을 더해요. | Fix 2: Bent-knee raise · Fix 3: Pogo hops |
-| 26-30 | 카메라 앞으로 와서 손가락으로 댓글 가리킴 | 몇 개 하셨는지 댓글에 숫자 남겨 주시고, 4주 종아리 플랜 원하시면 SPEED도 같이 써 주세요. 의료 조언은 아니에요. | Comment your number + SPEED / VELOCIDAD · Not medical advice |
+| 0-2 | 원우 님 시점(가슴 마운트)으로 콘 세팅된 잔디 위, 선수는 뒷모습·발만 보임 | 오늘은 U-20 국가대표 선수랑 하는 실제 스피드 세션이에요. | POV: real session, U-20 international |
+| 2-8 | 원우 님이 정면에서 포고 홉 시연 후 선수 발 클로즈업으로 따라 하기 | 시작은 포고 홉이에요. 발목을 스프링처럼 써서 바닥에 닿는 시간을 최대한 짧게 가져가요. | 1 · Pogo hops – stiff ankles, quick contacts |
+| 8-15 | 원우 님이 펜스에 손 짚고 월 드라이브 시연, 측면 앵글 | 다음은 월 드라이브예요. 몸을 사선으로 기울이고 무릎을 앞으로 강하게 끌어올려요. 첫 스텝 자세를 몸에 익히는 거예요. | 2 · Wall drive – shin angle = first step |
+| 15-23 | 원우 님이 폴링 스타트 시연 → 선수가 10m 스프린트, 원우 님 코칭 손짓 | 마지막은 폴링 스타트예요. 넘어지듯 기울였다가 첫 세 걸음을 짧고 강하게 밀어줘요. 보폭 욕심내면 오히려 느려져요. | 3 · Falling start – first 3 steps, short & powerful |
+| 23-27 | 원우 님이 카메라 보며 손가락 세 개 펴고 요약 | 정리하면 발목, 각도, 첫 세 걸음이에요. 장비 없이 어디서든 할 수 있어요. | Ankles · Angle · First 3 steps |
+| 27-30 | 정면 클로즈업 마무리 | 이 세션 전체 루틴이 필요하시면 댓글에 SPEED 남겨주세요. | Comment SPEED for the full session |
 
 **운동**
-1. Slow single-leg calf raise (eccentric) — 3×8-12 per leg, 3s lowering · 엄지발가락 쪽으로 밀어 올리고, 발목이 바깥으로 꺾이지 않게요
-2. Bent-knee calf raise — 3×12 per leg · 무릎 굽힌 각도를 끝까지 유지해서 가자미근을 느껴요
-3. Pogo hops — 3×20s, only if pain-free · 짧고 가볍게, 소리 안 나게 착지해요
+1. Pogo hops — 3×15 contacts, full rest · 뒤꿈치 살짝 들고, 바닥이 뜨겁다고 생각하고 짧게 튀어주세요.
+2. Wall drive (march → switches) — 3×5 each leg · 머리부터 발목까지 일자로 기울이고 무릎을 앞으로 강하게 올리세요.
+3. Falling start to 10m — 4×10m, 90s rest · 넘어지기 직전에 출발, 첫 세 걸음은 짧고 땅을 뒤로 미세요.
 
 **촬영 메모**
-- 아파트 계단 또는 경기장 관중석 계단 끝, 측면 무릎 높이 앵글
-- 정면 전신 9:16로 카운터 그래픽 넣을 공간 확보
-- 발목 클로즈업 슬로모션(좌우 차이 설명용)
-- 소품: 없음(벽, 계단만)
+- 도르트문트 인조잔디 구장 저녁 조명, 콘 6개·미니 허들 없음
+- 원우 님 가슴 마운트 POV(고프로) + 측면 삼각대 로우앵글
+- 선수는 서면 동의 후 발·뒷모습 위주 촬영, 얼굴·이름·소속 노출은 동의 범위 내에서만
+- 원우 님 정면 시연 컷을 각 드릴 앞에 배치해 실사 비중 70% 이상 확보
 
 **캡션 EN**
 ```
-Self-test: how many single-leg calf raises can you do? Full range, knee straight, one finger on the wall. Under 20 or a big left/right gap? Start with slow single-leg raises, bent-knee raises, then pogo hops. Drop your number below + comment SPEED for the 4-week calf plan. Not medical advice — stop if it hurts.
+A real speed session with a U-20 international, filmed in Dortmund. No gym, no fancy gear. Just: 1) pogo hops for stiff ankles, 2) wall drives for the first-step angle, 3) falling starts to own your first 3 steps. Short, powerful steps beat long reaching ones. Comment SPEED and I'll send you the full session.
 ```
 **캡션 DE**
 ```
-Selbsttest: Wie viele einbeinige Wadenheben schaffst du? Volle Bewegung, Knie gestreckt, ein Finger an der Wand. Unter 20 oder großer Seitenunterschied? Fang mit langsamen einbeinigen Wadenheben an. Schreib deine Zahl + SPEED in die Kommentare. Keine medizinische Beratung.
+Echtes Speed-Training mit einem U-20-Nationalspieler, gefilmt in Dortmund. Kein Gym, kein Equipment. 1) Pogo Hops für steife Sprunggelenke, 2) Wall Drives für den Winkel beim ersten Schritt, 3) Falling Starts für die ersten 3 Schritte. Kurz und kraftvoll schlägt lang und weit. Kommentiere SPEED für die komplette Einheit.
 ```
 **캡션 ES**
 ```
-Test: ¿cuántas elevaciones de talón a una pierna haces? Recorrido completo, rodilla estirada, un dedo en la pared. ¿Menos de 20 o mucha diferencia entre piernas? Empieza con elevaciones lentas, con rodilla flexionada y luego pogo hops. Deja tu número y comenta VELOCIDAD para el plan de 4 semanas. No es consejo médico.
+Sesión real de velocidad con un internacional sub-20, grabada en Dortmund. Sin gimnasio, sin material. 1) Pogo hops para tobillos rígidos, 2) wall drives para el ángulo del primer paso, 3) salidas en caída para dominar tus primeros 3 pasos. Pasos cortos y potentes ganan a zancadas largas. Comenta VELOCIDAD y te envío la sesión completa.
 ```
-해시태그: #calfraise #selftest #calfstrength #anklestrength #footballfitness #injuryprevention #returntoplay #futbolistas #readaptacion #footballrehab
+해시태그: #speedtraining #acceleration #firststep #footballtraining #plyometrics #entrenamientodevelocidad #futbol #schnelligkeitstraining #dortmund #alphafootballrehab
+
+## 금 · [메커니즘] 강한 컷 한 번, 무릎이 안으로 무너질 때
+- 훅 EN: **One hard cut. Knee caves in. Here's what gave way.**
+- 훅 DE: Ein harter Cut. Knie knickt ein. Das hat nachgegeben.
+- 훅 ES: Un corte brusco. La rodilla cede. Esto es lo que falló.
+- 왜 통하나: 채널 실데이터 Doué 게시물(99K 조회·2.6K 공유)처럼 선수 이름이 아닌 '동작'을 훅으로 써서 모든 축구인이 자기 일로 느끼게 합니다. Change of Direction 시연(팔로워 55)과 @e3rehab식 슬로모션 메커니즘 설명을 결합해 원우 님이 직접 '나쁜 착지 vs 좋은 착지'를 재현합니다.
+- 주의: 특정 선수 뉴스와 연결할 경우 발생 24시간 이내 게시, 이름은 캡션 텍스트·링크로만 언급하고 경기 영상·사진 사용 금지, 진단명(ACL 파열 등) 단정 금지. 뉴스가 없으면 선수 언급 없이 일반 메커니즘으로 게시. '흔히 설명되는 패턴' 표현 유지, 예방 보장·치료 표현 금지, Not medical advice 문구 유지. 캐러셀+릴스 동시 게시, 마지막 장 CTA.
+
+**구성 (초 단위)**
+| 초 | 화면에서 하는 것 | 한국어 대사 | 화면 자막 (EN) |
+|---|---|---|---|
+| 0-2 | 원우 님이 콘 앞에서 컷 동작을 슬로모션으로 재현, 무릎이 안쪽으로 들어가는 순간 정지 화면 | 강하게 방향 바꾸는 한 번, 디딘 발 하나. 무릎에서 이런 일이 생겨요. | One cut. One planted foot. |
+| 2-9 | 정지 화면 위에 발-무릎-골반 라인 그래픽, 원우 님이 자기 무릎을 손으로 가리킴 | 흔히 설명되는 패턴은 이래요. 발은 바닥에 고정되어 있는데 몸통은 계속 돌고, 무릎이 안쪽으로 무너지면서 비틀림이 한꺼번에 들어가요. | Foot fixed + trunk rotates + knee caves = high load |
+| 9-15 | 나쁜 예(무릎 안쪽, 상체 뒤로) vs 좋은 예(무릎-발끝 정렬, 골반 낮게) 좌우 분할 시연 | 차이는 정렬이에요. 무릎이 발끝 방향을 따라가고, 골반을 낮추고, 상체가 방향을 리드하면 부하가 훨씬 잘 분산돼요. | Bad vs good: knee tracks over toes |
+| 15-24 | 스냅다운 스틱 → 래터럴 바운드 스틱 → 싱글레그 RDL 연속 시연 | 그래서 저는 감속부터 가르쳐요. 내려서 멈추는 연습, 옆으로 뛰어 한 발로 버티는 연습, 그리고 한 발 균형 근력이에요. | Train the brake before the gas |
+| 24-30 | 정면 클로즈업 마무리 | 방향 전환 감속 루틴이 필요하시면 댓글에 SPEED 남겨주세요. 의료 조언은 아니에요. | Comment SPEED · Not medical advice |
+
+**운동**
+1. Snap-down to stick — 3×5, hold 2s · 소리 없이 착지하고, 무릎이 발끝 방향을 보게 2초 버티세요.
+2. Lateral bound and stick — 3×4 each side · 옆으로 뛰고 한 발로 착지, 무릎이 안으로 들어가지 않게 멈추세요.
+3. Single-leg RDL — 3×8 each side, slow · 골반을 수평으로 유지하고 엉덩이 뒤로 접듯이 내려가세요.
+
+**촬영 메모**
+- 인조잔디 구장 콘 2개, 측면·정면 2캠(슬로모션 120fps)
+- 무릎 높이 로우앵글 클로즈업으로 디딘 발 착지 순간 촬영
+- 좌우 분할용 나쁜 예/좋은 예 동일 앵글 반복 촬영
+- 캐러셀 5장(메커니즘 그래픽·좋은 정렬·드릴 3개·마지막 장 CTA)
+
+**캡션 EN**
+```
+One hard cut, one planted foot. The commonly described pattern: foot stays fixed, trunk keeps rotating, knee caves in. That combination puts a lot of load through the knee. What helps: knee tracking over toes, hips low, chest leading the turn, and training deceleration before speed. Drills: snap-down stick, lateral bound stick, single-leg RDL. Swipe the carousel. Comment SPEED for my deceleration routine. Educational only, not medical advice.
+```
+**캡션 DE**
+```
+Ein harter Cut, ein fixierter Fuß. Das typische Muster: Der Fuß bleibt stehen, der Oberkörper dreht weiter, das Knie knickt nach innen. Das bringt viel Last aufs Knie. Was hilft: Knie über den Zehen, Hüfte tief, Oberkörper führt die Drehung, und zuerst Abbremsen trainieren. Drills: Snap-down Stick, Lateral Bound Stick, einbeiniges RDL. Kommentiere SPEED für meine Bremsroutine. Keine medizinische Beratung.
+```
+**캡션 ES**
+```
+Un corte brusco, un pie plantado. El patrón que se describe a menudo: el pie se queda fijo, el tronco sigue girando y la rodilla se va hacia dentro. Esa combinación carga mucho la rodilla. Lo que ayuda: rodilla alineada con la punta del pie, cadera baja, el pecho dirige el giro y entrenar la frenada antes que la velocidad. Ejercicios: snap-down, salto lateral con bloqueo, peso muerto a una pierna. Comenta VELOCIDAD para mi rutina de frenado. Solo educativo, no es consejo médico.
+```
+해시태그: #changeofdirection #deceleration #kneeinjury #injuryprevention #footballrehab #cambiodedireccion #prevencionlesiones #knieverletzung #returntoplay #alphafootballrehab

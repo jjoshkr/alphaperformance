@@ -54,5 +54,19 @@
  {
   "week": "2026-W48",
   "pattern": "test_yourself"
+ },
+ {
+  "week": "2026-W49",
+  "pattern": "pov_session",
+  "player_key": "bobb",
+  "titles": [
+   "[부상 리액트] 오스카 밥 사타구니(내전근) 부상, 복귀 3단계 로드맵",
+   "[POV 세션] U-20 국가대표와 첫 3스텝 가속 훈련",
+   "[메커니즘] 강한 컷 한 번, 무릎이 안으로 무너질 때"
+  ]
+ },
+ {
+  "week": "2026-W49",
+  "pattern": "mechanism_breakdown"
  }
 ]
