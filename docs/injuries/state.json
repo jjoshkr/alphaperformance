@@ -13389,6 +13389,440 @@
     "summary_en": "Andrews updated on the injuries of Wilson and Yarmoliuk.",
     "extractor": "claude"
    }
+  },
+  "title:watchhansiflickwasterrifiedanotherbarcelonastarsufferedaninjuryvsdepor": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Flick appeared worried as Frenkie de Jong picked up a new injury in Barcelona's 5-1 win over Deportivo.",
+    "extractor": "claude"
+   }
+  },
+  "title:frenkiedejonginjurydisruptshansiflicksplansforbarcelonavsatletico": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong's injury affects Barcelona's preparations for the Atletico match.",
+    "extractor": "claude"
+   }
+  },
+  "title:bayernmunichsjamalmusialacouldmissuptoeightweeksininjurysetback": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 8,
+    "duration_phrase": "eight weeks",
+    "summary_en": "Musiala may be sidelined for as long as eight weeks after a setback.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonastarruledoutuntil2027withinjury": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An unnamed Barcelona player will be out until 2027 due to injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:frenchligue1clubfearsthatdanishdefensiveaceisoutforextendedperiod": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Ligue 1 club fears a long absence for a Danish defender.",
+    "extractor": "claude"
+   }
+  },
+  "title:injuryupdatebayernmunichstarjamalmusialacouldmissuptoeightweeks": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 8,
+    "duration_phrase": "eight weeks",
+    "summary_en": "Musiala could be out for up to eight weeks.",
+    "extractor": "claude"
+   }
+  },
+  "jong:calf": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "title": "Barcelona's Frenkie de Jong out five to six weeks with calf muscle injury"
+  },
+  "title:barcelonasfrenkiedejongoutfivetosixweekswithcalfmuscleinjury": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "moderate",
+    "duration_weeks": 6,
+    "duration_phrase": "six weeks",
+    "summary_en": "De Jong faces five to six weeks out with a calf muscle problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:hansiflickconfirmscriticalbarcelonainjuryblowjustdaysbeforeatleticocla": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Flick confirmed a significant injury to a Barcelona player before the Atletico game.",
+    "extractor": "claude"
+   }
+  },
+  "jong:muscle_general": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "title": "Frenkie de Jong out for about a month with muscle injury, to miss Atlético and Manchester City"
+  },
+  "title:frenkiedejongoutforaboutamonthwithmuscleinjurytomissatlticoandmanchest": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "muscle_general",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": "a month",
+    "summary_en": "De Jong will miss roughly a month with a muscle problem, including Atlético and Manchester City games.",
+    "extractor": "claude"
+   }
+  },
+  "britschgi:hip": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "title": "Parma's Sascha Britschgi out with low-grade strain to right thigh flexor"
+  },
+  "title:parmassaschabritschgioutwithlowgradestraintorightthighflexor": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Sascha Britschgi",
+    "club": "Parma",
+    "league": "Serie A",
+    "body_part": "hip",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Britschgi is sidelined with a mild right thigh flexor strain.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonarulefrenkiedejongoutforamonthwithcalfinjury": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": "a month",
+    "summary_en": "Barcelona say De Jong is out about a month with a calf issue.",
+    "extractor": "claude"
+   }
+  },
+  "title:justinbarcelonamidfielderoutforfiveweeksafterinjuryblowvsdeportivo": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 5,
+    "duration_phrase": "five weeks",
+    "summary_en": "A Barcelona midfielder is out five weeks after an injury against Deportivo.",
+    "extractor": "claude"
+   }
+  },
+  "title:enzolefeeinjuryupdatesunderlandmidfielderatynewearderbydoubt": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Enzo Le Fée",
+    "club": "Sunderland",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Le Fée is doubtful for the derby due to injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonamidfieldshakendejongoutforatleticomadridclash": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong will miss the Atletico game.",
+    "extractor": "claude"
+   }
+  },
+  "title:oscarbobbruledoutoffulhamactionwithgroininjury": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Oscar Bobb",
+    "club": "Fulham",
+    "league": "Premier League",
+    "body_part": "groin",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bobb is out with a groin problem.",
+    "extractor": "claude"
+   }
+  },
+  "vukovi:unknown": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "title": "Hurzeler admits Vuskovic injury 'doesn't look great'"
+  },
+  "title:hurzeleradmitsvuskovicinjurydoesntlookgreat": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Luka Vušković",
+    "club": "Brighton",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Hürzeler said Vušković's injury looks concerning.",
+    "extractor": "claude"
+   }
+  },
+  "title:arbeloadiscussesbournemouthlossandbobbinjuryblow": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Oscar Bobb",
+    "club": "Fulham",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Arbeloa addressed a defeat and Bobb's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:bayernconfirmjamalmusialaoutindefinitelyafternewrightthighinjury": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bayern say Musiala is out indefinitely with a right thigh problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:arsenalsettimelinefordeclanricesinjuryabsence": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Declan Rice",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Arsenal have outlined how long Rice will be out.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonafacemajormidfielddecisionaskeystarruledoutofatleticomadridcla": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A key Barcelona player misses the Atletico match.",
+    "extractor": "claude"
+   }
+  },
+  "title:lukavuskovicinjuryupdatebrightondefenderforcedoffagainstnewcastlesport": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Luka Vušković",
+    "club": "Brighton",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Vušković came off injured against Newcastle.",
+    "extractor": "claude"
+   }
+  },
+  "karetsas:ankle": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "title": "'We suspect it is the ankle!' - Borussia Dortmund chief Ole Book blasts referee over two missed fouls after Konstantinos Karetsas suffers new injury blow against Bayer Leverkusen"
+  },
+  "title:wesuspectitistheankleborussiadortmundchiefolebookblastsrefereeovertwom": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Konstantinos Karetsas",
+    "club": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Dortmund suspect Karetsas hurt his ankle against Leverkusen.",
+    "extractor": "claude"
+   }
+  },
+  "brunner:hamstring": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "title": "Monaco’s Paris Brunner expected to miss three months of action"
+  },
+  "title:monacosparisbrunnerexpectedtomissthreemonthsofaction": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Paris Brunner",
+    "club": "AS Monaco",
+    "league": "Ligue 1",
+    "body_part": "hamstring",
+    "severity": "severe",
+    "duration_weeks": 13,
+    "duration_phrase": "three months",
+    "summary_en": "Brunner may need hamstring surgery and miss about three months.",
+    "extractor": "claude"
+   }
+  },
+  "title:hansiflickdeliversworryingfrenkiedejonginjuryupdateafterbarcelonathras": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Flick gave a concerning update on De Jong.",
+    "extractor": "claude"
+   }
+  },
+  "title:ligue1clubfearslengthyinjurylayofffordanishdefensiveace": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Ligue 1 club fears a long absence for a Danish defender.",
+    "extractor": "claude"
+   }
+  },
+  "title:enzolefeinjuryconcernssunderlandaslebrisawaitsdiagnosis": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Enzo Le Fée",
+    "club": "Sunderland",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Sunderland await a diagnosis on Le Fée.",
+    "extractor": "claude"
+   }
+  },
+  "malen:unknown": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "title": "Gasperini says Malen injury is a matter of days after Roma rout Monza"
+  },
+  "title:gasperinisaysmaleninjuryisamatterofdaysafterromaroutmonza": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Donyell Malen",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Gasperini expects Malen out only a few days.",
+    "extractor": "claude"
+   }
+  },
+  "title:maleninjuredinromamonzaleavesathalftimeaftergoglichidzetackle": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Donyell Malen",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Malen went off at half-time after a tackle against Monza.",
+    "extractor": "claude"
+   }
+  },
+  "title:malenscoresandassistsforromabutleavesathalftimeagainstmonzawithfootinj": {
+   "first_seen": "2026-11-30T22:07:12.858493+00:00",
+   "facts": {
+    "player": "Donyell Malen",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Malen left at half-time with a foot injury.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
