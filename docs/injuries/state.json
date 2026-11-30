@@ -13221,6 +13221,174 @@
     "summary_en": "Camara is doubtful with an ankle problem.",
     "extractor": "claude"
    }
+  },
+  "title:frenkiedejongsuffersfreshinjurysetbackafterbarcelonawin": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Frenkie de Jong picked up a new injury after a Barcelona victory.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonasdejongsuffersanotherinjurysetback": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona's De Jong has sustained another injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:frenkiedejongsuffersanotherinjuryinfreshblowforbarcelona": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Frenkie de Jong has been injured again, a setback for Barcelona.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonafearfrenkiedejongoutforrestof2026afterpickingupinjuryvsdeport": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona worry De Jong may miss the remainder of 2026 after an injury against Deportivo.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonasweepsdeportivoasflickconfirmsinjuryconcernformidfielder": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Flick confirmed an injury worry for an unnamed midfielder after Barcelona beat Deportivo.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonacoachhansiflickgivesfrenkiedejonginjuryupdate": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Hansi Flick gave an update on De Jong's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonastartomissatlticoclashafterpickingupfreshinjury": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An unnamed Barcelona player will miss the Atlético game after a new injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:frenkiedejongforcedoffwithsuspectedinjuryduringbarcelonasclashwithdepo": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong was substituted with a suspected injury against Deportivo.",
+    "extractor": "claude"
+   }
+  },
+  "title:mikelartetamakesinjurycallondavidrayavsmancitydealtanotherhugeblow": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "David Raya",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Arteta made a decision on Raya's injury before facing Man City.",
+    "extractor": "claude"
+   }
+  },
+  "title:whyisntbukayosakaplayingforarsenalagainstmanchestercityinthepremierlea": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "Bukayo Saka",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Article explains Saka's injury status and absence against Manchester City.",
+    "extractor": "claude"
+   }
+  },
+  "title:kompanyurgesbayerntogivemusialapeaceandtimefollowinglatestinjurysetbac": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Kompany asked for patience with Musiala after his latest injury setback.",
+    "extractor": "claude"
+   }
+  },
+  "title:andrewsprovideswilsonandyarmoliukinjuryupdate": {
+   "first_seen": "2026-11-30T06:54:22.188352+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Andrews updated on the injuries of Wilson and Yarmoliuk.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
