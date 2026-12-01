@@ -13823,6 +13823,372 @@
     "summary_en": "Malen left at half-time with a foot injury.",
     "extractor": "claude"
    }
+  },
+  "krstovic:unknown": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "title": "Krstovic to wear protective mask as Atalanta confirm nose fracture"
+  },
+  "title:krstovictowearprotectivemaskasatalantaconfirmnosefracture": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Nikola Krstovic",
+    "club": "Atalanta",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Atalanta confirmed Krstovic has a non-displaced nasal fracture and will play in a protective mask.",
+    "extractor": "claude"
+   }
+  },
+  "wilson:unknown": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "title": "Andrews “devastated” for Wilson as injury leaves Brentford with no strikers"
+  },
+  "title:andrewsdevastatedforwilsonasinjuryleavesbrentfordwithnostrikers": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Wilson",
+    "club": "Brentford",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An injury to Wilson leaves Brentford without an available striker.",
+    "extractor": "claude"
+   }
+  },
+  "title:andoniiraolaconfirmsdoubleliverpoolinjuryblowaheadofsunderlandclash": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": null,
+    "club": "Liverpool",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Two Liverpool players are reported injured before the Sunderland game.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonamidfieldaceleftdevastatedasfreshinjuryhaltshisrevivalreport": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An unnamed Barcelona midfielder has suffered a new injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:laligafrenkiedejongruledoutuntiljanuary2027withcalfinjury": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong is sidelined until January 2027 with a calf problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcasdejongexpectedtomissrestof2026withcalfinjury": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong is expected out for the rest of 2026 with a calf injury.",
+    "extractor": "claude"
+   }
+  },
+  "cacciamani:quad": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "title": "Cacciamani faces month out with thigh injury as Napoli shelve January move"
+  },
+  "title:cacciamanifacesmonthoutwiththighinjuryasnapolishelvejanuarymove": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Alessio Cacciamani",
+    "club": "Torino",
+    "league": "Serie A",
+    "body_part": "quad",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": null,
+    "summary_en": "Cacciamani is expected out about a month with a thigh injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:disasterforbarcelonafrenkiedejonghitwithfreshinjuryblowthatcouldrulehi": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong's new injury may keep him out for the rest of 2026.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaconfirmleftcalfinjuryforfrenkiedejong": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona confirmed De Jong has a left calf injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:bernalmissesbarcelonatrainingagainruledoutofatleticoclashreports": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Bernal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bernal missed training again and is reportedly out of the Atletico game.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonamidfielderdejongruledoutforrestof2026aftersufferinganotherinj": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong is ruled out for the rest of 2026 after another injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcasdejongexpectedtomissremainderof2026withcalfinjury": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong is expected to miss the rest of 2026 with a calf injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaissuestatementonfrenkiedejonginjuryaheadofatleticomadridclash": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona released a statement on De Jong's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:officialbarcelonaconfirmfrenkiedejonginjuryblow": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona officially confirmed an injury to De Jong.",
+    "extractor": "claude"
+   }
+  },
+  "title:dortmundskaretsasruledoutofcupclashwithinjury": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Karetsas",
+    "club": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Karetsas will miss Dortmund's cup match through injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:bayernhandedfreshmusialainjuryblowasinjuryabsencecouldbeextended": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Jamal Musiala",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Musiala's absence may be extended after a setback.",
+    "extractor": "claude"
+   }
+  },
+  "title:kovacdeliverskaretsasupdateandconfirmsanotherinjuryblowfordortmund": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": null,
+    "club": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Dortmund's coach updated on Karetsas and confirmed another injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcasdejongoutuntil2027withcalfinjury": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong is out until 2027 with a calf injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:psgforwarddsirdouundergoessuccessfulkneesurgeryfollowingacltear": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Désiré Doué",
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Doué had successful surgery on a torn ACL.",
+    "extractor": "claude"
+   }
+  },
+  "title:flickconfirmsfrenkiedejongcalfinjurydoubtforbarcelonavsatlticomadrid": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Flick said De Jong is doubtful with a calf issue for Atletico.",
+    "extractor": "claude"
+   }
+  },
+  "title:psgconfirmsdsirdousurgeryindohaandrecoveryplan": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Désiré Doué",
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "PSG confirmed Doué's surgery in Doha and his rehab plan.",
+    "extractor": "claude"
+   }
+  },
+  "title:psgconfirmsuccessfulaclsurgeryfordesiredoueafterdevastatinginjury": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Désiré Doué",
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "PSG confirmed Doué's ACL surgery succeeded.",
+    "extractor": "claude"
+   }
+  },
+  "title:psgsdsirdouarrivesinqatartoundergosurgery": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Désiré Doué",
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Doué travelled to Doha for ACL surgery.",
+    "extractor": "claude"
+   }
+  },
+  "title:psgwingerdsirdouheadstodohaforkneesurgery": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Désiré Doué",
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Doué is going to Doha for knee surgery.",
+    "extractor": "claude"
+   }
+  },
+  "cacciamani:unknown": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "title": "Torino wait on Alessio Cacciamani injury tests after Lazio defeat"
+  },
+  "title:torinowaitonalessiocacciamaniinjurytestsafterlaziodefeat": {
+   "first_seen": "2026-12-01T14:56:44.479769+00:00",
+   "facts": {
+    "player": "Alessio Cacciamani",
+    "club": "Torino",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Torino await test results on Cacciamani.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
