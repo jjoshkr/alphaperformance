@@ -19,3 +19,7 @@ Instagram 채널 @Alpha_football_rehab(축구 스피드·재활·코어·근력 
 - 채팅에서 정한 결정은 `docs/PROJECT_CONTEXT.md`의 "결정 기록"에 남깁니다.
 - Claude Code가 작업을 마치면 `docs/HANDOFF.md`에 무엇을 했는지, 다음 할 일을 적습니다.
 - 새 세션을 시작하면 먼저 `docs/HANDOFF.md`를 확인합니다.
+
+## 슬래시 명령 (로컬 Claude Code에서 `/ig-…`, 클라우드 세션에서는 같은 내용을 말로 요청)
+- `/ig-reel <주제>` 릴스 대본 · `/ig-carousel <주제>` 캐러셀 구성 · `/ig-caption <설명>` 캡션 EN/DE/ES
+- `/ig-audit <캡처/숫자>` 채널 진단 · `/ig-plan` 주간 기획 재생성 · `/ig-reply <댓글들>` 답변 초안

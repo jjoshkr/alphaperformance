@@ -2,6 +2,9 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-01 — Claude Code (슬래시 명령 추가)
+- 사용자가 본 광고 영상은 Claude Code 프롬프트 스킬 묶음(/ig-reel 등)이지 인스타 연동이 아님. 동일 기능을 `.claude/commands/ig-*.md` 6개로 추가(우리 데이터 사용). 실제 계정 접근은 Graph API(자동) 또는 데스크톱 앱 Remote Control/Claude in Chrome(수동) 안내
+
 ## 2026-11-25 — Claude Code (회의 내용 반영)
 - 역할 분담·물품 후보·구독 €3·포지션별 재활 아이디어를 PROJECT_CONTEXT에 기록. 사용자가 브랜드 사이트 빌드 + 도메인 원함 → 사이트 요구사항 체크리스트와 도메인 비용 안내. 벤치마크 사이트 수신 대기
 - 레포는 아직 public, 계약서 초안은 로컬(.gitignore)
