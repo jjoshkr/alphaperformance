@@ -41,7 +41,7 @@
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { threshold: 0.12 });
     els.forEach(function (el) { io.observe(el); });
-    setTimeout(function () { els.forEach(function (el) { el.classList.add('in'); }); }, 2500); // never leave content hidden
+    setTimeout(function () { els.forEach(function (el) { el.classList.add('in'); }); }, 1200); // never leave content hidden
   } else { els.forEach(function (el) { el.classList.add('in'); }); }
 
   // --- "who are you" segment, remembered across pages ---

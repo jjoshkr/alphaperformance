@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Lab | Alpha Performance</title>
 <meta name="description" content="Return-to-Sprint Lab: the weekly Instagram subscription. Monday session card, Wednesday injury deep-dive, Friday Q&A, monthly live form check, 30% off every guide.">
-<meta name="theme-color" content="#123D2E">
+<meta name="theme-color" content="#0A0F0C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,12 +14,12 @@
 <style>
 .week{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .day{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px;position:relative;overflow:hidden}
-.day .d{font:800 13px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--signal);background:var(--turf);display:inline-block;padding:7px 10px;border-radius:999px;margin-bottom:12px}
+.day .d{font:800 13px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;display:inline-block;padding:7px 10px;border-radius:999px;margin-bottom:12px}
 .day h3{font-size:22px;margin-bottom:6px}
 .day p{font-size:15px;color:var(--mute);margin:0}
 .compare{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .compare th,.compare td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:15px;vertical-align:top}
-.compare th{font-family:var(--display);font-size:18px;background:#E6EFE9}
+
 .faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
 .faq summary{cursor:pointer;font-weight:600}
 .faq p{margin:10px 0 0;color:var(--mute);font-size:15px}
@@ -28,21 +28,21 @@
 <body data-page="lab">
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="../">Alpha <span>Performance</span></a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="nav">MENU</button>
+    <a class="brand" href="../"><i></i>Alpha Performance</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Pages">
-      <a href="../programs/">Programs</a>
+      <a href="../programs/">Program</a>
       <a href="../shop/">Gear</a>
       <a href="./" aria-current="page">Lab</a>
       <a href="../about/">Coach</a>
-      <a class="btn" href="../programs/">Get the 6-week program</a>
+      <a class="btn" href="../programs/">Get the program</a>
     </nav>
   </div>
 </header>
 
 <main>
-<section class="hero" style="padding:48px 0 40px">
-  <div class="grid-bg" aria-hidden="true"></div>
+<section class="hero" style="min-height:auto;padding:120px 0 40px;align-items:flex-start">
+  <div class="media" aria-hidden="true"><div class="mesh"></div><div class="lines"></div></div>
   <div class="wrap">
     <p class="eyebrow">Return-to-Sprint Lab · $4.99 / month</p>
     <h1 style="font-size:clamp(38px,7vw,68px)">Know what to do <em style="font-style:normal;color:var(--signal)">this week</em>.</h1>
@@ -51,13 +51,13 @@
       <a class="btn" data-subscribe href="#" target="_blank" rel="noopener">Subscribe on Instagram</a>
       <a class="btn ghost" href="#how">How it works</a>
     </div>
-    <p class="tiny" style="color:#A9BDB3;margin-top:14px">Cancel anytime in the Instagram app. Price shown in your local currency at checkout.</p>
+    <p class="tiny" style="margin-top:14px">Cancel anytime in the Instagram app. Price shown in your local currency at checkout.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="section-head reveal"><div><p class="eyebrow" style="color:var(--turf)">Your week</p><h2>What arrives, and when</h2></div></div>
+    <div class="section-head reveal"><div><p class="eyebrow" >Your week</p><h2>What arrives, and when</h2></div></div>
     <div class="week">
       <div class="day reveal"><span class="d">Monday</span><h3>Session card</h3><p>The full 15–20 min version of this week's public drills: sets, rest, three levels. One page, printable.</p></div>
       <div class="day reveal d1"><span class="d">Wednesday</span><h3>Mechanism deep-dive</h3><p>The story behind the week's injury post: why that movement, which muscle, who came back from it and how.</p></div>
@@ -103,12 +103,13 @@
 
 <footer>
   <div class="wrap">
+    <div class="bigbrand">Alpha Performance</div>
     <div class="cols">
-      <div><h4>Alpha Performance</h4><p>Football speed, strength and return-to-play training by Coach Wonwoo.</p></div>
-      <div><h4>Pages</h4><p><a href="../programs/">Programs</a> · <a href="../shop/">Gear</a> · <a href="./">Lab</a> · <a href="../about/">Coach</a></p></div>
-      <div><h4>Fine print</h4><p>Training education, not medical advice.</p></div>
+      <div><h4>Coach Wonwoo</h4><p>Football speed, strength and return-to-play training. Dortmund, Germany.</p></div>
+      <div><h4>Pages</h4><p><a href="../programs/">Program</a></p><p><a href="../shop/">Gear</a></p><p><a href="../lab/">Lab</a></p><p><a href="../about/">Coach</a></p></div>
+      <div><h4>Contact</h4><p><a data-ig href="#" target="_blank" rel="noopener">Instagram</a></p><p><a data-ig-dm href="#" target="_blank" rel="noopener">Send a DM</a></p></div>
     </div>
-    <p style="margin-top:22px">© 2026 Alpha Performance · <a data-ig href="#" target="_blank" rel="noopener">Instagram</a></p>
+    <p style="margin-top:26px;color:var(--mute)">Training education, not medical advice. © 2026 Alpha Performance</p>
   </div>
 </footer>
 <script src="../assets/site.js"></script>
