@@ -28,3 +28,26 @@
 
 ## 벤치마크 미열람
 이 세션 네트워크에서 7개 사이트가 차단되고 허용 목록 변경이 거부되어 실제 페이지는 보지 못했다. 사용자가 환경 설정에서 도메인을 허용하거나 캡처를 주면 레이아웃·폰트·애니메이션을 그에 맞춰 다듬는다.
+
+## v3.1 — 벤치마크 7곳 실측 후 반영 (2026-12-01)
+
+네트워크를 전체 허용으로 바꾼 뒤 Playwright로 7개 사이트를 데스크톱·모바일 전부 캡처해 구조를 뽑았다. (스크린샷은 세션 스크래치패드, 커밋 안 함)
+
+| 사이트 | 프레임워크 | 글꼴 | 톤 | 구조에서 가져온 것 |
+|---|---|---|---|---|
+| Overtime Athletes (overtimeathletes.co) | ClickFunnels(세일 페이지) + WordPress(개별 세일즈 레터) | Anton·Oswald(제목) / Lato | 검정+노랑, 제품 목업 이미지 | 프로그램 가격 그리드(4열, 가격·"Buy now"), 긴 세일즈 레터 구조(신화 깨기 → 구성품 → 보너스 → 가격 → 보증 → 코치) |
+| CC Athletics (ccathletics.dk) | 커스텀 쇼핑몰 | Open Sans·Montserrat | 흰 배경, 하드웨어(포스플레이트) | 참고만. 우리 톤과 반대 |
+| Sérgio Martinho (sergiomartinho.com.br) | 세일즈 랜딩(pt-BR 브라우저에서만 열림) | Sora·Manrope | 주황+검정, 영상 히어로 | "누구를 위한가" 2분할, 3단계(1-2개월/3-4/5-6) 페이즈 카드, 세로 큰 글자 타일(CRONOGRAMA/RESISTÊNCIA…), "안에 뭐가 들었나" 아이콘 리스트, 가격 앵커, 왓츠앱 후기, FAQ |
+| bovrbon.com | WordPress/Elementor | Poppins | 노랑 pill 버튼 | 마케팅 에이전시 사이트라 구조상 참고 가치 낮음 |
+| BlazePod | Shopify | Inter계열 | 다크 네이비+시안·라임 | 히어로 아래 신뢰 띠(판매수·보증·반품), 로고 스트립, 종목 타일(Soccer/Physio… 재생 아이콘), 큰 퍼센트 숫자, 번들 카드(가격+FIND YOURS), 대상별 네비(Athletes/Trainers/Therapists) |
+| Smartmall (smartmall.co.kr) | Cafe24 | Comfortaa | 흰 배경, 그린 포인트 | 브랜드 원형 아이콘 행, BEST ITEMS 탭, 4열 상품 그리드(이미지·이름·가격·태그), VIDEO CLIP 섹션, 쿠폰 배너 |
+| Ultimate Instability | Shopify | Open Sans | 흰 배경, 파란 블롭 | Sports/Therapy/Vitality 세그먼트 버튼, 제품 3종 카드, 뉴스레터 e-book 미끼 |
+
+### 우리 사이트에 넣은 것
+- **홈**: 종목/목표 타일 6개(BlazePod 식, 재생 아이콘+회전 광택 애니메이션) → 각 프로그램/샵/랩으로 분기. OTA 식 "Pick your program" 가격 그리드(4열, 종이 목업 CSS).
+- **/programs/ (전면 재작성, v3 다크)**: 히어로+스프린트 레인 애니메이션 → 신뢰 띠 → 세로 큰 글자 4타일(ACCELERATION/TOP SPEED/DIRECTION/RESILIENCE, 호버 시 라임) → 3페이즈 카드(주차·진행 바 애니메이션) + 6주 미니 카드 → "What you get" 아이콘 6개 → 적합/부적합 → 오퍼 박스($20, 환불불가 고지) → 가이드 가격 그리드(햄스트링/사타구니/발목 $15 Coming soon, "REHAB" DM) → 코치 증명 타일 → 기어 → FAQ → CTA. 모바일 스티키 CTA 유지.
+- **/shop/**: 카테고리 원형 아이콘 행(스마트몰 브랜드 원형), BEST ITEMS 탭(프로그램 사용/선수/코치, 상위 4개), 전체 그리드 데스크톱 4열·폰 2열(스마트몰·쿠팡식 밀도), VIDEO CLIP 4칸(릴스 링크·썸네일 자리).
+- 모든 애니메이션은 `prefers-reduced-motion`에서 꺼짐.
+
+### 아직 비어 있는 자리 (원우 님/혜성 님이 채우면 바로 살아남)
+- `site/videos/` 히어로 루프, 타일 클립(`<video data-lazy data-src=…>` 주석 위치), `site/img/coach.jpg`, 상품 사진(`products.json`의 `image`), 릴스 썸네일+URL(홈 From the reels, 샵 Video clip), 파트너 구매 링크(`buy_url`의 REPLACE), 가격(`price`).

@@ -55,10 +55,23 @@
 
 <section class="tight">
   <div class="wrap">
-    <div class="cats" id="cats" role="group" aria-label="Categories"></div>
+    <div class="circles" id="cats" role="group" aria-label="Categories"></div>
   </div>
 </section>
 
+<section class="tight" id="best">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-bottom:14px"><div><span class="idx">BEST ITEMS</span><h2 style="font-size:clamp(28px,4vw,48px)">What players buy first</h2></div></div>
+    <div class="tabs" id="besttabs" role="group" aria-label="Best items by">
+      <button class="tab" data-best="program" aria-pressed="true">Used in the program</button>
+      <button class="tab" data-best="player">Player</button>
+      <button class="tab" data-best="pro">Coach / Pro</button>
+    </div>
+    <div class="pgrid2" id="bestgrid"></div>
+  </div>
+</section>
+
+<div class="section-head" style="margin:40px 0 0"><div class="wrap"><span class="idx">ALL GEAR</span><h2 style="font-size:clamp(28px,4vw,48px)">Browse everything</h2></div></div>
 <div class="filterbar">
   <div class="wrap"><div class="inner">
     <button class="chip" data-seg-chip="all">All</button>
@@ -71,8 +84,21 @@
 
 <section id="gear" style="padding-top:28px">
   <div class="wrap">
-    <div class="rail" id="grid" style="display:grid"></div>
+    <div class="pgrid2" id="grid"></div>
     <div class="empty" id="empty" hidden>No gear in this filter yet.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal"><div><span class="idx">VIDEO CLIP</span><h2 style="font-size:clamp(28px,4vw,48px)">See it in a session</h2></div><a class="btn ghost small" data-ig href="#" target="_blank" rel="noopener">More on Instagram</a></div>
+    <div class="clips reveal">
+      <!-- Replace each with a reel link + thumbnail: <a class="clip" href="REEL_URL"><img src="../img/clip-aqua.jpg" alt=""><span class="play"></span><span>Aqua bag · anti-rotation</span></a> -->
+      <a class="clip" data-ig href="#" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span>Aqua bag · anti-rotation lunge</span></a>
+      <a class="clip" data-ig href="#" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span>Balance disc · single-leg landing</span></a>
+      <a class="clip" data-ig href="#" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span>Suspension trainer · hamstring curl</span></a>
+      <a class="clip" data-ig href="#" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span>Medicine ball · rotational throw</span></a>
+    </div>
   </div>
 </section>
 
@@ -158,12 +184,20 @@
     document.getElementById('count').textContent = list.length + ' / ' + data.products.length;
     document.querySelectorAll('[data-seg-chip]').forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.segChip===state.seg); });
     document.querySelector('[data-prog]').setAttribute('aria-pressed', state.prog);
-    document.querySelectorAll('.cat').forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.cat===state.cat); });
+    document.querySelectorAll('.circle').forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.cat===state.cat); });
   }
   function renderCats(){
     var box=document.getElementById('cats');
-    data.categories.forEach(function(c){ var b=document.createElement('button'); b.type='button'; b.className='cat'; b.dataset.cat=c.id; b.innerHTML='<span class="ic">'+c.icon+'</span>'+c.label; b.addEventListener('click',function(){ state.cat=c.id; render(); window.apTrack('gear_cat_'+c.id); }); box.appendChild(b); });
+    data.categories.forEach(function(c){ var b=document.createElement('button'); b.type='button'; b.className='circle'; b.dataset.cat=c.id; b.innerHTML='<i>'+c.icon+'</i>'+c.label; b.addEventListener('click',function(){ state.cat=c.id; render(); document.getElementById('gear').scrollIntoView({behavior:'smooth',block:'start'}); window.apTrack('gear_cat_'+c.id); }); box.appendChild(b); });
   }
+  var bestMode='program';
+  function renderBest(){
+    var g=document.getElementById('bestgrid'); g.innerHTML='';
+    var list=data.products.filter(function(p){ return bestMode==='program' ? p.program : p.segment===bestMode; }).slice(0,4);
+    list.forEach(function(p){ var c=card(p); c.id='best-'+p.id; g.appendChild(c); });
+    document.querySelectorAll('[data-best]').forEach(function(t){ t.setAttribute('aria-pressed', t.dataset.best===bestMode); });
+  }
+  document.querySelectorAll('[data-best]').forEach(function(t){ t.addEventListener('click',function(){ bestMode=t.dataset.best; renderBest(); window.apTrack('gear_best_'+bestMode); }); });
   function renderKits(){
     var box=document.getElementById('kits');
     data.kits.forEach(function(k,i){
@@ -184,7 +218,7 @@
   document.addEventListener('ap:segment',function(e){ state.seg=e.detail; render(); });
   var disc=document.getElementById('disclosure');
   if (disc && C.PARTNER_NAME && C.PARTNER_NAME!=='PARTNER NAME') disc.textContent='Links go to '+C.PARTNER_NAME+'. If you buy through them I may earn a commission; the price is the same for you.';
-  fetch('../assets/products.json').then(function(r){return r.json();}).then(function(d){ data=d; renderCats(); renderKits(); render(); })
+  fetch('../assets/products.json').then(function(r){return r.json();}).then(function(d){ data=d; renderCats(); renderBest(); renderKits(); render(); })
     .catch(function(){ document.getElementById('empty').hidden=false; document.getElementById('empty').textContent='Could not load the gear list.'; });
 })();
 </script>
