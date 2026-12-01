@@ -2,6 +2,11 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-01 — Claude Code (사이트 v2)
+- 벤치마크 7개 사이트: 세션 네트워크 차단 + 환경 허용 목록 변경 거부 → 미열람. 구조 지식으로 제작
+- `site/` 재구성: 홈(애니메이션 히어로, 선수/코치 세그먼트), `/programs/`(기존 판매 페이지 이동 + 재활 가이드 예고), `/shop/`(스마트몰식 카테고리·필터·그리드, products.json 9종, 키트 2종), `/lab/`, `/about/`, 공통 assets. 설명 `docs/playbooks/site-structure.md`. 배포 zip `dist/4_SITE-v2-home-shop-lab-about.zip`
+- 다음: 사용자 캡처/도메인 허용 후 벤치마크 반영, 사진·영상·파트너 링크 채우기, 도메인 연결
+
 ## 2026-12-01 — Claude Code (슬래시 명령 추가)
 - 사용자가 본 광고 영상은 Claude Code 프롬프트 스킬 묶음(/ig-reel 등)이지 인스타 연동이 아님. 동일 기능을 `.claude/commands/ig-*.md` 6개로 추가(우리 데이터 사용). 실제 계정 접근은 Graph API(자동) 또는 데스크톱 앱 Remote Control/Claude in Chrome(수동) 안내
 

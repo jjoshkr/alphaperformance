@@ -1,0 +1,53 @@
+{
+  "_note": "제품 목록. segment: player(축구 좋아하는 20~30대) | pro(코치·선수·전문가 지망). buy_url에 파트너 링크(제휴 코드 포함). video: ../videos/x.mp4 또는 인스타 릴스/유튜브 URL. image: ../img/x.jpg. REPLACE가 남아 있으면 버튼은 'Coming soon'.",
+  "categories": [
+    {"id": "all", "label": "All", "icon": "⚡"},
+    {"id": "speed", "label": "Speed & Agility", "icon": "🏃"},
+    {"id": "strength", "label": "Strength", "icon": "🏋️"},
+    {"id": "stability", "label": "Stability & Core", "icon": "🧘"},
+    {"id": "recovery", "label": "Recovery & Protect", "icon": "🩹"},
+    {"id": "wear", "label": "Train Wear", "icon": "🧦"}
+  ],
+  "products": [
+    {"id": "grip-socks", "name": "Grip socks (3 pack)", "icon": "🧦", "category": "wear", "segment": "player", "price": "$—",
+     "tagline": "No slipping inside the boot on cuts and sprints.", "used_in": ["Every session"], "program": true,
+     "coach_note": "첫 세 걸음에서 발이 신발 안에서 밀리면 힘이 샌다. 가장 싼 스피드 업그레이드.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/grip-socks", "video": "", "image": ""},
+    {"id": "headband", "name": "Training headband", "icon": "🎽", "category": "wear", "segment": "player", "price": "$—",
+     "tagline": "Keeps sweat out of your eyes in sprint sets.", "used_in": ["Sprints", "Summer sessions"], "program": false,
+     "coach_note": "기능보다 브랜드. 로고 넣은 자체 상품 1호 후보.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/headband", "video": "", "image": ""},
+    {"id": "knee-band", "name": "Knee compression band", "icon": "🦵", "category": "recovery", "segment": "player", "price": "$—",
+     "tagline": "Light support for patellar tendon days. Not a brace.", "used_in": ["Return to play", "Knee rehab Phase 2"], "program": false,
+     "coach_note": "통증 가리기용이 아니라 부하 올리는 주차에 보조로. 진단 없이 의존하지 말 것.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/knee-band", "video": "", "image": ""},
+    {"id": "yoga-mat", "name": "Training mat", "icon": "🟩", "category": "recovery", "segment": "player", "price": "$—",
+     "tagline": "Nordic curls, Copenhagen planks and mobility at home.", "used_in": ["Hamstring", "Groin", "Core"], "program": true,
+     "coach_note": "노르딕 컬을 집에서 하려면 무릎 밑에 이게 있어야 한다.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/mat", "video": "", "image": ""},
+    {"id": "balance-ball", "name": "Balance ball / disc", "icon": "🔵", "category": "stability", "segment": "player", "price": "$—",
+     "tagline": "Single-leg balance for ankle rehab and landing control.", "used_in": ["Ankle Phase 2", "Knee landing"], "program": true,
+     "coach_note": "발목 염좌 재발을 막는 건 테이핑이 아니라 한 발 균형 훈련이다.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/balance", "video": "", "image": ""},
+    {"id": "aqua-bag", "name": "Aqua bag (water-filled)", "icon": "💧", "category": "stability", "segment": "pro", "price": "$—",
+     "tagline": "Unstable load: anti-rotation, single-leg strength, return-to-play.", "used_in": ["Stability", "Core", "Return to play"], "program": true,
+     "coach_note": "물이 흔들려서 몸이 스스로 균형을 찾게 만든다. 내 세션에서 가장 많이 쓰는 도구.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/aqua-bag", "video": "", "image": ""},
+    {"id": "medicine-ball", "name": "Medicine ball (3–5 kg)", "icon": "⚫", "category": "strength", "segment": "pro", "price": "$—",
+     "tagline": "Rotational power for shooting and throw-ins, explosive chest passes.", "used_in": ["Power", "Core", "Kick strength"], "program": false,
+     "coach_note": "킥 파워는 다리가 아니라 회전에서 온다. 메디신볼 회전 던지기가 기본.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/medicine-ball", "video": "", "image": ""},
+    {"id": "vipr", "name": "ViPR / loaded tube", "icon": "🪵", "category": "strength", "segment": "pro", "price": "$—",
+     "tagline": "Loaded movement: lunges with shift, rotations, carries.", "used_in": ["Strength", "Change of direction"], "program": false,
+     "coach_note": "방향 전환을 '힘 있게' 만드는 도구. 코치·선수용.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/vipr", "video": "", "image": ""},
+    {"id": "trx", "name": "Suspension trainer (TRX-type)", "icon": "🪢", "category": "strength", "segment": "pro", "price": "$—",
+     "tagline": "Hamstring curls, single-leg squats and rows anywhere with a door or goalpost.", "used_in": ["Hamstring", "Single-leg strength", "Upper body"], "program": true,
+     "coach_note": "골대에 걸면 피치가 체육관이 된다. 햄스트링 컬 진행에 좋다.",
+     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/suspension", "video": "", "image": ""}
+  ],
+  "kits": [
+    {"id": "player-kit", "segment": "player", "title": "Player Starter Kit", "items": ["grip-socks", "yoga-mat", "balance-ball"], "blurb": "Everything the 6-week program's optional drills use. Under $60 total."},
+    {"id": "pro-kit", "segment": "pro", "title": "Coach / Pro Kit", "items": ["aqua-bag", "medicine-ball", "trx"], "blurb": "The three tools behind most of my in-person sessions."}
+  ]
+}
