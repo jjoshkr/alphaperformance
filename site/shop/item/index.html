@@ -75,6 +75,7 @@
       <div class="gallery">
         <div class="pmedia" id="main-media"><span class="type" id="type-fallback"></span></div>
         <div class="thumbs" id="thumbs" hidden></div>
+        <p class="tiny" id="credit" hidden style="margin:8px 0 0;font-size:11px"></p>
       </div>
       <div>
         <p class="eyebrow" id="seg-label">Gear</p>
@@ -143,12 +144,13 @@
   var id = new URLSearchParams(location.search).get('id');
   var SHORT = {"grip-socks":"Grip<br>Socks","headband":"Head<br>Band","knee-band":"Knee<br>Band","yoga-mat":"Mat","balance-ball":"Balance<br>Disc","aqua-bag":"Aqua<br>Bag","medicine-ball":"Med<br>Ball","vipr":"ViPR","trx":"Sus-<br>pension"};
   var CAT = {speed:"Speed & Agility",strength:"Strength",stability:"Stability & Core",recovery:"Recovery & Protect",wear:"Train Wear"};
+  function fix(u){ return (u||'').replace(/^\.\.\//,'../../'); }
   function el(t,c,h){ var e=document.createElement(t); if(c) e.className=c; if(h!=null) e.innerHTML=h; return e; }
   function text(i,v){ var e=document.getElementById(i); if(e) e.textContent=v||''; }
   function buyUrl(p){ if(!p.buy_url||p.buy_url.indexOf('REPLACE')!==-1) return null; var u=new URL(p.buy_url); if(!u.searchParams.has('utm_source')){u.searchParams.set('utm_source','alphaperformance');u.searchParams.set('utm_medium','shop');u.searchParams.set('utm_campaign',p.id);} return u.toString(); }
   function card(p){
     var a=el('a','card'); a.href='./?id='+p.id; a.style.textDecoration='none';
-    var m=el('div','pmedia '+(p.category||''),'<span class="type">'+(SHORT[p.id]||p.name)+'</span>'); if(p.image) m.innerHTML='<img src="'+p.image+'" alt="" loading="lazy">';
+    var m=el('div','pmedia '+(p.category||''),'<span class="type">'+(SHORT[p.id]||p.name)+'</span>'); if(p.image) m.innerHTML='<img src="'+fix(p.image)+'" alt="" loading="lazy">';
     var b=el('div','pbody','<h3>'+p.name+'</h3><p class="tiny">'+(p.tagline||'')+'</p><div class="price">'+(p.price||'')+'</div>');
     a.append(m,b); return a;
   }
@@ -163,8 +165,9 @@
     var ch=document.getElementById('choose'); (p.choose||[]).forEach(function(s){ ch.appendChild(el('li',null,'<span class="tick">✓</span><span>'+s+'</span>')); });
     // media
     var mm=document.getElementById('main-media'); mm.className='pmedia '+(p.category||'');
-    if (p.image){ mm.innerHTML='<img src="'+p.image+'" alt="'+p.name+'">'; } else { document.getElementById('type-fallback').innerHTML=SHORT[p.id]||p.name; }
-    if (p.video && /\.(mp4|webm|mov)(\?|$)/i.test(p.video)){ mm.innerHTML='<video autoplay muted loop playsinline src="'+p.video+'"'+(p.image?' poster="'+p.image+'"':'')+'></video>'; }
+    if (p.image){ mm.innerHTML='<img src="'+fix(p.image)+'" alt="'+p.name+'">'; } else { document.getElementById('type-fallback').innerHTML=SHORT[p.id]||p.name; }
+    if (p.image_credit){ var cr=document.getElementById('credit'); cr.hidden=false; cr.innerHTML='Placeholder photo: '+p.image_credit+(p.image_credit_url?' · <a href="'+p.image_credit_url+'" target="_blank" rel="noopener" style="color:var(--mute)">source</a>':''); }
+    if (p.video && /\.(mp4|webm|mov)(\?|$)/i.test(p.video)){ mm.innerHTML='<video autoplay muted loop playsinline src="'+fix(p.video)+'"'+(p.image?' poster="'+fix(p.image)+'"':'')+'></video>'; }
     // buy
     var u=buyUrl(p), buy=document.getElementById('buy'), sb=document.getElementById('sticky-buy');
     [buy,sb].forEach(function(b){ if(u){ b.href=u; b.target='_blank'; b.rel='noopener sponsored'; } else { b.textContent='Coming soon'; b.classList.add('ghost'); b.href='#'; b.addEventListener('click',function(e){e.preventDefault();}); } b.addEventListener('click',function(){ window.apTrack('gear_buy_'+p.id); }); });

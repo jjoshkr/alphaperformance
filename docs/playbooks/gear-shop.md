@@ -54,3 +54,8 @@ alpha-performance.netlify.app/img/      ← 제품 사진
 - 구성: 갤러리 → 이름·가격·구매 박스 → 코치 노트 → Why it's here → How I use it(단계) → Choose the right one(구매 기준) → How buying works(파트너 스토어 결제·배송·반품 안내 3단계) → Reviews → Details → Pairs with(같은 키트·같은 카테고리).
 - 데이터 필드: `why`, `how[]`, `choose[]`, `reviews[]`(실제 후기만: `{name, text, stars, source}`), `sold`(파트너 판매 수는 알 수 없으므로 null 유지).
 - 실시간 카운터("watching now / viewed this week / bought")는 `config.js`의 `LIVE_URL`, `LIVE_KEY`(Supabase)가 채워질 때만 표시. 가짜 숫자 금지(EU UCPD 허위 긴급성, 한국 표시광고법). 표시 규칙: 실시간 3명 이상, 구매 10건 이상일 때만 노출.
+
+## 임시 상품 사진 (2026-12-03)
+- `site/img/gear/<id>.jpg` 9장, 위키미디어 공용에서 가져온 자유 라이선스(퍼블릭도메인·CC BY·CC BY-SA) 사진을 4:5로 잘라 넣음. 출처·라이선스는 `products.json`의 `image_credit`/`image_credit_url`에 있고 상세 페이지 갤러리 아래에 자동 표기됨(CC BY 계열은 표기 의무).
+- 전부 임시. 원우 님 실제 사용 사진이나 파트너사 공식 제품 사진으로 바꿀 때 `image`를 교체하고 `image_credit`을 지우면 표기도 사라짐.
+- Pexels/Unsplash/Pixabay는 API 키 없이는 차단되어 쓰지 못함. 키를 받으면 더 나은 사진으로 교체 가능.

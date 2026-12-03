@@ -48,7 +48,7 @@
    "coach_note": "첫 세 걸음에서 발이 신발 안에서 밀리면 힘이 샌다. 가장 싼 스피드 업그레이드.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/grip-socks",
    "video": "",
-   "image": "",
+   "image": "../img/gear/grip-socks.jpg",
    "why": "On a cut, your foot slides inside the boot before the boot grips the grass. That slide is force you paid for and never got. Grip socks remove it: cheapest speed upgrade there is.",
    "how": [
     "Wear them for every speed session, not only matches.",
@@ -61,7 +61,9 @@
     "Buy two sizes if you are between: a tight fit is the point."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "Andy Hay, CC BY 2.0, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Football_boots_(3293104040).jpg"
   },
   {
    "id": "headband",
@@ -79,7 +81,7 @@
    "coach_note": "기능보다 브랜드. 로고 넣은 자체 상품 1호 후보.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/headband",
    "video": "",
-   "image": "",
+   "image": "../img/gear/headband.jpg",
    "why": "Sweat in your eyes in the last rep is a focus problem, not a comfort problem. This one is here because players asked which one I wear.",
    "how": [
     "Summer sessions and anything over 20 minutes of sprint work.",
@@ -90,7 +92,9 @@
     "Dark colour if you train on public pitches; it stays presentable longer."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "Captain Cobra16, CC BY-SA 4.0, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Runners_to_your_mark.jpg"
   },
   {
    "id": "knee-band",
@@ -108,7 +112,7 @@
    "coach_note": "통증 가리기용이 아니라 부하 올리는 주차에 보조로. 진단 없이 의존하지 말 것.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/knee-band",
    "video": "",
-   "image": "",
+   "image": "../img/gear/knee-band.jpg",
    "why": "On patellar tendon days the band changes where the tendon loads so you can keep training through a controlled volume. It is a training aid, not a brace and not a diagnosis.",
    "how": [
     "Only on days you load the tendon on purpose: decline squats, Spanish squats, jump prep.",
@@ -120,7 +124,9 @@
     "Avoid full sleeves for this job; they compress everything and target nothing."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "Frankinsmoke, CC BY-SA 3.0, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Kinesio_Taping_for_Soleus_and_Achilles_tendon.jpg"
   },
   {
    "id": "yoga-mat",
@@ -139,7 +145,7 @@
    "coach_note": "노르딕 컬을 집에서 하려면 무릎 밑에 이게 있어야 한다.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/mat",
    "video": "",
-   "image": "",
+   "image": "../img/gear/yoga-mat.jpg",
    "why": "Nordic curls, Copenhagen planks and ankle mobility all put a knee or an elbow on the ground. Without a mat people skip the reps that protect their hamstrings.",
    "how": [
     "Phase 1 and 2 of every return-to-sprint guide runs on it.",
@@ -151,7 +157,9 @@
     "Length over 180 cm if you are tall; Nordics need the whole body on it."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Fitness_enthusiast_performs_plank_exercise_at_home_on_yoga_mat.jpg"
   },
   {
    "id": "balance-ball",
@@ -169,7 +177,7 @@
    "coach_note": "발목 염좌 재발을 막는 건 테이핑이 아니라 한 발 균형 훈련이다.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/balance",
    "video": "",
-   "image": "",
+   "image": "../img/gear/balance-ball.jpg",
    "why": "What stops an ankle re-sprain is not tape, it is the foot learning to catch itself. Single-leg balance on an unstable disc trains exactly that reflex.",
    "how": [
     "Ankle Phase 2: 3 × 30 s single-leg stands, eyes open then closed.",
@@ -181,7 +189,9 @@
     "Textured surface so bare feet grip when sweaty."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "Ashashyou, CC BY-SA 3.0, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Balance_training_board_2.jpg"
   },
   {
    "id": "aqua-bag",
@@ -200,7 +210,7 @@
    "coach_note": "물이 흔들려서 몸이 스스로 균형을 찾게 만든다. 내 세션에서 가장 많이 쓰는 도구.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/aqua-bag",
    "video": "",
-   "image": "",
+   "image": "../img/gear/aqua-bag.jpg",
    "why": "Water moves after you move, so the load keeps changing and the body has to find balance on its own. It is the single tool I use most in return-to-play work.",
    "how": [
     "Anti-rotation lunges, overhead carries, single-leg RDL with the bag in front.",
@@ -213,7 +223,9 @@
     "Fills from any tap, empties for travel: fits a backpack."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "U.S. Army photo by Cpl. Ryan Parr, Public domain, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:15th_Engineer_Battalion_Hammer_Forge_Fitness_Test_(8285389).jpg"
   },
   {
    "id": "medicine-ball",
@@ -232,7 +244,7 @@
    "coach_note": "킥 파워는 다리가 아니라 회전에서 온다. 메디신볼 회전 던지기가 기본.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/medicine-ball",
    "video": "",
-   "image": "",
+   "image": "../img/gear/medicine-ball.jpg",
    "why": "Kick power comes from rotation, not from the leg. Rotational throws teach the hips and trunk to deliver force in the order a shot or a throw-in needs.",
    "how": [
     "Rotational scoop throws against a wall, 3 × 6 each side.",
@@ -244,7 +256,9 @@
     "Rubber shell that bounces a little; leather balls die on concrete."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "Capt. Ryan Powell, Public domain, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:USMC_Wounded_Warrior_Regiment_Warrior_Athlete_Reconditioning_Program_Swim_Camp_130716-M-DE387-019.jpg"
   },
   {
    "id": "vipr",
@@ -262,7 +276,7 @@
    "coach_note": "방향 전환을 '힘 있게' 만드는 도구. 코치·선수용.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/vipr",
    "video": "",
-   "image": "",
+   "image": "../img/gear/vipr.jpg",
    "why": "Change of direction is strength in odd positions. A loaded tube lets you lunge, shift and rotate with weight in your hands without a gym.",
    "how": [
     "Lateral lunge with shift, 3 × 8 each side.",
@@ -274,7 +288,9 @@
     "Rubber with moulded handles; the cheap foam copies crack."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "HybridFitty, CC BY 4.0, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg"
   },
   {
    "id": "trx",
@@ -293,7 +309,7 @@
    "coach_note": "골대에 걸면 피치가 체육관이 된다. 햄스트링 컬 진행에 좋다.",
    "buy_url": "https://REPLACE-WITH-PARTNER-LINK/suspension",
    "video": "",
-   "image": "",
+   "image": "../img/gear/trx.jpg",
    "why": "Hang it on a goalpost and the pitch becomes a gym: hamstring curls, single-leg squats and rows with nothing else to carry.",
    "how": [
     "Suspended hamstring curl is the bridge between isometrics and Nordics in Phase 2.",
@@ -305,7 +321,9 @@
     "Foam handles and locking loops; the knock-offs slip under load."
    ],
    "reviews": [],
-   "sold": null
+   "sold": null,
+   "image_credit": "Slyngebehandling, CC BY-SA 3.0, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Man_performing_inverted_row_with_suspension_trainer.jpg"
   }
  ],
  "kits": [
