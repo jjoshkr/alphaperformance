@@ -5,5 +5,6 @@ window.AP = {
   SUBSCRIBE_URL: "https://www.instagram.com/alpha_football_rehab/",                 // Instagram creator subscription lives on the profile
   PARTNER_NAME: "PARTNER NAME",   // shown in the gear disclosure line once the partner is confirmed
   HOTJAR_ID: null,                // number only, same ID on every page
-  CONTACT_EMAIL: ""               // e.g. hello@alpha-performance.com
+  CONTACT_EMAIL: "",              // e.g. hello@alpha-performance.com
+  LIVE_URL: "", LIVE_KEY: ""      // Supabase project URL + anon key: turns on "watching now / viewed this week / bought" counters. Empty = hidden.
 };

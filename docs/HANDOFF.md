@@ -2,6 +2,13 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-03 (Claude Code) — 상품 상세 페이지 + 카운터 설계
+- `/shop/item/?id=…` 상세 템플릿 추가(왜·사용법·고르는 기준·구매 절차·리뷰·상세·함께 쓰는 제품). 9개 상품 본문을 `products.json`에 작성.
+- 홈·전 페이지에서 "Views, last 30 days", 언어(EN·ES·DE) 표기 제거.
+- 실시간 "보는 중/구매" 카운터는 Supabase + Payhip webhook 설계만 확정(`docs/playbooks/gear-shop.md`). 혜성 님이 Supabase 프로젝트(URL·anon key)와 Payhip API key(보안 입력)를 주면 연결.
+- 미리보기: https://claude.ai/artifact/SDJkiPWX6msRvD5FYbTKop (혜성 님만 열람, Share로 공유 가능)
+- 도메인: alphafootballrehab.com/.de/.io 비어 있음. alphaperformance·alpharehab 계열은 전부 선점됨.
+
 ## 2026-12-01 (Claude Code) — 벤치마크 실측 반영: 사이트 v3.1 + /programs/ 재작성
 - 네트워크 전체 허용 후 7개 벤치마크 전부 캡처·분석 → `docs/playbooks/site-structure.md` "v3.1" 절에 표로 정리.
 - 홈: 목표 타일 6개(재생 아이콘, 광택 애니메이션), 프로그램 가격 그리드 추가.

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gear detail | Alpha Performance</title>
+<meta name="description" content="What the piece is for, how Coach Wonwoo uses it, how to pick the right one and how buying works.">
+<meta name="theme-color" content="#0A0F0C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/config.js"></script>
+<style>
+.item-hero{min-height:auto;padding:110px 0 48px;align-items:flex-start}
+.item{display:grid;gap:28px;grid-template-columns:1fr 1fr;align-items:start}
+@media (max-width:900px){.item{grid-template-columns:1fr}}
+.gallery{position:sticky;top:90px}
+@media (max-width:900px){.gallery{position:static}}
+.gallery .pmedia{aspect-ratio:1;border-radius:var(--r);border:1px solid var(--line)}
+.gallery .pmedia .type{font-size:clamp(44px,6vw,80px)}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.thumbs button{aspect-ratio:1;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--surface);cursor:pointer;overflow:hidden;color:var(--mute);font:600 11px var(--body)}
+.thumbs button[aria-pressed="true"]{border-color:var(--volt)}
+.thumbs img,.thumbs video{width:100%;height:100%;object-fit:cover}
+.crumbs{font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:18px;display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a{text-decoration:none;color:var(--mute)}.crumbs a:hover{color:var(--text)}
+.item h1{font-size:clamp(40px,6vw,76px);text-transform:none;letter-spacing:-.02em}
+.buybox{background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r);padding:22px;margin-top:22px;display:grid;gap:12px}
+.buybox .price{font-size:34px}
+.live{display:flex;gap:8px;flex-wrap:wrap}
+.live span{display:inline-flex;align-items:center;gap:8px;font:600 13px var(--body);color:var(--text-2);border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+.live span i{width:8px;height:8px;border-radius:50%;background:var(--volt);box-shadow:0 0 0 0 rgba(230,255,63,.6);animation:ping 1.8s infinite}
+@keyframes ping{to{box-shadow:0 0 0 8px rgba(230,255,63,0)}}
+.live[hidden]{display:none}
+.block{margin-top:34px}
+.block h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:12px}
+.block ol,.block ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.block li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 16px;display:grid;grid-template-columns:32px 1fr;gap:12px;color:var(--text-2);font-size:15px}
+.block li b.n{font:800 18px/1.1 var(--display);color:var(--volt)}
+.block li .tick{width:22px;height:22px;border-radius:50%;background:rgba(230,255,63,.14);color:var(--volt);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
+.coachnote{border-left:3px solid var(--volt);padding:4px 0 4px 16px;color:var(--text-2);font-size:15px}
+.coachnote b{display:block;color:var(--text);font:700 13px var(--body);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.reviews .empty{background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--r);padding:22px;color:var(--text-2);font-size:15px}
+.review{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;color:var(--text-2);font-size:15px}
+.review .stars{color:var(--volt);letter-spacing:2px;font-size:14px}
+.review b{display:block;color:var(--text);margin-top:10px;font:700 14px var(--body)}
+.review small{display:block;color:var(--mute);font-size:12px;margin-top:4px}
+.related .pgrid2{margin-top:18px}
+.spec{display:grid;grid-template-columns:140px 1fr;gap:8px 16px;font-size:15px;color:var(--text-2)}
+.spec dt{color:var(--mute);font:600 12px/1.6 var(--body);letter-spacing:.1em;text-transform:uppercase}.spec dd{margin:0}
+</style>
+</head>
+<body data-page="item">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><i></i>Alpha Performance</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Pages">
+      <a href="../../programs/">Program</a>
+      <a href="../" aria-current="page">Gear</a>
+      <a href="../../lab/">Lab</a>
+      <a href="../../about/">Coach</a>
+      <a class="btn" href="../../programs/">Get the program</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero item-hero">
+  <div class="media" aria-hidden="true"><div class="mesh"></div><div class="lines"></div></div>
+  <div class="wrap">
+    <div class="crumbs"><a href="../../">Home</a><span>/</span><a href="../">Gear</a><span>/</span><span id="crumb-cat">…</span></div>
+    <div class="item" id="item">
+      <div class="gallery">
+        <div class="pmedia" id="main-media"><span class="type" id="type-fallback"></span></div>
+        <div class="thumbs" id="thumbs" hidden></div>
+      </div>
+      <div>
+        <p class="eyebrow" id="seg-label">Gear</p>
+        <h1 id="name" style="margin-top:10px">Loading…</h1>
+        <p class="lede" id="tagline" style="margin-top:12px"></p>
+        <div class="tags" id="used" style="margin-top:8px"></div>
+        <div class="buybox">
+          <div class="price" id="price"></div>
+          <div class="live" id="live" hidden>
+            <span id="live-now"><i></i><em id="live-now-n">0</em>&nbsp;watching now</span>
+            <span id="live-week"><em id="live-week-n">0</em>&nbsp;viewed this week</span>
+            <span id="live-sold" hidden><em id="live-sold-n">0</em>&nbsp;bought</span>
+          </div>
+          <a class="btn btn-wide" id="buy" href="#">Buy at partner store <span class="arr">→</span></a>
+          <p class="tiny" id="buy-note" style="margin:0">Payment, shipping and returns run through the partner store. Price shown there in your currency.</p>
+          <p class="tiny" style="margin:0">Questions about which one to get? <a data-ig-dm href="#" target="_blank" rel="noopener" style="color:var(--volt)">DM me</a>.</p>
+        </div>
+        <div class="coachnote" style="margin-top:22px" id="coachnote-wrap"><b>Coach note</b><span id="coachnote"></span></div>
+
+        <div class="block"><h2>Why it's here</h2><p class="lede" id="why" style="font-size:17px"></p></div>
+        <div class="block"><h2>How I use it</h2><ol id="how"></ol></div>
+        <div class="block"><h2>Choose the right one</h2><ul id="choose"></ul></div>
+        <div class="block"><h2>How buying works</h2>
+          <ol>
+            <li><b class="n">01</b><span>Tap <b>Buy at partner store</b>. You land on the product page of the store I partner with; the link carries my code so the store knows you came from here. The price is the same for you.</span></li>
+            <li><b class="n">02</b><span>Pay there with card or PayPal. The store ships and handles returns under its own policy, usually 14 days in the EU.</span></li>
+            <li><b class="n">03</b><span>Stuck with it? DM me a clip of the drill. I answer every message myself.</span></li>
+          </ol>
+        </div>
+        <div class="block reviews"><h2>Reviews</h2><div id="reviews"></div></div>
+        <div class="block"><h2>Details</h2><dl class="spec" id="spec"></dl></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band related">
+  <div class="wrap">
+    <div class="section-head"><div><span class="idx">GOES WITH</span><h2 style="font-size:clamp(28px,4vw,48px)">Pairs with</h2></div><a class="btn ghost small" href="../">All gear</a></div>
+    <div class="pgrid2" id="related"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="bigbrand">Alpha Performance</div>
+    <div class="cols">
+      <div><h4>Coach Wonwoo</h4><p>Football speed, strength and return-to-play training. Dortmund, Germany.</p></div>
+      <div><h4>Pages</h4><p><a href="../../programs/">Program</a></p><p><a href="../">Gear</a></p><p><a href="../../lab/">Lab</a></p><p><a href="../../about/">Coach</a></p></div>
+      <div><h4>Contact</h4><p><a data-ig href="#" target="_blank" rel="noopener">Instagram</a></p><p><a data-ig-dm href="#" target="_blank" rel="noopener">Send a DM</a></p></div>
+    </div>
+    <p style="margin-top:26px;color:var(--mute)">Product links lead to a partner store that handles payment, shipping and returns; I may earn a commission. Training content is general education, not medical advice. © 2026 Alpha Performance</p>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="sticky">
+  <div class="t" id="sticky-name">Gear<small id="sticky-price"></small></div>
+  <a class="btn small" id="sticky-buy" href="#">Buy</a>
+</div>
+
+<script src="../../assets/site.js"></script>
+<script>
+(function(){
+  var C = window.AP || {};
+  var id = new URLSearchParams(location.search).get('id');
+  var SHORT = {"grip-socks":"Grip<br>Socks","headband":"Head<br>Band","knee-band":"Knee<br>Band","yoga-mat":"Mat","balance-ball":"Balance<br>Disc","aqua-bag":"Aqua<br>Bag","medicine-ball":"Med<br>Ball","vipr":"ViPR","trx":"Sus-<br>pension"};
+  var CAT = {speed:"Speed & Agility",strength:"Strength",stability:"Stability & Core",recovery:"Recovery & Protect",wear:"Train Wear"};
+  function el(t,c,h){ var e=document.createElement(t); if(c) e.className=c; if(h!=null) e.innerHTML=h; return e; }
+  function text(i,v){ var e=document.getElementById(i); if(e) e.textContent=v||''; }
+  function buyUrl(p){ if(!p.buy_url||p.buy_url.indexOf('REPLACE')!==-1) return null; var u=new URL(p.buy_url); if(!u.searchParams.has('utm_source')){u.searchParams.set('utm_source','alphaperformance');u.searchParams.set('utm_medium','shop');u.searchParams.set('utm_campaign',p.id);} return u.toString(); }
+  function card(p){
+    var a=el('a','card'); a.href='./?id='+p.id; a.style.textDecoration='none';
+    var m=el('div','pmedia '+(p.category||''),'<span class="type">'+(SHORT[p.id]||p.name)+'</span>'); if(p.image) m.innerHTML='<img src="'+p.image+'" alt="" loading="lazy">';
+    var b=el('div','pbody','<h3>'+p.name+'</h3><p class="tiny">'+(p.tagline||'')+'</p><div class="price">'+(p.price||'')+'</div>');
+    a.append(m,b); return a;
+  }
+  fetch('../../assets/products.json').then(function(r){return r.json();}).then(function(d){
+    var p = d.products.find(function(x){return x.id===id;}) || d.products[0];
+    document.title = p.name+' | Alpha Performance';
+    text('crumb-cat', CAT[p.category]||'Gear'); text('seg-label', (p.segment==='pro'?'Coach / Pro kit':'Player essentials')+' · '+(CAT[p.category]||''));
+    text('name', p.name); text('tagline', p.tagline); text('coachnote', p.coach_note); text('why', p.why);
+    document.getElementById('price').innerHTML = (p.price||'$—')+'<small>partner store price</small>';
+    var used=document.getElementById('used'); (p.used_in||[]).forEach(function(t){ used.appendChild(el('span',null,t)); }); if(p.program) used.appendChild(el('span',null,'Used in the 6-week program'));
+    var how=document.getElementById('how'); (p.how||[]).forEach(function(s,i){ how.appendChild(el('li',null,'<b class="n">0'+(i+1)+'</b><span>'+s+'</span>')); });
+    var ch=document.getElementById('choose'); (p.choose||[]).forEach(function(s){ ch.appendChild(el('li',null,'<span class="tick">✓</span><span>'+s+'</span>')); });
+    // media
+    var mm=document.getElementById('main-media'); mm.className='pmedia '+(p.category||'');
+    if (p.image){ mm.innerHTML='<img src="'+p.image+'" alt="'+p.name+'">'; } else { document.getElementById('type-fallback').innerHTML=SHORT[p.id]||p.name; }
+    if (p.video && /\.(mp4|webm|mov)(\?|$)/i.test(p.video)){ mm.innerHTML='<video autoplay muted loop playsinline src="'+p.video+'"'+(p.image?' poster="'+p.image+'"':'')+'></video>'; }
+    // buy
+    var u=buyUrl(p), buy=document.getElementById('buy'), sb=document.getElementById('sticky-buy');
+    [buy,sb].forEach(function(b){ if(u){ b.href=u; b.target='_blank'; b.rel='noopener sponsored'; } else { b.textContent='Coming soon'; b.classList.add('ghost'); b.href='#'; b.addEventListener('click',function(e){e.preventDefault();}); } b.addEventListener('click',function(){ window.apTrack('gear_buy_'+p.id); }); });
+    if(!u) document.getElementById('buy-note').textContent='Partner link not live yet. DM me and I will tell you where I buy mine.';
+    text('sticky-name', p.name); document.getElementById('sticky-name').appendChild(el('small',null,p.price||'partner store'));
+    // reviews (real only)
+    var rv=document.getElementById('reviews');
+    if ((p.reviews||[]).length){ p.reviews.forEach(function(r){ rv.appendChild(el('div','review','<div class="stars">'+'★'.repeat(r.stars||5)+'</div><p style="margin:8px 0 0">'+r.text+'</p><b>'+r.name+'</b><small>'+(r.source||'')+'</small>')); }); }
+    else { rv.innerHTML='<div class="empty">No reviews yet. I only post real ones: if you bought this through the link, DM me a line (or a clip) and I will add it here with your first name and city.</div>'; }
+    // details
+    var sp=document.getElementById('spec');
+    [['Category',CAT[p.category]||''],['For',p.segment==='pro'?'Coaches, pros, return-to-play work':'Players training on their own'],['Used in',(p.used_in||[]).join(', ')],['Program',p.program?'Yes, optional drills in the 6-week program':'Not needed for the program'],['Sold by','Partner store (payment, shipping, returns)']].forEach(function(r){ sp.appendChild(el('dt',null,r[0])); sp.appendChild(el('dd',null,r[1])); });
+    // related: same kit first, then same category
+    var kit=(d.kits.find(function(k){return k.items.indexOf(p.id)!==-1;})||{items:[]}).items.filter(function(i){return i!==p.id;});
+    var rel=d.products.filter(function(x){return x.id!==p.id && (kit.indexOf(x.id)!==-1 || x.category===p.category);}).slice(0,4);
+    if(rel.length<4) d.products.filter(function(x){return x.id!==p.id && rel.indexOf(x)===-1;}).slice(0,4-rel.length).forEach(function(x){rel.push(x);});
+    var rg=document.getElementById('related'); rel.forEach(function(x){ rg.appendChild(card(x)); });
+    // live counters: only when a realtime backend is configured (see docs/playbooks/gear-shop.md)
+    if (C.LIVE_URL && window.apLive) window.apLive(p.id, {now:'live-now-n',week:'live-week-n',sold:'live-sold-n',box:'live'});
+    // sticky
+    var sticky=document.getElementById('sticky');
+    if('IntersectionObserver' in window) new IntersectionObserver(function(e){ sticky.classList.toggle('show', !e[0].isIntersecting); }).observe(buy);
+  }).catch(function(){ text('name','Could not load this item'); });
+})();
+</script>
+</body>
+</html>

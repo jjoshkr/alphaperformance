@@ -1,53 +1,335 @@
 {
-  "_note": "제품 목록. segment: player(축구 좋아하는 20~30대) | pro(코치·선수·전문가 지망). buy_url에 파트너 링크(제휴 코드 포함). video: ../videos/x.mp4 또는 인스타 릴스/유튜브 URL. image: ../img/x.jpg. REPLACE가 남아 있으면 버튼은 'Coming soon'.",
-  "categories": [
-    {"id": "all", "label": "All", "icon": "⚡"},
-    {"id": "speed", "label": "Speed & Agility", "icon": "🏃"},
-    {"id": "strength", "label": "Strength", "icon": "🏋️"},
-    {"id": "stability", "label": "Stability & Core", "icon": "🧘"},
-    {"id": "recovery", "label": "Recovery & Protect", "icon": "🩹"},
-    {"id": "wear", "label": "Train Wear", "icon": "🧦"}
-  ],
-  "products": [
-    {"id": "grip-socks", "name": "Grip socks (3 pack)", "icon": "🧦", "category": "wear", "segment": "player", "price": "$—",
-     "tagline": "No slipping inside the boot on cuts and sprints.", "used_in": ["Every session"], "program": true,
-     "coach_note": "첫 세 걸음에서 발이 신발 안에서 밀리면 힘이 샌다. 가장 싼 스피드 업그레이드.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/grip-socks", "video": "", "image": ""},
-    {"id": "headband", "name": "Training headband", "icon": "🎽", "category": "wear", "segment": "player", "price": "$—",
-     "tagline": "Keeps sweat out of your eyes in sprint sets.", "used_in": ["Sprints", "Summer sessions"], "program": false,
-     "coach_note": "기능보다 브랜드. 로고 넣은 자체 상품 1호 후보.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/headband", "video": "", "image": ""},
-    {"id": "knee-band", "name": "Knee compression band", "icon": "🦵", "category": "recovery", "segment": "player", "price": "$—",
-     "tagline": "Light support for patellar tendon days. Not a brace.", "used_in": ["Return to play", "Knee rehab Phase 2"], "program": false,
-     "coach_note": "통증 가리기용이 아니라 부하 올리는 주차에 보조로. 진단 없이 의존하지 말 것.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/knee-band", "video": "", "image": ""},
-    {"id": "yoga-mat", "name": "Training mat", "icon": "🟩", "category": "recovery", "segment": "player", "price": "$—",
-     "tagline": "Nordic curls, Copenhagen planks and mobility at home.", "used_in": ["Hamstring", "Groin", "Core"], "program": true,
-     "coach_note": "노르딕 컬을 집에서 하려면 무릎 밑에 이게 있어야 한다.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/mat", "video": "", "image": ""},
-    {"id": "balance-ball", "name": "Balance ball / disc", "icon": "🔵", "category": "stability", "segment": "player", "price": "$—",
-     "tagline": "Single-leg balance for ankle rehab and landing control.", "used_in": ["Ankle Phase 2", "Knee landing"], "program": true,
-     "coach_note": "발목 염좌 재발을 막는 건 테이핑이 아니라 한 발 균형 훈련이다.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/balance", "video": "", "image": ""},
-    {"id": "aqua-bag", "name": "Aqua bag (water-filled)", "icon": "💧", "category": "stability", "segment": "pro", "price": "$—",
-     "tagline": "Unstable load: anti-rotation, single-leg strength, return-to-play.", "used_in": ["Stability", "Core", "Return to play"], "program": true,
-     "coach_note": "물이 흔들려서 몸이 스스로 균형을 찾게 만든다. 내 세션에서 가장 많이 쓰는 도구.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/aqua-bag", "video": "", "image": ""},
-    {"id": "medicine-ball", "name": "Medicine ball (3–5 kg)", "icon": "⚫", "category": "strength", "segment": "pro", "price": "$—",
-     "tagline": "Rotational power for shooting and throw-ins, explosive chest passes.", "used_in": ["Power", "Core", "Kick strength"], "program": false,
-     "coach_note": "킥 파워는 다리가 아니라 회전에서 온다. 메디신볼 회전 던지기가 기본.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/medicine-ball", "video": "", "image": ""},
-    {"id": "vipr", "name": "ViPR / loaded tube", "icon": "🪵", "category": "strength", "segment": "pro", "price": "$—",
-     "tagline": "Loaded movement: lunges with shift, rotations, carries.", "used_in": ["Strength", "Change of direction"], "program": false,
-     "coach_note": "방향 전환을 '힘 있게' 만드는 도구. 코치·선수용.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/vipr", "video": "", "image": ""},
-    {"id": "trx", "name": "Suspension trainer (TRX-type)", "icon": "🪢", "category": "strength", "segment": "pro", "price": "$—",
-     "tagline": "Hamstring curls, single-leg squats and rows anywhere with a door or goalpost.", "used_in": ["Hamstring", "Single-leg strength", "Upper body"], "program": true,
-     "coach_note": "골대에 걸면 피치가 체육관이 된다. 햄스트링 컬 진행에 좋다.",
-     "buy_url": "https://REPLACE-WITH-PARTNER-LINK/suspension", "video": "", "image": ""}
-  ],
-  "kits": [
-    {"id": "player-kit", "segment": "player", "title": "Player Starter Kit", "items": ["grip-socks", "yoga-mat", "balance-ball"], "blurb": "Everything the 6-week program's optional drills use. Under $60 total."},
-    {"id": "pro-kit", "segment": "pro", "title": "Coach / Pro Kit", "items": ["aqua-bag", "medicine-ball", "trx"], "blurb": "The three tools behind most of my in-person sessions."}
-  ]
+ "_note": "제품 목록. segment: player(축구 좋아하는 20~30대) | pro(코치·선수·전문가 지망). buy_url에 파트너 링크(제휴 코드 포함). video: ../videos/x.mp4 또는 인스타 릴스/유튜브 URL. image: ../img/x.jpg. REPLACE가 남아 있으면 버튼은 'Coming soon'. | why/how/choose: 상세 페이지 본문. reviews: 실제 후기만(허락 받은 DM·댓글). sold: 파트너 판매 수는 알 수 없으므로 null 유지.",
+ "categories": [
+  {
+   "id": "all",
+   "label": "All",
+   "icon": "⚡"
+  },
+  {
+   "id": "speed",
+   "label": "Speed & Agility",
+   "icon": "🏃"
+  },
+  {
+   "id": "strength",
+   "label": "Strength",
+   "icon": "🏋️"
+  },
+  {
+   "id": "stability",
+   "label": "Stability & Core",
+   "icon": "🧘"
+  },
+  {
+   "id": "recovery",
+   "label": "Recovery & Protect",
+   "icon": "🩹"
+  },
+  {
+   "id": "wear",
+   "label": "Train Wear",
+   "icon": "🧦"
+  }
+ ],
+ "products": [
+  {
+   "id": "grip-socks",
+   "name": "Grip socks (3 pack)",
+   "icon": "🧦",
+   "category": "wear",
+   "segment": "player",
+   "price": "$—",
+   "tagline": "No slipping inside the boot on cuts and sprints.",
+   "used_in": [
+    "Every session"
+   ],
+   "program": true,
+   "coach_note": "첫 세 걸음에서 발이 신발 안에서 밀리면 힘이 샌다. 가장 싼 스피드 업그레이드.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/grip-socks",
+   "video": "",
+   "image": "",
+   "why": "On a cut, your foot slides inside the boot before the boot grips the grass. That slide is force you paid for and never got. Grip socks remove it: cheapest speed upgrade there is.",
+   "how": [
+    "Wear them for every speed session, not only matches.",
+    "Cut the foot out of your team socks and pull the grip sock under them if your club requires team colours.",
+    "Replace when the silicone pads go smooth, usually after a season."
+   ],
+   "choose": [
+    "Mid-calf length, not ankle: ankle socks ride down in the boot.",
+    "Silicone pads inside and outside the sole.",
+    "Buy two sizes if you are between: a tight fit is the point."
+   ],
+   "reviews": [],
+   "sold": null
+  },
+  {
+   "id": "headband",
+   "name": "Training headband",
+   "icon": "🎽",
+   "category": "wear",
+   "segment": "player",
+   "price": "$—",
+   "tagline": "Keeps sweat out of your eyes in sprint sets.",
+   "used_in": [
+    "Sprints",
+    "Summer sessions"
+   ],
+   "program": false,
+   "coach_note": "기능보다 브랜드. 로고 넣은 자체 상품 1호 후보.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/headband",
+   "video": "",
+   "image": "",
+   "why": "Sweat in your eyes in the last rep is a focus problem, not a comfort problem. This one is here because players asked which one I wear.",
+   "how": [
+    "Summer sessions and anything over 20 minutes of sprint work.",
+    "Wash with the kit; no softener or the grip goes."
+   ],
+   "choose": [
+    "Thin, elastic, no hard seam at the forehead.",
+    "Dark colour if you train on public pitches; it stays presentable longer."
+   ],
+   "reviews": [],
+   "sold": null
+  },
+  {
+   "id": "knee-band",
+   "name": "Knee compression band",
+   "icon": "🦵",
+   "category": "recovery",
+   "segment": "player",
+   "price": "$—",
+   "tagline": "Light support for patellar tendon days. Not a brace.",
+   "used_in": [
+    "Return to play",
+    "Knee rehab Phase 2"
+   ],
+   "program": false,
+   "coach_note": "통증 가리기용이 아니라 부하 올리는 주차에 보조로. 진단 없이 의존하지 말 것.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/knee-band",
+   "video": "",
+   "image": "",
+   "why": "On patellar tendon days the band changes where the tendon loads so you can keep training through a controlled volume. It is a training aid, not a brace and not a diagnosis.",
+   "how": [
+    "Only on days you load the tendon on purpose: decline squats, Spanish squats, jump prep.",
+    "Sit it just below the kneecap, firm but you can still slide a finger under.",
+    "If you need it to walk pain-free, stop and see a physio."
+   ],
+   "choose": [
+    "Single strap with a pressure pad, adjustable Velcro.",
+    "Avoid full sleeves for this job; they compress everything and target nothing."
+   ],
+   "reviews": [],
+   "sold": null
+  },
+  {
+   "id": "yoga-mat",
+   "name": "Training mat",
+   "icon": "🟩",
+   "category": "recovery",
+   "segment": "player",
+   "price": "$—",
+   "tagline": "Nordic curls, Copenhagen planks and mobility at home.",
+   "used_in": [
+    "Hamstring",
+    "Groin",
+    "Core"
+   ],
+   "program": true,
+   "coach_note": "노르딕 컬을 집에서 하려면 무릎 밑에 이게 있어야 한다.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/mat",
+   "video": "",
+   "image": "",
+   "why": "Nordic curls, Copenhagen planks and ankle mobility all put a knee or an elbow on the ground. Without a mat people skip the reps that protect their hamstrings.",
+   "how": [
+    "Phase 1 and 2 of every return-to-sprint guide runs on it.",
+    "Roll it in the bag; it lives next to your boots, not at home."
+   ],
+   "choose": [
+    "6 mm or thicker for knees on grass or concrete.",
+    "Rubber or TPE, not foam: foam slides on wet grass.",
+    "Length over 180 cm if you are tall; Nordics need the whole body on it."
+   ],
+   "reviews": [],
+   "sold": null
+  },
+  {
+   "id": "balance-ball",
+   "name": "Balance ball / disc",
+   "icon": "🔵",
+   "category": "stability",
+   "segment": "player",
+   "price": "$—",
+   "tagline": "Single-leg balance for ankle rehab and landing control.",
+   "used_in": [
+    "Ankle Phase 2",
+    "Knee landing"
+   ],
+   "program": true,
+   "coach_note": "발목 염좌 재발을 막는 건 테이핑이 아니라 한 발 균형 훈련이다.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/balance",
+   "video": "",
+   "image": "",
+   "why": "What stops an ankle re-sprain is not tape, it is the foot learning to catch itself. Single-leg balance on an unstable disc trains exactly that reflex.",
+   "how": [
+    "Ankle Phase 2: 3 × 30 s single-leg stands, eyes open then closed.",
+    "Knee landing control: stick a hop onto the disc, hold 3 s.",
+    "Add a ball toss once the hold is boring."
+   ],
+   "choose": [
+    "Air-filled disc, 33 cm, with a pump: you tune the wobble by letting air out.",
+    "Textured surface so bare feet grip when sweaty."
+   ],
+   "reviews": [],
+   "sold": null
+  },
+  {
+   "id": "aqua-bag",
+   "name": "Aqua bag (water-filled)",
+   "icon": "💧",
+   "category": "stability",
+   "segment": "pro",
+   "price": "$—",
+   "tagline": "Unstable load: anti-rotation, single-leg strength, return-to-play.",
+   "used_in": [
+    "Stability",
+    "Core",
+    "Return to play"
+   ],
+   "program": true,
+   "coach_note": "물이 흔들려서 몸이 스스로 균형을 찾게 만든다. 내 세션에서 가장 많이 쓰는 도구.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/aqua-bag",
+   "video": "",
+   "image": "",
+   "why": "Water moves after you move, so the load keeps changing and the body has to find balance on its own. It is the single tool I use most in return-to-play work.",
+   "how": [
+    "Anti-rotation lunges, overhead carries, single-leg RDL with the bag in front.",
+    "Start at 8–10 kg of water, never full; the slosh is the point, not the weight.",
+    "Phase 3 of hamstring and groin guides: shake-outs before sprint build-ups."
+   ],
+   "choose": [
+    "20–30 L bag with four handles and a rigid-ish shell.",
+    "Check it comes with a pump and a repair patch.",
+    "Fills from any tap, empties for travel: fits a backpack."
+   ],
+   "reviews": [],
+   "sold": null
+  },
+  {
+   "id": "medicine-ball",
+   "name": "Medicine ball (3–5 kg)",
+   "icon": "⚫",
+   "category": "strength",
+   "segment": "pro",
+   "price": "$—",
+   "tagline": "Rotational power for shooting and throw-ins, explosive chest passes.",
+   "used_in": [
+    "Power",
+    "Core",
+    "Kick strength"
+   ],
+   "program": false,
+   "coach_note": "킥 파워는 다리가 아니라 회전에서 온다. 메디신볼 회전 던지기가 기본.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/medicine-ball",
+   "video": "",
+   "image": "",
+   "why": "Kick power comes from rotation, not from the leg. Rotational throws teach the hips and trunk to deliver force in the order a shot or a throw-in needs.",
+   "how": [
+    "Rotational scoop throws against a wall, 3 × 6 each side.",
+    "Chest pass into a sprint start: throw, then go.",
+    "Overhead slams for trunk stiffness before plyometrics."
+   ],
+   "choose": [
+    "3 kg for players under 65 kg, 4–5 kg above that. Lighter is better for speed work.",
+    "Rubber shell that bounces a little; leather balls die on concrete."
+   ],
+   "reviews": [],
+   "sold": null
+  },
+  {
+   "id": "vipr",
+   "name": "ViPR / loaded tube",
+   "icon": "🪵",
+   "category": "strength",
+   "segment": "pro",
+   "price": "$—",
+   "tagline": "Loaded movement: lunges with shift, rotations, carries.",
+   "used_in": [
+    "Strength",
+    "Change of direction"
+   ],
+   "program": false,
+   "coach_note": "방향 전환을 '힘 있게' 만드는 도구. 코치·선수용.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/vipr",
+   "video": "",
+   "image": "",
+   "why": "Change of direction is strength in odd positions. A loaded tube lets you lunge, shift and rotate with weight in your hands without a gym.",
+   "how": [
+    "Lateral lunge with shift, 3 × 8 each side.",
+    "Tilt and rotate series for trunk control before cutting drills.",
+    "Loaded carries to finish a session."
+   ],
+   "choose": [
+    "4–6 kg for players, 8 kg for coaches running group sessions.",
+    "Rubber with moulded handles; the cheap foam copies crack."
+   ],
+   "reviews": [],
+   "sold": null
+  },
+  {
+   "id": "trx",
+   "name": "Suspension trainer (TRX-type)",
+   "icon": "🪢",
+   "category": "strength",
+   "segment": "pro",
+   "price": "$—",
+   "tagline": "Hamstring curls, single-leg squats and rows anywhere with a door or goalpost.",
+   "used_in": [
+    "Hamstring",
+    "Single-leg strength",
+    "Upper body"
+   ],
+   "program": true,
+   "coach_note": "골대에 걸면 피치가 체육관이 된다. 햄스트링 컬 진행에 좋다.",
+   "buy_url": "https://REPLACE-WITH-PARTNER-LINK/suspension",
+   "video": "",
+   "image": "",
+   "why": "Hang it on a goalpost and the pitch becomes a gym: hamstring curls, single-leg squats and rows with nothing else to carry.",
+   "how": [
+    "Suspended hamstring curl is the bridge between isometrics and Nordics in Phase 2.",
+    "Single-leg squats for knee rehab with the straps as a safety rail.",
+    "Rows after every session for posture under fatigue."
+   ],
+   "choose": [
+    "Any suspension trainer with a door anchor and an extension strap for goalposts.",
+    "Foam handles and locking loops; the knock-offs slip under load."
+   ],
+   "reviews": [],
+   "sold": null
+  }
+ ],
+ "kits": [
+  {
+   "id": "player-kit",
+   "segment": "player",
+   "title": "Player Starter Kit",
+   "items": [
+    "grip-socks",
+    "yoga-mat",
+    "balance-ball"
+   ],
+   "blurb": "Everything the 6-week program's optional drills use. Under $60 total."
+  },
+  {
+   "id": "pro-kit",
+   "segment": "pro",
+   "title": "Coach / Pro Kit",
+   "items": [
+    "aqua-bag",
+    "medicine-ball",
+    "trx"
+   ],
+   "blurb": "The three tools behind most of my in-person sessions."
+  }
+ ]
 }

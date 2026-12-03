@@ -48,3 +48,9 @@ alpha-performance.netlify.app/img/      ← 제품 사진
 - 제휴 링크 공개 문구(상단 "I may earn a commission")는 유지. 인스타 캡션에도 `#ad` 또는 "affiliate link" 표시.
 - 선수 이름·사진으로 제품을 홍보하지 않는다 (초상권, 10/29 조사).
 - 제품에 의료 효과를 단정하지 않는다 ("부상 예방" → "재활 운동에 사용").
+
+## 상품 상세 페이지 (2026-12-03)
+- `site/shop/item/?id=<product id>` 하나의 템플릿이 `assets/products.json`을 읽어 9개 상품 전부를 그린다. 카드의 제목·이미지·"Details →"가 여기로 연결.
+- 구성: 갤러리 → 이름·가격·구매 박스 → 코치 노트 → Why it's here → How I use it(단계) → Choose the right one(구매 기준) → How buying works(파트너 스토어 결제·배송·반품 안내 3단계) → Reviews → Details → Pairs with(같은 키트·같은 카테고리).
+- 데이터 필드: `why`, `how[]`, `choose[]`, `reviews[]`(실제 후기만: `{name, text, stars, source}`), `sold`(파트너 판매 수는 알 수 없으므로 null 유지).
+- 실시간 카운터("watching now / viewed this week / bought")는 `config.js`의 `LIVE_URL`, `LIVE_KEY`(Supabase)가 채워질 때만 표시. 가짜 숫자 금지(EU UCPD 허위 긴급성, 한국 표시광고법). 표시 규칙: 실시간 3명 이상, 구매 10건 이상일 때만 노출.
