@@ -15743,6 +15743,452 @@
     "summary_en": "Bayern win big but lose another player to injury.",
     "extractor": "claude"
    }
+  },
+  "title:xabialonsoconfirmshugechelseainjuryblowaheadofliverpoolclash": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": null,
+    "club": "Chelsea",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Chelsea's manager confirms an unnamed injury setback before facing Liverpool.",
+    "extractor": "claude"
+   }
+  },
+  "title:chelseadealthugeinjuryblowsaheadofliverpoolclash": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": null,
+    "club": "Chelsea",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Chelsea suffer several injury setbacks before the Liverpool game.",
+    "extractor": "claude"
+   }
+  },
+  "cabal:groin": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "Juventus defender Juan Cabal to undergo surgery on adductor tendon injury"
+  },
+  "title:juventusdefenderjuancabaltoundergosurgeryonadductortendoninjury": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Juan Cabal",
+    "club": "Juventus",
+    "league": "Serie A",
+    "body_part": "groin",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Juan Cabal will have surgery on an adductor tendon problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:dayotupamecanoandjonasurbigremainoutforbayernmunichsbundesligaclashaga": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Dayot Upamecano",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Upamecano misses the Paderborn game after a non-serious knock in the cup.",
+    "extractor": "claude"
+   }
+  },
+  "bisseck:ankle": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "Inter defender Yann Bisseck injures ankle, doubtful for Supercoppa final vs Lazio"
+  },
+  "title:interdefenderyannbisseckinjuresankledoubtfulforsupercoppafinalvslazio": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Yann Bisseck",
+    "club": "Inter",
+    "league": "Serie A",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yann Bisseck hurt his ankle and is a doubt for the Supercoppa final.",
+    "extractor": "claude"
+   }
+  },
+  "title:nottinghamforeststarfacingamonthoutinjured": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": null,
+    "club": "Nottingham Forest",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": "a month",
+    "summary_en": "An unnamed Forest player faces about a month out.",
+    "extractor": "claude"
+   }
+  },
+  "title:intersyannbisseckoutoffrosinonetripwithankleinjuryintraining": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Yann Bisseck",
+    "club": "Inter",
+    "league": "Serie A",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bisseck misses the Frosinone trip after an ankle injury in training.",
+    "extractor": "claude"
+   }
+  },
+  "title:interhitbybisseckblowaheadoffrosinoneclash": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Yann Bisseck",
+    "club": "Inter",
+    "league": "Serie A",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bisseck injured his ankle in training and will not travel to Frosinone.",
+    "extractor": "claude"
+   }
+  },
+  "title:sakainjuryupdateoutatspursartetaonburnoutwarning4december": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Bukayo Saka",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Saka is out for the Spurs match.",
+    "extractor": "claude"
+   }
+  },
+  "palacios:unknown": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "Ipswich latest: Palacios out 'for a few weeks' with Furlong doubtful for Leeds"
+  },
+  "title:ipswichlatestpalaciosoutforafewweekswithfurlongdoubtfulforleeds": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Palacios",
+    "club": "Ipswich",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": "a few weeks",
+    "summary_en": "Palacios is out for a few weeks for Ipswich.",
+    "extractor": "claude"
+   }
+  },
+  "mcatee:hamstring": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "Nottingham Forest’s James McAtee out for around four weeks with hamstring injury"
+  },
+  "title:nottinghamforestsjamesmcateeoutforaroundfourweekswithhamstringinjury": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "James McAtee",
+    "club": "Nottingham Forest",
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": "four weeks",
+    "summary_en": "McAtee is out roughly four weeks with a hamstring injury.",
+    "extractor": "claude"
+   }
+  },
+  "baldanzi:unknown": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "De Rossi warns Genoa of Torino threat and says Baldanzi has minor injury"
+  },
+  "title:derossiwarnsgenoaoftorinothreatandsaysbaldanzihasminorinjury": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Baldanzi",
+    "club": "Genoa",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Baldanzi has a minor injury per De Rossi.",
+    "extractor": "claude"
+   }
+  },
+  "breunig:knee_other": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "Breunig Suffers Serious Knee Injury in Training, Set to Miss Months for Heidenheim"
+  },
+  "title:breunigsuffersseriouskneeinjuryintrainingsettomissmonthsforheidenheim": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Breunig",
+    "club": "Heidenheim",
+    "league": "Bundesliga",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Breunig suffered a serious knee injury in training and will miss months.",
+    "extractor": "claude"
+   }
+  },
+  "diop:unknown": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "OGC Nice’s Sofiane Diop ruled out of Marseille tie"
+  },
+  "title:ogcnicessofianediopruledoutofmarseilletie": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Sofiane Diop",
+    "club": "OGC Nice",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Diop will miss Nice's match with Marseille.",
+    "extractor": "claude"
+   }
+  },
+  "title:lamineyamalruledoutforbarcelonauntiljanuarywithhamstringinjury": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal is out until January with a hamstring problem.",
+    "extractor": "claude"
+   }
+  },
+  "kvernadze:unknown": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "Kvernadze injury doubt for Frosinone against Inter, Zerbin set to start"
+  },
+  "title:kvernadzeinjurydoubtforfrosinoneagainstinterzerbinsettostart": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Kvernadze",
+    "club": "Frosinone",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Kvernadze is doubtful for Frosinone against Inter.",
+    "extractor": "claude"
+   }
+  },
+  "title:christensenruledoutofbaraceltawithdiscomfort": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Andreas Christensen",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Christensen misses the Celta game with discomfort.",
+    "extractor": "claude"
+   }
+  },
+  "title:tottenhamvsfulhaminjurynewsnineoutsaviosidelineduntillatejanuary": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Savio",
+    "club": "Tottenham",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Savio is out until late January among nine absences.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaconfirmfrenkiedejongcalfmuscleinjuryruledoutofatlticomadridcl": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong has a calf muscle injury and misses Atlético.",
+    "extractor": "claude"
+   }
+  },
+  "title:frenkiedejongoutuntil2027asflickjugglesbarcelonamidfieldinjuries": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Jong is sidelined until 2027.",
+    "extractor": "claude"
+   }
+  },
+  "title:flickdejongcalfinjuryabitterpillasbarcelonalosemidfielder": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Frenkie de Jong",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Flick laments De Jong's calf injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:christensenruledoutofbarcaslaligaclashvsceltaduetodiscomfortreports": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Andreas Christensen",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Christensen reportedly misses Celta due to discomfort.",
+    "extractor": "claude"
+   }
+  },
+  "title:chelseavsliverpoolinjurynewsekitikeandbradleyoutuntilnewyearsevenruled": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": null,
+    "club": "Liverpool",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Ekitike and Bradley out until the new year among seven absences.",
+    "extractor": "claude"
+   }
+  },
+  "chabot:muscle_general": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "Jeff Chabot out for rest of 2026 with thigh injury suffered in Stuttgart warmup"
+  },
+  "title:jeffchabotoutforrestof2026withthighinjurysufferedinstuttgartwarmup": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Jeff Chabot",
+    "club": "Stuttgart",
+    "league": "Bundesliga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Chabot is out for the rest of 2026 with a thigh injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:nunotavaresdoubtfulforlazioatalantataylortheonlyhope": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Nuno Tavares",
+    "club": "Lazio",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Tavares is doubtful against Atalanta.",
+    "extractor": "claude"
+   }
+  },
+  "title:davisandzanolidoubtfulforudinesetriptojuventusthroughmuscleinjuries": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": null,
+    "club": "Udinese",
+    "league": "Serie A",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Davis and Zanoli are doubts with muscle problems.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonanotconcernedoverveterandefendersfitnessasmedicaltestsruleouts": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Tests rule out serious injury for a Barcelona defender.",
+    "extractor": "claude"
+   }
+  },
+  "turati:unknown": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "title": "D'Aversa rues Turati injury as Sassuolo lose to Juventus and await CT scan"
+  },
+  "title:daversaruesturatiinjuryassassuololosetojuventusandawaitctscan": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Turati",
+    "club": "Sassuolo",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Turati awaits a CT scan after injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaconfirmlamineyamalrightthighmuscleinjuryoutuntilafterchristma": {
+   "first_seen": "2026-12-04T20:29:38.792540+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal's right thigh muscle injury keeps him out until after Christmas.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
