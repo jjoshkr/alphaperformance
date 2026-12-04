@@ -15319,6 +15319,430 @@
     "summary_en": "Kofler has a knee concern and Mina is out.",
     "extractor": "claude"
    }
+  },
+  "bowen:unknown": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "title": "West Ham News Today: Bowen Injury, Mavropanos Record and Areola Fitness (Friday 4 December)"
+  },
+  "title:westhamnewstodayboweninjurymavropanosrecordandareolafitnessfriday4dece": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Jarrod Bowen",
+    "club": "West Ham United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A West Ham news roundup mentions an injury to Bowen.",
+    "extractor": "claude"
+   }
+  },
+  "james:hamstring": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "title": "Leeds United News Today: Man City Defeat, James Hamstring and Gudmundsson Doubt (4 December)"
+  },
+  "title:leedsunitednewstodaymancitydefeatjameshamstringandgudmundssondoubt4dec": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Daniel James",
+    "club": "Leeds United",
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Leeds news roundup reports a hamstring problem for James.",
+    "extractor": "claude"
+   }
+  },
+  "title:psghandedbadinjurynewsaheadoftoulousematch": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": null,
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "PSG receive unwelcome injury news before facing Toulouse.",
+    "extractor": "claude"
+   }
+  },
+  "title:lamineyamaltomissbarcelonamatchesuntil2027followinginjury": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal will be out for Barcelona until 2027 due to injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonahitwithanotherinjuryblowafteratlticoclash": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona suffer a further injury after the Atlético match.",
+    "extractor": "claude"
+   }
+  },
+  "title:lamineyamaloutuntilnewyearwithhamstringinjuryasbarcelonafaceabsence": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal is sidelined until the new year with a hamstring injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:howbarcelonabosshansiflickreactedtonewsoflamineyamalsinjury": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Scans showed Yamal has a hamstring injury keeping him out until 2027, and Flick reacted to the news.",
+    "extractor": "claude"
+   }
+  },
+  "nijstad:knee_other": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "title": "Barcelona defensive target Ruud Nijstad suffers worrying knee injury"
+  },
+  "title:barcelonadefensivetargetruudnijstadsuffersworryingkneeinjury": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Ruud Nijstad",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona transfer target Nijstad has sustained a concerning knee injury.",
+    "extractor": "claude"
+   }
+  },
+  "kamara:knee_other": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "title": "Aston Villa vs Crystal Palace injury news: Kamara knee concern"
+  },
+  "title:astonvillavscrystalpalaceinjurynewskamarakneeconcern": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Kamara",
+    "club": "Aston Villa",
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Kamara is a knee concern before Villa play Crystal Palace.",
+    "extractor": "claude"
+   }
+  },
+  "title:lamineyamalinjurybarcelonalosetheirstaruntiljanuary": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal is out injured until January.",
+    "extractor": "claude"
+   }
+  },
+  "title:justinbarcelonacentrebackruledoutoflaligaclashagainstceltavigo": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Barcelona centre-back will miss the Celta Vigo game.",
+    "extractor": "claude"
+   }
+  },
+  "title:hamzaabdelkarimsuffersfreshinjurysetbackatbarcelona": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Hamza Abdelkarim",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Abdelkarim has suffered another injury at Barcelona.",
+    "extractor": "claude"
+   }
+  },
+  "title:lamineyamaloutforrestof2026withhamstringinjurybarcelonaconfirm": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona confirm Yamal misses the rest of 2026 with a hamstring injury.",
+    "extractor": "claude"
+   }
+  },
+  "nicolaisen:knee_other": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "title": "Rasmus Nicolaisen out for Toulouse against PSG with knee injury"
+  },
+  "title:rasmusnicolaisenoutfortoulouseagainstpsgwithkneeinjury": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Rasmus Nicolaisen",
+    "club": "Toulouse",
+    "league": "Ligue 1",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Nicolaisen misses Toulouse's game with PSG due to a knee problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:laligalamineyamalruledoutofactionuntilljanuary2027tohamstringinjury": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal is out until January 2027 with a hamstring injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:majorblowformonacobrunnertomissthreemonths": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Paris Brunner",
+    "club": "Monaco",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 13,
+    "duration_phrase": "Three Months",
+    "summary_en": "Monaco's Brunner will be out for about three months.",
+    "extractor": "claude"
+   }
+  },
+  "abdelkarim:muscle_general": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "title": "Hamza Abdelkarim out until end of 2026 with thigh injury in Barcelona training"
+  },
+  "title:hamzaabdelkarimoutuntilendof2026withthighinjuryinbarcelonatraining": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Hamza Abdelkarim",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Abdelkarim injured his thigh in training and is out until the end of 2026.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaslamineyamaloutuntiljanuarywithhamstringinjury": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal is out until January with a hamstring injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:degeaavoidscalfinjurybutisdoubtfulforcagliari": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "David de Gea",
+    "club": "Fiorentina",
+    "league": "Serie A",
+    "body_part": "calf",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "De Gea has no calf injury but is a doubt for the Cagliari game.",
+    "extractor": "claude"
+   }
+  },
+  "colombo:knee_acl": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "title": "Lorenzo Colombo has right ACL reconstruction surgery, Genoa confirm successful operation"
+  },
+  "title:lorenzocolombohasrightaclreconstructionsurgerygenoaconfirmsuccessfulop": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Lorenzo Colombo",
+    "club": "Genoa",
+    "league": "Serie A",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Colombo underwent successful right ACL reconstruction surgery.",
+    "extractor": "claude"
+   }
+  },
+  "title:danjameshitbynewhamstringinjuryasleedsunitedabsencetimelineconfirmed": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Daniel James",
+    "club": "Leeds United",
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "James has a new hamstring injury and Leeds have set out his absence.",
+    "extractor": "claude"
+   }
+  },
+  "title:granitxhakaoutasuptoninesunderlandplayerscouldmissnewcastlederby": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Granit Xhaka",
+    "club": "Sunderland",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Xhaka is out for Sunderland's derby against Newcastle.",
+    "extractor": "claude"
+   }
+  },
+  "title:monacostrikerparisbrunnertohavesurgeryoutaroundthreemonths": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Paris Brunner",
+    "club": "Monaco",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 13,
+    "duration_phrase": "three months",
+    "summary_en": "Brunner needs surgery and will be out about three months.",
+    "extractor": "claude"
+   }
+  },
+  "title:sakaoutuntillatedecemberasarsenalfacebrentfordwitheightruledout": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Bukayo Saka",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Saka is out until late December.",
+    "extractor": "claude"
+   }
+  },
+  "onana:unknown": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "title": "Aston Villa vs Everton: Tarkowski suspended, Onana out for season, Ruggeri still missing"
+  },
+  "title:astonvillavsevertontarkowskisuspendedonanaoutforseasonruggeristillmiss": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Onana",
+    "club": "Aston Villa",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Onana is out for the season.",
+    "extractor": "claude"
+   }
+  },
+  "title:brentfordwithoutsevenplayersforarsenalascallumwilsonruledoutinjured": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Callum Wilson",
+    "club": "Brentford",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Wilson is injured and misses Brentford's game with Arsenal.",
+    "extractor": "claude"
+   }
+  },
+  "title:fulhamsoscarbobbhassurgeryongroininjuryoutuntilwellintonewyear": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": "Oscar Bobb",
+    "club": "Fulham",
+    "league": "Premier League",
+    "body_part": "groin",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bobb had groin surgery and is out well into the new year.",
+    "extractor": "claude"
+   }
+  },
+  "title:bayernmunichhitsixbutloseanotherinjuredplayer": {
+   "first_seen": "2026-12-04T09:34:01.097789+00:00",
+   "facts": {
+    "player": null,
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bayern win big but lose another player to injury.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
