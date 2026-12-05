@@ -16689,6 +16689,250 @@
     "summary_en": "A new injury sidelines Christensen.",
     "extractor": "claude"
    }
+  },
+  "title:manutdinjuriesyoromaguireandshawcameoffagainstcoventrywithleipzigontue": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": null,
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Three Manchester United defenders were substituted against Coventry ahead of a Leipzig fixture.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonamakemirzacatovicdecisionaftermidfieldersuffersfourmonthinjury": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Mirza Catovic",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 17,
+    "duration_phrase": "four-month",
+    "summary_en": "Barcelona midfielder Mirza Catovic reportedly faces about four months out.",
+    "extractor": "claude"
+   }
+  },
+  "gila:knee_other": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "title": "Milan lose Gila for Parma clash due to knee injury"
+  },
+  "title:milanlosegilaforparmaclashduetokneeinjury": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": "AC Milan",
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Mario Gila will miss Milan's game against Parma with a knee problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:gasperinidealtprederbyblowasromawingbacklikelytomisslazioclash": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": null,
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An unnamed Roma wing-back is likely to miss the Lazio derby.",
+    "extractor": "claude"
+   }
+  },
+  "title:romaturnattentiontotottenhamsudogieafterwesleyinjury": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Roma are eyeing a replacement following an injury to Wesley.",
+    "extractor": "claude"
+   }
+  },
+  "title:wesleyinjuryleavesromadoubtingsportinglazioderbyandjuventus": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Wesley's injury puts him in doubt for several upcoming Roma matches.",
+    "extractor": "claude"
+   }
+  },
+  "gila:unknown": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "title": "Mario Gila adds to Milan injury problems and at risk for Sunderland"
+  },
+  "title:mariogilaaddstomilaninjuryproblemsandatriskforsunderland": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": "AC Milan",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Mario Gila is the latest Milan injury and is doubtful for an upcoming game.",
+    "extractor": "claude"
+   }
+  },
+  "allister:unknown": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "title": "Alexis Mac Allister has been ruled out of Liverpool vs Leeds United"
+  },
+  "title:alexismacallisterhasbeenruledoutofliverpoolvsleedsunited": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Alexis Mac Allister",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Alexis Mac Allister will miss Liverpool's match with Leeds.",
+    "extractor": "claude"
+   }
+  },
+  "title:mariogilaruledoutofmilanparmawithakneeproblem": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": "AC Milan",
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Mario Gila is out of the Parma game with a knee issue.",
+    "extractor": "claude"
+   }
+  },
+  "chabot:unknown": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "title": "SC Freiburg host Hoffenheim on seven-win run; VfB Stuttgart lose Jeff Chabot to injury"
+  },
+  "title:scfreiburghosthoffenheimonsevenwinrunvfbstuttgartlosejeffchabottoinjur": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Jeff Chabot",
+    "club": "VfB Stuttgart",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Stuttgart have lost Jeff Chabot to injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:romalosefirstserieagameatbolognaaswesleyinjuryaddstoworries": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Roma lost at Bologna and Wesley got injured.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonavsceltavigolamineyamaloutwithhamstringinjuryamongsixabsentees": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal misses the Celta game with a hamstring problem.",
+    "extractor": "claude"
+   }
+  },
+  "lefort:unknown": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "title": "Jordan Lefort in serious doubt for Angers' trip to Monaco"
+  },
+  "title:jordanlefortinseriousdoubtforangerstriptomonaco": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Jordan Lefort",
+    "club": "Angers",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Jordan Lefort is doubtful for Angers at Monaco.",
+    "extractor": "claude"
+   }
+  },
+  "title:wolvesdefendertomisssouthamptonclashbutavoidsseriousinjury": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": null,
+    "club": "Wolves",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Wolves defender misses one game without serious injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:nottinghamforestdealthugeinjuryblowasupdateonduoprovidedaheadofbrighto": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": null,
+    "club": "Nottingham Forest",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Forest received bad news on two players.",
+    "extractor": "claude"
+   }
+  },
+  "title:rightlegthistimeyamalruledoutoffivebarcelonagamesincludingmanchesterci": {
+   "first_seen": "2026-12-05T20:01:57.382238+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal will miss five games with a right leg issue.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
