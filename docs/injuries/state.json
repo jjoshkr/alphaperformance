@@ -16189,6 +16189,240 @@
     "summary_en": "Yamal's right thigh muscle injury keeps him out until after Christmas.",
     "extractor": "claude"
    }
+  },
+  "title:gakpoinjuryupdatesettomisschelseatrip": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Gakpo",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Gakpo is expected to miss the trip to Chelsea through injury.",
+    "extractor": "claude"
+   }
+  },
+  "wesley:groin": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "title": "Roma Lose Wesley to Adductor Injury Against Bologna"
+  },
+  "title:romalosewesleytoadductorinjuryagainstbologna": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "groin",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Wesley went off with an adductor problem against Bologna.",
+    "extractor": "claude"
+   }
+  },
+  "title:romalosewesleytosuspectedadductorinjuryagainstbologna": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "groin",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Wesley left the Bologna match with a suspected adductor issue.",
+    "extractor": "claude"
+   }
+  },
+  "wesley:unknown": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "title": "Roma lose Wesley to concerning injury after 13 minutes of Bologna clash"
+  },
+  "title:romalosewesleytoconcerninginjuryafter13minutesofbolognaclash": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Wesley was forced off early against Bologna with an injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:injuredagainxabialonsoconfirmschelseadefenderoutforawhile": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": null,
+    "club": "Chelsea",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Chelsea's manager says a defender will be out for some time.",
+    "extractor": "claude"
+   }
+  },
+  "anselmino:unknown": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "title": "Xabi Alonso confirms Aaron Anselmino injury as Chelsea face defensive crisis before Liverpool"
+  },
+  "title:xabialonsoconfirmsaaronanselminoinjuryaschelseafacedefensivecrisisbefo": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Aaron Anselmino",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Aaron Anselmino's injury has been confirmed ahead of the Liverpool match.",
+    "extractor": "claude"
+   }
+  },
+  "obermair:muscle_general": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "title": "Raphael Obermair Injury: Out at Bayern with muscle issue"
+  },
+  "title:raphaelobermairinjuryoutatbayernwithmuscleissue": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Raphael Obermair",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Raphael Obermair is out for the Bayern match with a muscle problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:joaopedrooutofchelseavsliverpoolasalonsoconfirmsfourmaninjurylist": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Joao Pedro will miss the Liverpool game.",
+    "extractor": "claude"
+   }
+  },
+  "title:sofianediopoutofnicesligue1derbyatmarseillewithunresolvedknock": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Sofiane Diop",
+    "club": "Nice",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Sofiane Diop misses the Marseille derby with a lingering knock.",
+    "extractor": "claude"
+   }
+  },
+  "title:dayotupamecanojoinsbayernmunichinjurylistoutofpaderbornclash": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Dayot Upamecano",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Dayot Upamecano is injured and misses the Paderborn match.",
+    "extractor": "claude"
+   }
+  },
+  "title:joaopedroruledoutofliverpoolgameasalonsorevealschelseadefenderisfacing": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Joao Pedro misses the Liverpool game while a defender faces a long absence.",
+    "extractor": "claude"
+   }
+  },
+  "title:troyeslosetitigozziandkontoinjurybeforehostinglyoninligue1": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": null,
+    "club": "Troyes",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Three Troyes players are injured before facing Lyon.",
+    "extractor": "claude"
+   }
+  },
+  "title:parisbrunnertoundergosurgerymonacostrikeroutaroundthreemonths": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Paris Brunner",
+    "club": "Monaco",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 13,
+    "duration_phrase": "three months",
+    "summary_en": "Brunner needs surgery and faces about three months out.",
+    "extractor": "claude"
+   }
+  },
+  "yamal:quad": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "title": "Lamine Yamal out for rest of 2026 with right thigh muscle injury, Barcelona confirm"
+  },
+  "title:lamineyamaloutforrestof2026withrightthighmuscleinjurybarcelonaconfirm": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "quad",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal is sidelined for the rest of the year with a thigh muscle problem.",
+    "extractor": "claude"
+   }
+  },
+  "samba:hip": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "title": "Brice Samba out after hip surgery: weeks out for Rennes"
+  },
+  "title:bricesambaoutafterhipsurgeryweeksoutforrennes": {
+   "first_seen": "2026-12-05T02:49:30.238639+00:00",
+   "facts": {
+    "player": "Brice Samba",
+    "club": "Rennes",
+    "league": "Ligue 1",
+    "body_part": "hip",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Samba is out for weeks after hip surgery.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
