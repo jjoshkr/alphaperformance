@@ -16423,6 +16423,272 @@
     "summary_en": "Samba is out for weeks after hip surgery.",
     "extractor": "claude"
    }
+  },
+  "kvernadze:calf": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "title": "Kvernadze out of Frosinone's Inter clash with calf injury, Zerbin set to step in"
+  },
+  "title:kvernadzeoutoffrosinonesinterclashwithcalfinjuryzerbinsettostepin": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Giorgi Kvernadze",
+    "club": "Frosinone",
+    "league": "Serie A",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Kvernadze will miss Frosinone's game against Inter due to a calf problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:yvanntitiandpaologozzioutfortroyesagainstlyon": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": null,
+    "club": "Troyes",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Troyes will be without Yvann Titi and Paolo Gozzi against Lyon.",
+    "extractor": "claude"
+   }
+  },
+  "moscardo:knee_other": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "title": "Toni Martínez penalty rescues Alavés point as ten-man Espanyol fear Moscardo knee injury"
+  },
+  "title:tonimartnezpenaltyrescuesalavspointastenmanespanyolfearmoscardokneeinj": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Gabriel Moscardo",
+    "club": "Espanyol",
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Espanyol fear a knee injury to Moscardo during a draw with Alavés.",
+    "extractor": "claude"
+   }
+  },
+  "mina:quad": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "title": "Cagliari's Yerry Mina out with quadriceps injury for Fiorentina trip; Nzola may start"
+  },
+  "title:cagliarisyerryminaoutwithquadricepsinjuryforfiorentinatripnzolamaystar": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Yerry Mina",
+    "club": "Cagliari",
+    "league": "Serie A",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yerry Mina misses Cagliari's trip to Fiorentina with a quadriceps problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:gabrielmoscardokneeinjuryraisesconcernatespanyol": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Gabriel Moscardo",
+    "club": "Espanyol",
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Gabriel Moscardo's knee injury worries Espanyol.",
+    "extractor": "claude"
+   }
+  },
+  "title:mancinitowatchsevenplayersinfrosinoneinterwithbastonioutinjured": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Alessandro Bastoni",
+    "club": "Inter",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bastoni is injured and out for Inter's match at Frosinone.",
+    "extractor": "claude"
+   }
+  },
+  "title:romaswesleyinjuresleftadductoragainstbolognadoubtforsportingandlazio": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "groin",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Roma's Wesley hurt his left adductor and is doubtful for upcoming games.",
+    "extractor": "claude"
+   }
+  },
+  "title:psgloaneegabrielmoscardosufferskneeinjuryintearsforespanyolvsalaves": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Gabriel Moscardo",
+    "club": "Espanyol",
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Gabriel Moscardo left the Alavés game upset after a knee injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:gabrielmoscardoleavesespanyolvsalavsintearsafterkneeinjury": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Gabriel Moscardo",
+    "club": "Espanyol",
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Gabriel Moscardo exited the Alavés game with a knee injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:degeacalfinjuryleavesfiorentinagoalkeeperspotopenforcagliariclash": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "David de Gea",
+    "club": "Fiorentina",
+    "league": "Serie A",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A calf problem puts De Gea's place for the Cagliari game in doubt.",
+    "extractor": "claude"
+   }
+  },
+  "konate:unknown": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "title": "Real Madrid suffer Ibrahima Konate injury blow ahead of Athletic Club clash"
+  },
+  "title:realmadridsufferibrahimakonateinjuryblowaheadofathleticclubclash": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Ibrahima Konate",
+    "club": "Real Madrid",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Ibrahima Konate has picked up an injury before the Athletic Club game.",
+    "extractor": "claude"
+   }
+  },
+  "wesley:muscle_general": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "title": "Wesley injured as Roma lose Brazilian to muscle problem before Lazio derby"
+  },
+  "title:wesleyinjuredasromalosebraziliantomuscleproblembeforelazioderby": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Roma's Wesley has a muscle problem ahead of the Lazio derby.",
+    "extractor": "claude"
+   }
+  },
+  "title:ibrahimakonatedoubtfulforrealmadridvsathleticclubafterleginjury": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Ibrahima Konate",
+    "club": "Real Madrid",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Ibrahima Konate is doubtful after a leg injury.",
+    "extractor": "claude"
+   }
+  },
+  "diop:ankle": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "title": "Sofiane Diop ruled out of Nice's Marseille derby with ankle injury"
+  },
+  "title:sofianediopruledoutofnicesmarseillederbywithankleinjury": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Sofiane Diop",
+    "club": "Nice",
+    "league": "Ligue 1",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Sofiane Diop misses Nice's game with Marseille due to an ankle injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:xabialonsoconfirmslongterminjuryblowforchelseaplayerbeforeliverpool": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": null,
+    "club": "Chelsea",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A Chelsea player faces a long-term absence.",
+    "extractor": "claude"
+   }
+  },
+  "davis:muscle_general": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "title": "Udinese hit by double injury blow as Davis suffers long-term thigh problem"
+  },
+  "title:udinesehitbydoubleinjuryblowasdavissufferslongtermthighproblem": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Keinan Davis",
+    "club": "Udinese",
+    "league": "Serie A",
+    "body_part": "muscle_general",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Davis has a long-term thigh problem at Udinese.",
+    "extractor": "claude"
+   }
+  },
+  "title:newinjuryruleschristensenoutforbarcelonauntyallashoot": {
+   "first_seen": "2026-12-05T11:38:44.575946+00:00",
+   "facts": {
+    "player": "Andreas Christensen",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "A new injury sidelines Christensen.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
