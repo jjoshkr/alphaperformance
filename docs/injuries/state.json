@@ -16933,6 +16933,296 @@
     "summary_en": "Yamal will miss five games with a right leg issue.",
     "extractor": "claude"
    }
+  },
+  "pedri:unknown": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "title": "Barcelona suffer Pedri injury scare ahead of Champions League clash with Man City"
+  },
+  "title:barcelonasufferpedriinjuryscareaheadofchampionsleagueclashwithmancity": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona have an injury scare involving Pedri before their Champions League game against Manchester City.",
+    "extractor": "claude"
+   }
+  },
+  "yoro:unknown": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "title": "Pochettino blames Premier League for Leny Yoro injury in delayed Man Utd win"
+  },
+  "title:pochettinoblamespremierleagueforlenyyoroinjuryindelayedmanutdwin": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino blamed the Premier League for Leny Yoro's injury in a delayed United win.",
+    "extractor": "claude"
+   }
+  },
+  "title:pochettinohitsoutatpremierleagueaftermanutddealtinjuryworry": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": null,
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino criticised the Premier League after United suffered an injury concern.",
+    "extractor": "claude"
+   }
+  },
+  "title:mauriciopochettinoblamespremierleagueforlenyyoroinjury": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino blamed the league for Leny Yoro's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:mauriciopochettinoblamespremierleagueforlenyyoroinjuryaftermanutdchaos": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino blamed the league for Leny Yoro's injury after a chaotic match.",
+    "extractor": "claude"
+   }
+  },
+  "title:catalanshockaclinjuryaddstopsgswoes": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": null,
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "An ACL injury to an unnamed player adds to PSG's problems.",
+    "extractor": "claude"
+   }
+  },
+  "title:mauriciopochettinohitsoutatpremierleagueinlenyyoroinjuryupdate": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino criticised the league while updating on Leny Yoro's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:manutdpochettinohintsprotesterspartlytoblameforunitedstarsinjury": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": null,
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino suggested protesters partly caused a United player's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:manutdbossmauriciopochettinohitsoutatpremierleagueoverlenyyoroinjurybl": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino criticised the league over Leny Yoro's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:pochettinosayslenyyoroinjuryduetorushedwarmupcallsforpremierleaguerevi": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino attributed Leny Yoro's injury to a rushed warm-up.",
+    "extractor": "claude"
+   }
+  },
+  "title:manchesterunitedbossmauriciopochettinoslamspremierleagueoverlenyyoroin": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino criticised the league over Leny Yoro's injury.",
+    "extractor": "claude"
+   }
+  },
+  "moscardo:knee_acl": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "title": "Gabriel Moscardo suffers ACL injury in blow to Espanyol and PSG"
+  },
+  "title:gabrielmoscardosuffersaclinjuryinblowtoespanyolandpsg": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Gabriel Moscardo",
+    "club": "Espanyol",
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Gabriel Moscardo has an ACL injury, affecting Espanyol and PSG.",
+    "extractor": "claude"
+   }
+  },
+  "title:lamineyamaloutthreeweekswithhamstringinjurytomissbarcelonavscelta": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": "Lamine Yamal will miss about three weeks with a hamstring problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:romaeyetottenhamsdestinyudogieinjanuaryafterwesleyinjury": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Roma are considering signing Udogie after Wesley's injury.",
+    "extractor": "claude"
+   }
+  },
+  "cabal:unknown": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "title": "Juventus eye Villarreal's Sergi Cardona after Cabal injury"
+  },
+  "title:juventuseyevillarrealssergicardonaaftercabalinjury": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Juan Cabal",
+    "club": "Juventus",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Juventus are looking at Sergi Cardona after Cabal got injured.",
+    "extractor": "claude"
+   }
+  },
+  "title:couldinjuriesderailyamalscareerbarcelonasensationsufferslatestblow": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Lamine Yamal has suffered another injury setback.",
+    "extractor": "claude"
+   }
+  },
+  "openda:unknown": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "title": "Loïs Openda out of Troyes trip as Lyon lose seven players to injury"
+  },
+  "title:losopendaoutoftroyestripaslyonlosesevenplayerstoinjury": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Loïs Openda",
+    "club": "Lyon",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Openda misses Lyon's trip to Troyes among seven injured.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonatargetruudnijstadoutuntilspringwithkneeinjuryfctwenteconfirm": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Ruud Nijstad",
+    "club": "FC Twente",
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Ruud Nijstad is out until spring with a knee injury.",
+    "extractor": "claude"
+   }
+  },
+  "kvaratskhelia:unknown": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "title": "PSG target Karim Adeyemi as Kvaratskhelia injury forces January striker search"
+  },
+  "title:psgtargetkarimadeyemiaskvaratskheliainjuryforcesjanuarystrikersearch": {
+   "first_seen": "2026-12-06T02:09:36.434792+00:00",
+   "facts": {
+    "player": "Khvicha Kvaratskhelia",
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "PSG seek a forward after Kvaratskhelia's injury.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
