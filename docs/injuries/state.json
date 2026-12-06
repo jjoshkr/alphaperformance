@@ -17223,6 +17223,200 @@
     "summary_en": "PSG seek a forward after Kvaratskhelia's injury.",
     "extractor": "claude"
    }
+  },
+  "ekhator:knee_other": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "title": "Official: Juventus squad for Udinese clash confirmed, seven ruled out"
+  },
+  "title:officialjuventussquadforudineseclashconfirmedsevenruledout": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Jeff Ekhator",
+    "club": "Juventus",
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Ekhator was included in Juventus's squad against Udinese despite a knee knock suffered against Sassuolo.",
+    "extractor": "claude"
+   }
+  },
+  "title:pochettinoblamesrushedwarmupafterprotestdelayforyoroinjurycallsforprem": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino attributed Yoro's injury to a hurried warm-up following a protest delay.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonasufferdoubleinjuryscareaheadofcrucialmanchestercityclash": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona have two injury concerns before facing Manchester City.",
+    "extractor": "claude"
+   }
+  },
+  "title:mauriciopochettinohitsoutatpremierleagueoverlenyyoroinjuryfollowingman": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino criticised the league over Yoro's injury after a bus protest.",
+    "extractor": "claude"
+   }
+  },
+  "yoro:hamstring": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "title": "Pochettino blames Premier League rush after Leny Yoro hamstring injury in Man United win"
+  },
+  "title:pochettinoblamespremierleaguerushafterlenyyorohamstringinjuryinmanunit": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yoro suffered a hamstring injury in a United win, with Pochettino blaming a rushed start.",
+    "extractor": "claude"
+   }
+  },
+  "title:pochettinoslamspremierleagueoveryoroinjury": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino criticised the Premier League regarding Yoro's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:mauriciopochettinoblamespremierleagueforlenyyoroinjurymanunitedbosscla": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pochettino said the rush to start after protests endangered players, citing Yoro's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:pochettinoslamspremierleagueafterlenyyoroinjuryindelayedcoventrymatch": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yoro was injured in the delayed Coventry match.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonavsceltavigolamineyamalinjuredpedriandraphinhaonbench": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Lamine Yamal is injured for the Celta match.",
+    "extractor": "claude"
+   }
+  },
+  "douaron:unknown": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "title": "Troyes lose Jérémy Le Douaron to injury until winter break for Lyon clash"
+  },
+  "title:troyeslosejrmyledouarontoinjuryuntilwinterbreakforlyonclash": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Jérémy Le Douaron",
+    "club": "Troyes",
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Le Douaron is out until the winter break.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaname22mansquadforceltavigoaslamineyamalandchristensenmissrest": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Lamine Yamal and Christensen will miss the rest of the year.",
+    "extractor": "claude"
+   }
+  },
+  "title:flicktomanagepedrisminutesasbarcelonaloselamineyamaltoinjury": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona lost Yamal to injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonakeentomanagepedrisminutesafterlosinglamineyamaltoinjury": {
+   "first_seen": "2026-12-06T11:32:01.402056+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona lost Yamal to injury and will manage Pedri.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
