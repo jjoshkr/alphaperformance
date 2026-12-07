@@ -17787,6 +17787,42 @@
     "summary_en": "Gila misses the Parma game with a knee injury.",
     "extractor": "claude"
    }
+  },
+  "rabiot:hamstring": {
+   "first_seen": "2026-12-07T12:52:52.441067+00:00",
+   "title": "Rabiot injury: Milan star to miss Sunderland and Napoli clashes, back in 2027"
+  },
+  "title:rabiotinjurymilanstartomisssunderlandandnapoliclashesbackin2027": {
+   "first_seen": "2026-12-07T12:52:52.441067+00:00",
+   "facts": {
+    "player": "Adrien Rabiot",
+    "club": "AC Milan",
+    "league": "Serie A",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "AC Milan midfielder Adrien Rabiot has a left thigh biceps femoris injury and is not expected back until January.",
+    "extractor": "claude"
+   }
+  },
+  "reggiani:foot": {
+   "first_seen": "2026-12-07T12:52:52.441067+00:00",
+   "title": "Borussia Dortmund’s Luca Reggiani to be sidelined for up to three months with injury"
+  },
+  "title:borussiadortmundslucareggianitobesidelinedforuptothreemonthswithinjury": {
+   "first_seen": "2026-12-07T12:52:52.441067+00:00",
+   "facts": {
+    "player": "Luca Reggiani",
+    "club": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": 12,
+    "duration_phrase": "three months",
+    "summary_en": "Dortmund defender Luca Reggiani fractured his fifth metatarsal in training and could be out for up to three months.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
