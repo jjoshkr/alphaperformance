@@ -17417,6 +17417,376 @@
     "summary_en": "Barcelona lost Yamal to injury and will manage Pedri.",
     "extractor": "claude"
    }
+  },
+  "rabiot:unknown": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "title": "Rabiot injured as Jashari's bicycle kick gives Milan win over Parma"
+  },
+  "title:rabiotinjuredasjasharisbicyclekickgivesmilanwinoverparma": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Adrien Rabiot",
+    "club": "Milan",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Rabiot got injured during Milan's win over Parma.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonasufferdoubleinjuryblowaheadofmanchestercityclash": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona have two injury problems before facing Manchester City.",
+    "extractor": "claude"
+   }
+  },
+  "rabiot:muscle_general": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "title": "Rabiot muscle injury puts Milan midfielder at risk for Napoli clash"
+  },
+  "title:rabiotmuscleinjuryputsmilanmidfielderatriskfornapoliclash": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Adrien Rabiot",
+    "club": "Milan",
+    "league": "Serie A",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Rabiot has a muscle injury that threatens his availability against Napoli.",
+    "extractor": "claude"
+   }
+  },
+  "title:rbleipzigfacedoubleinjuryscareaheadofmanchesterunitedclash": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": null,
+    "club": "RB Leipzig",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "RB Leipzig have two injury concerns before facing Manchester United.",
+    "extractor": "claude"
+   }
+  },
+  "title:rabiotinjuryscareformilanatriskforsunderlandandnapoligames": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Adrien Rabiot",
+    "club": "Milan",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Rabiot is an injury doubt for Milan's games against Sunderland and Napoli.",
+    "extractor": "claude"
+   }
+  },
+  "title:kylianmbappinjuryupdateaheadofrealmadridstriptoarsenal": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Kylian Mbappé",
+    "club": "Real Madrid",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Mbappé was withdrawn from Real Madrid's lineup after a fitness issue in the warm-up, and the coach gave an update.",
+    "extractor": "claude"
+   }
+  },
+  "title:anotherinjurybayernmunichsworriesshownoend": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": null,
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bayern Munich may have suffered another injury.",
+    "extractor": "claude"
+   }
+  },
+  "otoa:unknown": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "title": "Otoa ruled out vs Torino after getting hurt in training"
+  },
+  "title:otoaruledoutvstorinoaftergettinghurtintraining": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Otoa",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Otoa was hurt in training and will miss the Torino game.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonasharesofficialinjuryupdateonpedri": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona issued an official update on Pedri's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaspedriruledoutofmanchestercitychampionsleagueclash": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pedri will miss Barcelona's Champions League game against Manchester City.",
+    "extractor": "claude"
+   }
+  },
+  "title:officialbarcelonaannounceanotherinjuryblow": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona officially reported another injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonahandedsecondmajorinjuryblowformanchestercityclashafterlaminey": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": null,
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona suffered a second significant injury before facing Man City, following Lamine Yamal.",
+    "extractor": "claude"
+   }
+  },
+  "title:europebarcelonaspedritomissmancityuclclashwithinjury": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pedri is injured and will miss the Champions League match against Man City.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaconfirmpedriinjuryruledoutforthreegames": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona confirmed Pedri is injured and out for three matches.",
+    "extractor": "claude"
+   }
+  },
+  "zalewski:unknown": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "title": "Zalewski injured against Lazio; Kolasinac also out"
+  },
+  "title:zalewskiinjuredagainstlaziokolasinacalsoout": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Nicola Zalewski",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Zalewski was injured against Lazio and Kolasinac is also unavailable.",
+    "extractor": "claude"
+   }
+  },
+  "pedri:groin": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "title": "Pedri out for two weeks with adductor injury, to miss Barcelona vs Manchester City"
+  },
+  "title:pedrioutfortwoweekswithadductorinjurytomissbarcelonavsmanchestercity": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "groin",
+    "severity": "moderate",
+    "duration_weeks": 2,
+    "duration_phrase": "two weeks",
+    "summary_en": "Pedri has an adductor injury that will keep him out about two weeks, including the Man City game.",
+    "extractor": "claude"
+   }
+  },
+  "title:pedriout10dayslamineyamaloutfor2026asbarcelonafacemanchestercity": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": 1.5,
+    "duration_phrase": "10 days",
+    "summary_en": "Pedri will be out around ten days while Lamine Yamal is out for the rest of the year.",
+    "extractor": "claude"
+   }
+  },
+  "title:pedriruledoutofbarcelonaschampionsleagueclashwithmanchestercity": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pedri is ruled out of the Champions League game with Man City.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcaspedrisustainsmildrightgroininjurytomissmancityclash": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "groin",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pedri has a mild right groin injury and will miss the Man City match.",
+    "extractor": "claude"
+   }
+  },
+  "title:wesleyoutforamonthwithadductorinjurytomissromaderbyvslazio": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "groin",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": "a month",
+    "summary_en": "Wesley has an adductor injury that will sideline him for a month, including the derby.",
+    "extractor": "claude"
+   }
+  },
+  "title:romawesleyinjuredruledoutofderbywithrecoverytimelinerevealed": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": "Roma",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Roma's Wesley is injured and will miss the derby.",
+    "extractor": "claude"
+   }
+  },
+  "title:pochettinoondoubledefensiveinjuryconcerninmanutdswinovercoventry": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": null,
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Two Man Utd defenders are injury concerns after beating Coventry.",
+    "extractor": "claude"
+   }
+  },
+  "title:amorimweighsbackthreeorfourformilanparmatomorisettoreplaceinjuredgila": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": "Milan",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Tomori is set to replace the injured Gila.",
+    "extractor": "claude"
+   }
+  },
+  "title:ishisinjuryseriousbayernmunichpresidentrevealsolisessituation": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Michael Olise",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Bayern's president gave an update on Olise's injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:mariogilaoutofmilanvsparmawithkneeinjuryfikayotomoritostepin": {
+   "first_seen": "2026-12-07T02:20:14.596521+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": "Milan",
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Gila misses the Parma game with a knee injury.",
+    "extractor": "claude"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
