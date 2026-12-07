@@ -68,5 +68,19 @@
  {
   "week": "2026-W49",
   "pattern": "mechanism_breakdown"
+ },
+ {
+  "week": "2026-W50",
+  "pattern": "pro_breakdown",
+  "player_key": "wesley",
+  "titles": [
+   "[부상 리액트] 웨슬리(로마) 내전근 부상 한 달: 사타구니 부상 해부와 복귀 3단계",
+   "[프로 분해] 아데예미가 빠른 이유: 첫 3걸음 가속 재현 (플라이오 중심)",
+   "[리액트] 재활 코치가 반응한다: 인스타 최악의 햄스트링 조언 3가지"
+  ]
+ },
+ {
+  "week": "2026-W50",
+  "pattern": "physio_reacts"
  }
 ]
