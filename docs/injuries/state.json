@@ -18487,6 +18487,544 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "varela:unknown": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "title": "Injury concern for Arsenal, Juventus and Inter-linked Varela"
+  },
+  "title:injuryconcernforarsenaljuventusandinterlinkedvarela": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Varela",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Varela, linked with Arsenal, Juventus and Inter, is an injury concern.",
+    "extractor": "claude"
+   }
+  },
+  "title:manutdsreactiontolenyyoroinjurytimelinerevealed": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Manchester United's response to Leny Yoro's injury timeline is reported.",
+    "extractor": "claude"
+   }
+  },
+  "title:wolfsburgduohornbyandglatzelsidelinedwithuntimelyinjuries": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": "Wolfsburg",
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Two Wolfsburg players, Hornby and Glatzel, are out injured.",
+    "extractor": "claude"
+   }
+  },
+  "yoro:muscle_general": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "title": "Leny Yoro: Man United defender facing weeks out after picking up muscle injury"
+  },
+  "title:lenyyoromanuniteddefenderfacingweeksoutafterpickingupmuscleinjury": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "muscle_general",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Leny Yoro faces several weeks out with a muscle injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:manunitedstarlenyyorooutforsixweeksaftersufferingamuscleinjuryagainstc": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "body_part": "muscle_general",
+    "severity": "moderate",
+    "duration_weeks": 6,
+    "duration_phrase": "six weeks",
+    "summary_en": "Leny Yoro is expected to miss six weeks after a muscle injury against Coventry.",
+    "extractor": "claude"
+   }
+  },
+  "title:borussiadortmundhitbyfreshchampionsleaguesetbackasillnessrulesoutkeydu": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sennemayulufillspsginjurygapasluisenriquehails20yearoldsrise": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mauriciopochettinoblastspremierleagueoveryorosinjury": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Over Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pedrioutvsmanchestercitywitharightadductorinjury": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "groin",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Pedri misses the Manchester City game with a right adductor problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:markohairebayernmunichinjuriesgiveborussiadortmundbesttitlechanceinyea": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalvsrealmadridearlyinjurynewsas2doubtsand4ruledout": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridfacefreshinjuryconcernaheadofarsenalencounter": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lamineyamalruledoutuntil2027inbarcelonablow": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Lamine Yamal is sidelined until 2027.",
+    "extractor": "claude"
+   }
+  },
+  "title:mixedinjurynewsforborussiadortmundaheadofinterclash": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cherguihurthisthighandisindoubtforthepsgderby": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Chergui",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Chergui has a thigh problem and is doubtful for the PSG derby.",
+    "extractor": "claude"
+   }
+  },
+  "title:luisenriquerulesoutpanicsigningsdespitepsginjuries": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:juanmirandabackinbolognatrainingafterinjurytargets100appearancesandnew": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pochettinoblamespremierleagueforinjuryto21yosettomissarsenalgame": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:isrodribarcasmissingpieceofchampionsleaguejigsaw": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Rodri",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "after:unknown": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "title": "Man Utd ‘Blame’ Premier League After Latest Injury Worry"
+  },
+  "title:manutdblamepremierleagueafterlatestinjuryworry": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "After",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mauriciopochettinocriticisespremierleagueoverlenyyorosinjury": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "augusto:unknown": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "title": "Carlos Augusto injury triggers Inter alarm as club weighs January defensive signings"
+  },
+  "title:carlosaugustoinjurytriggersinteralarmasclubweighsjanuarydefensivesigni": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Carlos Augusto",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pochettinoslamspremierleagueforcausingyorosinjury": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalvsrealmadridinjurynewsas4ruledoutand1doubt": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:marsavscssfaxienkickofftimetvchannelformh2hinjuriestunisianligue1allfo": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:psgopentostrengtheningsquadafterinjurysetbackssaysluisenrique": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:rabiotoutatleastamonthformilancarlosaugustoinjuredforinter": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Adrien Rabiot",
+    "club": "AC Milan",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": "a month",
+    "summary_en": "Rabiot is out for at least a month for Milan.",
+    "extractor": "claude"
+   }
+  },
+  "title:carlosaugustoruledoutwithcalfstrainasintersdefensivecrisisdeepensbefor": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Carlos Augusto",
+    "club": "Inter",
+    "league": "Serie A",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Carlos Augusto is out with a calf strain before the Dortmund match.",
+    "extractor": "claude"
+   }
+  },
+  "title:romanointerinternallydiscussingjanuarydefendermoveaftercarlosaugustoin": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Carlos Augusto",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "valdepenas:unknown": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "title": "Fiorentina's Valdepenas suffers suspected right thigh flexor injury vs after 28 minutes"
+  },
+  "title:fiorentinasvaldepenassufferssuspectedrightthighflexorinjuryvsafter28mi": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Valdepenas",
+    "club": "Fiorentina",
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Valdepenas appears to have hurt his right thigh flexor early in a match.",
+    "extractor": "claude"
+   }
+  },
+  "title:espanyolprioritiseballplayingmidfielderinjanuarywindowaftercalatravaan": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernsalphonsodaviesfacesweeksoutwithhamstringinjury": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Alphonso Davies",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Alphonso Davies faces weeks out with a hamstring problem.",
+    "extractor": "claude"
+   }
+  },
+  "title:mlagatraveltosevillawith24mansquadasdotormissesoutinjured": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kloppbacksmusialagermanygiveinjuredbayernstartimenopressure": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:yamaloutuntilnewyearwithhamstringinjurybarcelona": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Yamal is out until the new year with a hamstring injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:barcelonaconfirmpedrimildrightgroininjurysettomissmancityclash": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "body_part": "groin",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": "Barcelona confirm Pedri has a mild right groin injury.",
+    "extractor": "claude"
+   }
+  },
+  "title:lyonvsmarseillekickofftimetvchannelformh2hinjuriesligue1allfootball": {
+   "first_seen": "2026-12-08T17:50:47.309265+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
