@@ -19435,6 +19435,554 @@
     "summary_en": "A Dortmund youngster has a long-term injury.",
     "extractor": "claude"
    }
+  },
+  "title:goodnewsbadnewsmadepubliconinjuryfrontfornewcastleunitedwithupdateonwe": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:weneedtobereadyforpremierleaguepaceandphysicalityrubenamorimissuessund": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:previouslyunknownreasonrevealedwhysergegnabrymissedbayernmunichsclashw": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:rabiotinjuredmilanturntogonaloramosandloftuscheekbeforeparma": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Rabiot",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:serieabanssixplayersfabbianandmendyoutuntilchristmasdelebashirutomissd": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Mendy",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernmunichincrisisafterslaviapragueshockinjurieskanesabsenceandgrowi": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:maxeberlbayernmunichwonthidebehindinjuriesafterslaviapraguedefeat": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:amorimunsureifmilansgilawillbereadyfornapoliruleshimoutfortomorrow": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sevillaplantwojanuarysigningswithnoneedtoselldespitecarmonaandalfoninj": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:osimheningermanyforkneeinjurynotbayerntalkspunditsays": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sevillatargetrightbackinjanuarywindowwithalfonandcarmonainjuriesfreein": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "okafor:unknown": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "title": "Noah Okafor injury latest as another Leeds United star out until January"
+  },
+  "title:noahokaforinjurylatestasanotherleedsunitedstaroutuntiljanuary": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Noah Okafor",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hsvdefendersuffersshocklongterminjuryintraining": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernplantresoldianddahmenmovesafterkaneligamentinjury": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romadrawupwingbacksshortlistafterwesleyinjury": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Wesley",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fiorentinarestaftercagliariwinasvaldepenashamstringinjuryawaitstests": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:injuryupdatecodygakpoandryangravenberchlatestaheadofliverpoolvporto": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:wesleyandcabalinjuriespushromaandjuventustoseekleftbacks": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fromdavidraumtorayanaitnourijuventussetsightsonfullbackfollowingjuanca": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Juan Cabal",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pochettinoblastspremierleagueafteryoroinjuryincoventrywin": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "After Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:birminghamcityu21vsmanchestercityu21nonewinjuriesforpremierleague2clas": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:flickonpedriinjuryeveryplayerhastobehonestbeforebarcelonavsmanchesterc": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fiorentinasvaldepeasoutofparmaclashwithsuspectedhamstringinjury": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mourinhoshareskeyinjuryupdateonkylianmbappeaheadofarsenalgame": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Kylian Mbappe",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernmunichwinterplansundecidedaskanemusialaandneuerremaininjured": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manunitedspochettinoblamespremierleagueoveryoroinjury": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "yoro:quad": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "title": "Leny Yoro out at least six weeks with thigh injury after Man United win over Coventry"
+  },
+  "title:lenyyorooutatleastsixweekswiththighinjuryaftermanunitedwinovercoventry": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "quad",
+    "severity": "moderate",
+    "duration_weeks": 6,
+    "duration_phrase": "six weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernplanulreichextensionanddahmenswoopaskaneinjuryforcesstrikersearc": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Kane",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manutdlearnextentoflenyyoroinjuryafterpochettinoblamedpremierleague": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kovajokesdortmundwillfield11playersdespiteinjuriesbeforeinterclash": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:usmalgervsmcorankickofftimetvchannelformh2hinjuriesalgerianligue1allfo": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:davidneressnapolifutureindoubtafteranothermuscleinjury": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "muscle_general",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "pedraza:unknown": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "title": "Ciapparoni: Elmas foul on Pedraza should have ruled out Atalanta goal"
+  },
+  "title:ciapparonielmasfoulonpedrazashouldhaveruledoutatalantagoal": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Pedraza",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mcoranvscrbelouizdadkickofftimetvchannelformh2hinjuriesalgerianligue1a": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "glatzel:unknown": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "title": "Wolfsburg duo Hornby and Glatzel sidelined with untimely injuries"
+  },
+  "title:sportwitnessbenjaminekosinjuryremainsunclearsettomissclashagainstforme": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:roonybardghjitakesmajorstepforwardinbarcelonainjuryrecovery": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pedrioutforcityclashwithgroininjuryleavingbarcelonathininmidfield": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": "Pedri",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "groin",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:injuredbarcelonawingertakesimportantstepinrecoveryfromcruciateligament": {
+   "first_seen": "2026-12-09T20:11:11.246916+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
