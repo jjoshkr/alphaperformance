@@ -2,6 +2,11 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-10 (Claude Code) — 네이버 스토어 접근 차단, 사업자등록 절차, 2027 롱폼·IP 초안
+- 네이버 brand/smartstore는 자동 접근 차단(429)과 도구 정책 차단으로 열 수 없음. 우회 안 함. 정식 경로는 네이버 쇼핑 검색 API(NAVER API HUB 키), 혜성 님 브라우저 연결, 또는 캡처.
+- `docs/playbooks/business-setup.md`에 스마트스토어용 사업자등록 5단계 추가.
+- `docs/content/2027-longform-ip-plan.md` 초안(IP 후보명, 롱폼 4포맷, 분기 로드맵, 열린 질문 3개).
+
 ## 2026-12-03 (Claude Code) — 상품 상세 페이지 + 카운터 설계
 - `/shop/item/?id=…` 상세 템플릿 추가(왜·사용법·고르는 기준·구매 절차·리뷰·상세·함께 쓰는 제품). 9개 상품 본문을 `products.json`에 작성.
 - 홈·전 페이지에서 "Views, last 30 days", 언어(EN·ES·DE) 표기 제거.
