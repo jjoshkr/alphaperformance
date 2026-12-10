@@ -19983,6 +19983,342 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:alarmatbayernasmichaeloliselimpsoffafterslavialoss": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Michael Olise",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernholdtheirbreathasmichaelolisesuffersinjuryscareaheadofhoffenheim": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Michael Olise",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "saintgilloise:unknown": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "title": "Vicens: Lyon hit by injuries before Europa League clash with Union Saint-Gilloise"
+  },
+  "title:vicenslyonhitbyinjuriesbeforeeuropaleagueclashwithunionsaintgilloise": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Saint-Gilloise",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:iraolaonvandijkinjuryworryandliverpoolsdefeattoporto": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "him:knee_other": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "title": "Van Dijk Injury Update: Swollen Knee Leaves Him a Doubt for Leeds (10 December)"
+  },
+  "title:vandijkinjuryupdateswollenkneeleaveshimadoubtforleeds10december": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Leaves Him",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:interproblemsaddingupwithnewzielinskiandthuraminjuries": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sakaoutmbappedoubtfulasarsenalhostperfectrealmadrid": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Saka",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:dortmundfacesinterwithexhaustedsquadandinjuryconcerns": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:zielinskisuffersnewinterinjuryinchampionsleague": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Zielinski",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "aspas:quad": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "title": "Celta Vigo confirm Iago Aspas thigh tear, out around a month"
+  },
+  "title:celtavigoconfirmiagoaspasthightearoutaroundamonth": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Iago Aspas",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "quad",
+    "severity": "moderate",
+    "duration_weeks": 4.3,
+    "duration_phrase": "a month",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:valdepeasinjuryfiorentinafearlongabsenceforleftback": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:formeratleticomadridstarbelievesterstegenwouldstillbebarcelonasno1with": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "ostigard:unknown": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "title": "Genoa provide clarity on Ostigard's condition: meningitis ruled out"
+  },
+  "title:genoaprovideclarityonostigardsconditionmeningitisruledout": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Ostigard",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romolaviacreditsxabialonsoforchelsearevivalafterinjurystruggles": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernmunichinjurylistgrowsaslaimermusialakaneandneuersidelined": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Neuer",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:danaxelzagadou25injuries192gamesmissedasherebuildsatstuttgart": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kickerfrankfurts22yearolddefendermaluzesettoreplaceinjuredkoch": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "rodriguez:unknown": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "title": "Lyon’s Alejandro Gomes Rodriguez suffers setback after scintillating debut"
+  },
+  "title:lyonsalejandrogomesrodriguezsufferssetbackafterscintillatingdebut": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Alejandro Gomes Rodriguez",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "king:unknown": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "title": "Fulham's Josh King out for a month as Arbeloa's side battle injuries before Brentford derby"
+  },
+  "title:fulhamsjoshkingoutforamonthasarbeloassidebattleinjuriesbeforebrentford": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Josh King",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 4.3,
+    "duration_phrase": "a month",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "saintgilloise:foot": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "title": "Mads Bidstrup out of Lyon's Europa League clash with Union Saint-Gilloise through foot injury"
+  },
+  "title:madsbidstrupoutoflyonseuropaleagueclashwithunionsaintgilloisethroughfo": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": "Saint-Gilloise",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mateokovacicamajordoubtformancityshomepremierleagueclashwithchelsea": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:damianmckenzieavoidsseriousinjuryasdaverennieweighsupreplacementoption": {
+   "first_seen": "2026-12-10T09:15:33.172051+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
