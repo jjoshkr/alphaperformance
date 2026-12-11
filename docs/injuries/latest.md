@@ -1,4 +1,4 @@
-# 부상 뉴스 & 재활 콘텐츠 초안 — 2026-12-11 14:29 (KST)
+# 부상 뉴스 & 재활 콘텐츠 초안 — 2026-12-12 08:00 (KST)
 
 > 자동 생성. 뉴스는 출처 링크로만 참조. 재활 단계·운동은 일반적인 진행 예시이며 **게시 전 원우 님 검토 필수**. 의료 조언 아님.
 
@@ -6,139 +6,76 @@
 
 | 신규 | 리그 | 선수 · 클럽 | 부위 | 정도 | 헤드라인 | 추출 |
 |---|---|---|---|---|---|---|
-| 🆕 | La Liga | - | 사타구니 / 내전근 | 미상 | [Flick tells Barcelona players to be honest after Pedri adductor injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5penBrX05xYlBXZllJUmVpYVRUWEpEMkRmQVVySEstOVY3dFJnU0l4ODZnUm5JSFNrQ0h4UEdXOUdTdlZzd0VfOHBWZVpIc0E?oc=5) (懂球帝) | rules |
-| 🆕 | Bundesliga | - | - | 미상 | [Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer](https://news.google.com/rss/articles/CBMingFBVV95cUxNWlhUZGhUZVplRU9KV1htdEhaSV80QTVmYUsyNnltN2JJdVY5NnJEOGZLYVA0TVVlSlhKQV9aVS1IOVBLVDNmNkVLUnlUVF9Zd3NKRkdmY1h5ckV6TmR3Zjh2LWxhZWlxQ3lWYm1ERHlaTWoxQlFnUUZYdUxnR2YzbkxUd1p0aWxPWVZpcEhlUTRONnM3c3pGOWFtaDFEQQ?oc=5) (Yahoo Sports) | rules |
-| 🆕 | Bundesliga | - | - | 미상 | [Bayern blow as Kimmich three-match ban upheld](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFAtZ3l1a0d6Q05jZzd0Y3hTYXoxYzNrQVZjSHZsY3d0ckVYZ3d6LTR2bHlIQVZDb043TWVpNnMyYWtzQTUxc1NHdVFleXR3V0ctRUJVUmgtdXJyU01WdHRwWWVPT2hWQUlZbzVVRGVqeWN4QVo5Y1loMy1DRUtNZ1pUNF94Nl9tWVJfTzl2azlELVY4VjdnUUkyOTdWYTFscmVUZUVwNHRBQTBseWxHZlgyN3J3cHMyb3c?oc=5) (beIN SPORTS) | rules |
-| 🆕 | Premier League | King | 사타구니 / 내전근 | 중증 (8주 이상 / 수술 / 파열) | [Fulham hit by Bobb groin surgery and King injury before Brentford clash](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vVzJLRm15Q3RQQnRkTi1Db2pibm5Fcmg3R0c2bTFKaUdncWpNOHNqX29sdXJEd1F0NGMtcE9wdndhMzgxbVQ1d3hFaTJ4Ykk?oc=5) (懂球帝) | rules |
-| 🆕 | Premier League | Prebsl | - | 미상 | [Viktoria Plzen star Prebsl stretchered off in neck brace in worrying scenes after horror injury in Bournemouth win](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjE0SV9kMEFOd0VZSk1sS0pIQ1dHRUs0a09teXJoek5zcE80bmR1cGo4ZFNRdnVLV2VHU1RpS1FUY2NFbG1CMEJvRV9GZmNPdjlYSkU0VEFIYTZNMk9remYwVG8xRkVEdXJuWXRvNTl6emQ4X2ViOE9ETVJnMDFkeTZJTk1rUDI4Z0lUWEcyYTFlTDNRd1FfZHMta01HRi1PdlF3Xw?oc=5) (The Sun) | rules |
-| 🆕 | Premier League | - | 허벅지 앞 (대퇴사두근) | 미상 | [Nico Gonzalez set to start for Newcastle at Ipswich as Livramento misses out with thigh injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KbUhoQ0NQOGtsSFd4bFhCSXJBRGU5NlBSUlloYkJ1bHR6QncyZ2t4cXR1SHlmaV93MkhtU0ttbklQMllKMmVSazRnUVJoQVk?oc=5) (懂球帝) | rules |
-| 🆕 | Premier League | - | - | 미상 | [“Timid and Frail” Parker Confirms Huge West Ham Blow Ahead Of Bristol City Clash](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG4wMWtzRkoyNmdxbl9jVjVIS2wtWEhleXhIQUloOHRrWXc1WGhoNGJwUEZ1ZEFSb0xlSWhQNmRyTy12ZDVxc05ZUmdoTVpuZEF3OEd5QVpmaE5JckljSHljN2FhMWFPdmd6MTNIN0N1Rlg1akk3RHRXUEpSMnBOMkhGRnJmbnNpVHE4czllRnFzdG1LNlpXQlVUQmduM3ZGdURBZTVmYTVKamxiVVFZ?oc=5) (Claret & Hugh) | rules |
-| 🆕 | Premier League | - | - | 경미 (2주 미만) | [Premier League injury doubts this weekend: 17 players facing late fitness checks](https://news.google.com/rss/articles/CBMidEFVX3lxTE5rSWVxNnlLNkZkc0I5Z1p4cXFoeEhtV0xpWERBYzlSZW9ZbmtXZnZIWHZsNWJqeEtlZ0s5Z29IUk5jdkhxVFJJMUFKTThUTjV6Qml6SEdFOExGU1N5N0kyNE5QNVl2Y2w1RDhWY3NBclprTGxD?oc=5) (Dave.Sport) | rules |
-| 🆕 | Ligue 1 | - | 햄스트링 | 미상 | [Sebastián Cáceres injures right hamstring before Marseille game](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0dOVjEwclVscDIzcDlBN1ZMSVZNRmMzSkd3WmRDYjlNQTlxdThYSWJTWk9peWJFVW1CUWdvNFNjN0llemxnSHJkMVZQV25hVHhfczRYV1Q2ZVo2d0piMEJvbjh5dFZpeHpRa25jOWhzNm54c3VORnRVNEVsQ193ZXA5VW5yUmVHR1NIcGdmY0JBdHdiSTZJbTJLQy1oTkVfMFRF?oc=5) (Tu Futbolero) | rules |
-| 🆕 | La Liga | Joan Laporta | - | 경미 (2주 미만) | [Joan Laporta deals Barcelona’s fans a January blow](https://getfootballnewsspain.com/joan-laporta-deals-barcelonas-fans-a-january-blow/) (Get Spanish Football News) | rules |
-| 🆕 | Premier League | - | - | 미상 | [Poyet: Ugarte can reinvent himself at Man Utd under Pochettino after injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZMkVydTBIRTZVN1U4THlRWl80a01CN21MYnVxRmx5SzNYWmN5Sk9lLWdHdUlPeGd2dkJ5UTRhZUUxUXFEMWpTM1RhTlFzcDQ?oc=5) (懂球帝) | rules |
-|  | Bundesliga | Kane | - | 미상 | [Kane injury exposes Bayern striker search dilemma as Tresoldi and Ebnoutalib linked](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yZi1WRENCSDU1c2RPODYycXg2bk9JSDFaSVJNa0RfWmtkMXU2bzNVZXM4YTczSUM0ZTBfQWRScFJWak1veEZDZ1gzRFZ1RlE?oc=5) (懂球帝) | rules |
-| 🆕 | Premier League | Wilson Odobert | - | 미상 | [All remaining games Wilson Odobert will miss after Tottenham injury update](https://news.google.com/rss/articles/CBMixgFBVV95cUxORnpzM1MyVjVoSkpBVWZIOGFwSTc3MDRGdEF0OWp2QjYxTHBoX2dlOXY2cXRYbjQ1UF9BYTNWSVQ4S2luYmx3eGI3RkRMcEZuSGJBU2hXNXk4VGZ1LTMwWmphekVGT0ZFd0tWT08wRHl5WlpMaERuMmRiNDhrdmdTeENqZUR5cWtLSUlOa3k1dEMwcF9mS0ZwckFGOHEyTV9qSk1Jd2ZEWVByMXQtQzlmRjgyYVV5X0FfRDUwZXg2NWtpWXVqVEE?oc=5) (Football Insider) | rules |
-| 🆕 | La Liga | Tajon Buchanan | 햄스트링 | 미상 | [Tajon Buchanan out for weeks: Villarreal confirm hamstring injury](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlZmSHctQUc0eUVZUVcyUEp1T3NRMzZuRF91VlNrTjR4d0s2YVZrNEQ1cnlubHdLR3R1Q21IelE0Q0tWWXNsby1aN3RmNGFKT2MtZ2dKQjQ5WFRlWld4NjlJQTBHTU80RElBVUgxOWd6VzRrUVg2QkhzV1NMOHlzb05fRFRxZXlWWnlrUEZ2aFdTbktqdmJNTmE3X3dzcFd5UHc?oc=5) (Tu Futbolero) | rules |
-|  | La Liga | Lamine Yamal | - | 미상 | [Lamine Yamal injury update: When Barcelona expect him back](https://news.google.com/rss/articles/CBMickFVX3lxTE1IaldpWEdZeGRDQklmd3NXSXdUQTJaWkd2Vk9LSGd4azBjd2NranZNR3FNZjh4LW90a1dRdVJIb2VXc1NzRlhkYXh4THBRcFZoMnkyLWllaHI1M2k4R3FXNExfS0tLTVJJMUVJaFZFcE52Zw?oc=5) (TechnoSports Media Group) | rules |
-| 🆕 | Bundesliga | Olise Recurring | - | 미상 | [Michael Olise's Recurring Injury Raises Concerns at Bayern Munich](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZDRoeVl1YnFGVG54a3p3Q0FiRXM3Yy1DTmZoN1BvTk1CNmcwczFBR2FVNmhBWUNRTi1ySVdiNnBYZlRQVHRQbkViWmo4TkxYdFBRcVhXeE5RMHFuY2lUUTZKYkJEUUg4NnNDX2cxUHN4QW5RVlFBMXZ0MldsOFc4NGNRSWVKOHlxRkUtSGdTT0pEdnBDcnR3Z1J4OGRjVUx0Tnpsdm9qNmtPaUpJYXg1N2pITHdrcHA4cndiQkhveERSaHlUSWpkU1JnMFk2TzZTYTVYTVN4SWw1RjA?oc=5) (beIN SPORTS) | rules |
-| 🆕 | Premier League | - | 아킬레스건 | 중증 (8주 이상 / 수술 / 파열) | [Nørgaard Injury Update: Everton Confirm Achilles Surgery (10 December)](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDhnTlVmd3hndnQwR2VMbEJ6RXJiaVRTbzVKa2dsekJESzZPQW54Tk5EbUlTY1RpVUZsOHA2bzNnNklOYnJJLVNDZnVndlJlRmRTcGxaNF9ycnF3Ty1OMTNVb2NUZlVGbnhYMVpGM1lrNDlSYjNJV01KR2EyLW55R3BkUEwwY2F4WHF1ZE5adVRaNVdhOTVlNWVReGg?oc=5) (The False 9) | rules |
-| 🆕 | Premier League | - | - | 미상 | [Leeds United unlikely to sell Dan James in January as Wrexham target stays out injured](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCZUtCME9abUZPNFFhTkxwWnZUX3lFRzZud0dUa2ZoTF9ybTZmMGJka2ROSFBXYkFNTEFhSW1tRmpTTWRqYVM2YUJVSDloVU0?oc=5) (懂球帝) | rules |
-| 🆕 | Serie A | Rafik Belghali | 어깨 / 쇄골 | 미상 | [Rafik Belghali out for Inter and Cagliari with shoulder dislocation](https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hkVmlXMi1iSWEwTklXbjVtUkFrUUtiZGJWVURlejkxN2x5eGJ2NWR1aktnUUQzYXdRMlFiVzB1QkxTcm1QdFRMcUJpcjZVanlUOW51X0pHeVJ2a3EycVVhWGhyNmRWTm9KcDBJYUJXTE91Q0M1QzlRRWFBZWt2QkdlcGF0YnBMR2VSbktqcmJIM1BpQXVRcjNtLTFwclk?oc=5) (Tu Futbolero) | rules |
-|  | Premier League | Norgaard | - | 중증 (8주 이상 / 수술 / 파열) | [Everton latest: Norgaard undergoes surgery](https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights) (Sky Sports Football) | rules |
-| 🆕 | Serie A | - | - | 경미 (2주 미만) | [Spalletti: ‘No Juventus alibis, mustn’t doubt strength in depth’](https://football-italia.net/spalletti-no-juventus-alibis-no-doubt-strength/) (Football Italia) | rules |
-| 🆕 | Bundesliga | Borussia | - | 미상 | [“The lads have extremely weakened immune systems” – Niko Kovac on Borussia Dortmund’s illness crisis](https://www.getfootballnewsgermany.com/2026/the-lads-have-extremely-weakened-immune-systems-niko-kovac-on-borussia-dortmunds-illness-crisis/) (Get German Football News) | rules |
-|  | Bundesliga | Michael Olise | 발 (중족골 등) | 미상 | [Michael Olise injury: Bayern concerned about foot pain](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkpNOGd6MG1ZNG54YVBOQlZnenctcTNwNzI4TURLMVdmVUQ1djNyUEJlYlk2UVNOX3Q2ZzBrcTVZZnFNWmxRdzE0NTVtLVBxVU1WbDBjLTlxYk9jSzEyeFZJdXZGTVo0QzU3MXAtWmFmeGhGUXFTb0ZocjJqUTAwak8zcHZqMFFIQlprNFROTUVoTVVRNTBUYmY5allZa2F0RXJITzctNktraldYZHhsQWtCbVVNVmFp?oc=5) (KarloBag.eu) | rules |
-| 🆕 | Premier League | - | - | 경미 (2주 미만) | [Liverpool suffer major injury scare ahead of Leeds United clash](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcFJCdm9ncE55bV9nRHZSSXpzbHNWdkJacm1qbl83QnB0VlZrMXZ5QUFjRkV4QlM4aTF1S2FvUm9vVW5Bdi05bWN3QnA0UlNhY3Y3OTJnX1o1REhmUTZfdDlGaGU3UlV5dk1qc3Bma0JzM3d5WjlqNnMzX0o5cnZCUXBiX0FxTEZJUnhN?oc=5) (Yahoo) | rules |
-| 🆕 | Ligue 1 | Samir Chergui | 허벅지 앞 (대퇴사두근) | 미상 | [Samir Chergui ruled out of PSG derby with thigh injury](https://news.google.com/rss/articles/CBMingFBVV95cUxQcTAySGlBV3d1Y3ludmxOX1VxWTJqdkNmamRRYUNPclphNjhFUTBNUl9PT2Z4ckFRdERLN0N2VjhGNEtXZnhubzVzRkxvelBVQW1BRHlISzZMRnVDTE9MSmV5U2VQc3Q2dXNoVWJMQmRpSnBsTjQ5RGtYT2hucVpkbGxyelRXUGMxYTVTNElsVDhsWVU3dDZxclFXbEstZw?oc=5) (Tu Futbolero) | rules |
-| 🆕 | Premier League | Kevin | - | 미상 | [Fulham vs Brentford: Kevin set for first Premier League start as injuries force changes](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfQ0dpSVYxSzJyeDRLVGlaaGxVUlNreENVQVpWYWx4eFJTSVo0S0UzNjhMMGFUamtrQzhmek1UNFUtOXpMVEhDLWhDQUs0N0U?oc=5) (懂球帝) | rules |
+|  | La Liga | - | - | 미상 | [Atlético Madrid announce injury blow](https://news.google.com/rss/articles/CBMifEFVX3lxTE9tZ1I4Y3EySG5saktOaUtFXzNLZl9uUzBKVFczdHI0YkN5LUE0aFFSUFFLY25DTHdlOTVpSmppeTFTY2MtcFp6dmZxbzBFMlNMa2NrWVV6X1RxTUJ2SFpMekpLZXJiVGRvTmtUNVpTNThWTk40dk1yV21fVU4?oc=5) (Get Spanish Football News) | rules |
+| 🆕 | Premier League | - | - | 미상 | [Real Madrid breathe injury sigh of relief after Arsenal](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGlKMUZpMmp0NW9RangtbHBreUV1U0FfVm5sN2JiV2JXZklIZEhXTnlIOWZVbzFkTnFxb3dIRmJmNlBhSmxIVU1IZ0tqS0RBd0pUM3pQYWtNN0lrYU1MWTVTZ2JVMEVjNllPcU9pN25BZUdZWllEcVFHRDRMZG96R19NcXNaSmxGWEU3OWhvbFU?oc=5) (Yahoo Sports) | rules |
+| 🆕 | Premier League | - | - | 미상 | [Two Man United stars ruled out of Crystal Palace clash in huge blow](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0RucWpMV0V5bkhVbjdSZ0xKTmF5bUxadXJWV3Rsa1NBTEZ4bjBRZEdtYlpxT3Z6Y290bC1SUTlKMHdCdVZHMzhERU1EQU80ZjBZTHA0ZEhVRWhIMjNqRUhESEcyamhLZ0hLNjVxR1QyenZaU1hGaWxraF84NU1CS2hnRmZqVHBLc1I0UUFkTkxPbjNxaWgtOUZXdmxqMDA?oc=5) (EPL Index) | rules |
+| 🆕 | Serie A | Mancini | - | 미상 | [Mancini to miss derby against Lazio due to injury](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXViOXpJN1NKNWZaRUNZODdYWXBUNm8tUnk3dXVwZlZ5d2dwdFZkdEY4V0gzNl9zYjdNMnF6RHhjcVl0a1lKUFhyOEdVcnhuMWdLeEZhNGNJQWhrNDU2UFpUQkhSSXpKWGRnMVN6aXJCUnhpZTRURjNialYxUFRjMnhNWndvNmt4Zk12MkhzQ1BMVzJwY3c?oc=5) (YSscores) | rules |
+| 🆕 | Serie A | Gianluca Mancini | - | 미상 | [Roma defender Gianluca Mancini set to miss out on Derby della Capitale after being ruled out due to injury](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDg3U3B4eW5SQ0VWZFNlMXh5QzBqalNCTlVDOXhNZno1YmgtOWhHOUQ3MHM0V0hPMDVBMmZBYWZrVFdkbkZwTGNDTDFKcnhlQU9LNXprM1Axa1JrNFRhcjBQVmFSYVVXUy1GX2hBVWp4TTVuYzhQRG9OVVlyTEpGWjJZV2FqeTBtVTF1eGtNN2hhUXJw?oc=5) (Yahoo Sports) | rules |
+|  | Bundesliga | Michael Olise | 발 (중족골 등) | 미상 | [Michael Olise set to miss Hoffenheim clash as Bayern prioritize foot injury recovery](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdmJ3Y3NrU2F3ckpDWEJ5ZGpoLXVGQVFhZ3ZxcEFMcl9STGJ5b19vd3VQUGVSbUcwU1Rka1hCNnJ1R2VFekdiV0IxSkRYLVdUQ3FkSlF1aTVmUXpuYmxtR2dwRjl1OEhZTEVrV2Z5YWhlNnZtQ2djeGpheVlGTHdiSS10U1h5S1E3ZFRxdGhEVFR3Q1F4cGhBZVNrZHRhSUdzTnVYZ0I5VmlmV2Y3ZnFmRHh2QzdDUEJrNU94ZERYdlZ0VlhScXZtei1YcWVTbVVUMmlr?oc=5) (Bavarian Football Works) | rules |
+| 🆕 | Serie A | Weeks | 허벅지 앞 (대퇴사두근) | 중간 (2~8주) · "three weeks" | [Çalhanoğlu Suffers Thigh Muscle Injury, Inter Midfielder Facing Three Weeks Out](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SRDNQb3MwQVFFMW1IY21DdGhwaUdRUW4xOHRDRGdGRHFiQmRKSmJSdjdmb0ZiQkctc1lzZzdNX3doSVJza0VWVG5WLS00X1U?oc=5) (懂球帝) | rules |
+|  | La Liga | Pedri | - | 미상 | [Málaga host Barcelona with Lamine Yamal and Pedri out injured](https://news.google.com/rss/articles/CBMiT0FVX3lxTE13bDNPNHFNdnc0VzRxUzRXNkxlcG93NGtxSENzbnA2SVFQWnpSWHRqRlVmSnlSbDA2NHhhUEhwamZqRnlGVDl5U2t5TjFjODg?oc=5) (懂球帝) | rules |
+|  | Bundesliga | Michael Olise | - | 미상 | [Bayern Munich face fresh Michael Olise injury setback](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMEp0R3lBdnRMdDZNQ041bE5iUS00QlB5V0JiVnRvQmh2bnFCYlBrV2lmNE5fUXhRSzRmYURHZ0x1RnFqaTU3TTgteGlWNmlCRTFBak5HRnFqQ0hoOVJ1MmQ1UmZIMm9CaFVEUTYxcjRRaG9Ic2VtSmFuYy1JTDFobUtpSTZMYmJOcGVBQVRGSy1jYU5jcW5TYdIBngFBVV95cUxNVGkyN0FZSjJHb3lmV1JDSVlnZERWUl9lYTN6bzROTW5aWnh1ZnhHV1I4Nm1MX0ROYjdyeWQ2Wmo4NEduWDVyTXlHRTVmaXlqVFhxYkhZaTc2YWQtc0dPYXgtZzhEdUk0cXo3Y1RwM3FybUdXa2drdW9ETE9HYkhBY0dwSFExNDdjWU9kRlBsZGxEMERFQ0pUQXFuTW5qUQ?oc=5) (Tribuna.com) | rules |
+| 🆕 | Premier League | - | - | 미상 | [Mikel Arteta provides positive Arsenal injury update ahead of Bournemouth clash](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVNqZGhjRnh2VHRtOTYtZlUxck1jWXF2c0VTUTNtZXFoRThBSmhudnBiaGtHOUdWMDR6RFh2TGJuTUdvOFhoWElPcHpoTExTOFpEeVlYLUtpMHJpMVZldUM5RVBHZWhHQzh3OGxYM3pkTDJoYnlsaWZtSHVRUFdvWjhaQThwTUY5a3pTNnlsdWk5OWZpeHlmRExrajVuT2pjc3BWNkVZQ3luY1ItN3pmQmpR?oc=5) (EPL Index) | rules |
+|  | Premier League | Leny Yoro | - | 미상 | [Man Utd accuse Premier League over Leny Yoro injury as crucial matchday rule emerges](https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVFTRVlUSHZOaVdmc016dnpHeFpxNG0yNmlFSklLdWRrU1UzdW5aakdUN050NEU5S3hqOHNvTmFweHlmLUpjX0hMSHVYd0thVG81SEwtZWFmVU5pbkc3NUJTSnY0Mk9rT29DaVdqWGVuZTdGVWlCcmZnNVlIVTdCZ0JDcGEyMnd3UVdwMXNiSk5QNUhVNWw5cURXVHZzWDFDQ0dGOHp3SDlyRThPT0dna1hyRQ?oc=5) (Lente Desportiva) | rules |
+| 🆕 | La Liga | - | 무릎 (기타) | 중증 (8주 이상 / 수술 / 파열) · "9 months" | [Rodrygo trains with Real Madrid 9 months after knee injury](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEEtZHEwRDdRSlczSXB2cnRLU25UT1ZKTnVNSnNnLXJjT1hCMUMtYXRVN2tOd09lU2phLUQwZ0hBWDM0NE9hODUzemZKcjJpTkxVeng1cXFRem5VQ3c0dFI2MEJfcXNtYUN2UXpCQ0tTR0FFWk9FOE5oQmdMSFYxSy04NlZ1dnRQY0I4S2lrbVBoQkxacmxka0VHTFlLQ21oSDB3?oc=5) (NEWS.am Sport) | rules |
+| 🆕 | La Liga | - | - | 경미 (2주 미만) | [Relief for Real Madrid as key player’s injury scare proves to be a false alarm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcXVuOFRTbk1wWjJFWklxeDc5NmVXaGZHazRMUW1MZTEyUEUyNFBFTmRVVFJ5djhuT1ZkSGRXa0d6alJqQWZLMlV0WHJrX3JHVUxZb1ZCSVFjN3BiZWZOUkFIbjU3QWVoRUx3TkpWMTRkMVFRRC04amZGXzdORi16NDV1RHYyTGlfOVM5dU93?oc=5) (Yahoo Sports) | rules |
+| 🆕 | Premier League | - | - | 경미 (2주 미만) | [Confirmed: Liverpool dealt major injury scare ahead of Leeds United clash](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2twRE5rTm5kaWRCbXBweVc1UlI1LXZpZ3J3UlRfYW43cjVGQWhSM1VOUTlFbUs4VHRYRnI5OG04Q3lvZ3I1enBlTHpHOVZrWGJxUEVCeGlzbUFhNXVaYzdfZGJaREYtV0lGcDBFMzFHbWczRkVLNkJOVEZWcEl3WjRWSklwMlN2ZzZZZEhPTnpmZUlTb0c5cWJJYVViMmVXcnMxYTBTUHc?oc=5) (EPL Index) | rules |
+| 🆕 | Premier League | - | - | 중증 (8주 이상 / 수술 / 파열) | [Everton injury news: Christian Norgaard timeline revealed by David Moyes after surgery update](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGdZcTAtdFRqYUtfdzFfSnF5OEU4SVNMajNvVmMzRlFhYWg1NEZyLUFWeWFFTVRkUFZJcnR4dnlfSmVuLUw2a2UtWkZKdUlZVjlmdUc1bk1TODdVU2RudTVWT2RyellNZHdFZXFoQlJlcEhxdDA0TXluY3BlcXRRcTI3ZEN1aFRIb1dtRjFmamZSbXBpQWlyVDRMdHN0eUFRVnJLSENHSzdLLTlDR2NjWThhXzVnekNFSnEwQjNpdzRhOUV2UmpzM09zeGNJR2tDaDBuMVQ4UzlJcU1PaHRzUHNXN3RJR2REQUk0?oc=5) (Sports Mole) | rules |
+| 🆕 | Premier League | - | - | 미상 | [Brentford coach delivers injury update on son of former Super Eagles defender](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlNpUkFmWmphdFYtNUxyTTNJNW1ER1gzYlpGWTVDTTZSY1NJaktyUVJQdy1abUlvX0h1RklEN2EzTG05Nk5nTm9rek5XY3RITXN5cUZta3F5TFdSd3c4endPVnNFWjdMc0F5S2NOdjc2cG9lV1dfOFQtVDJtV1VMaS1yaVZYS0M4ZGVnNGZWeWUydDkyaVZzX2s1VHlhMWxYS1JrWGFrbVNnX0xfLWJJ?oc=5) (AllNigeriaSoccer) | rules |
+| 🆕 | Premier League | - | - | 미상 | [Who's injured or suspended for gameweek 15 of the Premier League season?](https://news.google.com/rss/articles/CBMizwFBVV95cUxQT2VqekNOYjFBbGdiajZpWGFCUUtVWXhjMmpXRUNaU0lrU2RhY1kzOU80N3FsUXpjTk9KN0NndzhYeWxhSWx1QXFFd1FfX1VvN19tTmhGcWhiazJpVTdfZ1FPSEU3cHB2b2lfMG5TOEhLazE3VzdmVDNVa0Z0X09VdmtzSThMMnZ2RHNUNlAxZXZXRDFnTUFwOURpYTJrdjREOFhGT1lURmEwMXV5ZWx6NUtGZURKSFdOOHQwR3p2QmpIME1xTnZDcmZPTHlpTUE?oc=5) (Flashscore UK) | rules |
+| 🆕 | La Liga | - | - | 미상 | [Flick names 22-man Barcelona squad for Málaga trip with six injured players out](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96LUs4WkxMNkRDcVlUNHlTcFRvX1p2OU9WdjBxeTRKdEpmT08zeDlvTEd2SzlaU1dZRWF1NG1wSzhVWFhfM0JBV0NSWWlDMUU?oc=5) (懂球帝) | rules |
+| 🆕 | Premier League | - | - | 미상 | [Defensive Changes As Injuries Pile Up: Man Utd Predicted XI vs Crystal Palace (Premier League)](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaDdIZkY4N3Jwdk5pVDBNTlpTUzVhcHd2R0hEMHhqMnRzWlZrNGswNkZqNUtFTG9Hd0Rnc3dCTnF2Y3FCaEhEZW1EeVRtR0ZEUFdqVmNtd25neDJlZUp1VGJkajNwZXRDaGFaUG4ySGtMY1ktX2lhWERVUUdFS0tTOFVTaWJjN2hCOV93WGJsOVZUVHZ6Vl84MExMbEhjY1FCd1RNMFhaRnNjQW03MlYtOWo5cW13MnF6WUZnUWUyM0JBRFBrV1Awa29TNlJpSF9VeFIyXzZ4RVg4VktrdGY1VnI3ZG95QkVncHVNakRwQ3o1YmQxZ20wWg?oc=5) (roundtable.io) | rules |
+|  | La Liga | Buchanan | 햄스트링 | 중간 (2~8주) · "several weeks" | [Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGJYNUwxV3RaU1FQVjR5TTNmSEtiNmJZeHAtVkNabFdvT0k0S2xEcTRDRkxybUVMSlB3ZkdRX1ZnQUJfOFFNTlNYVGxjOTlia0NjQzl1cGJrV0tNTV96MUxDUzB1ZUEtNFE3UzJaQTVLRUFtOEVUZXlfeWdmM1REQ0w2QQ?oc=5) (Wisevoter) | rules |
+| 🆕 | Bundesliga | - | - | 미상 | [Saibari brings good news for Bayern Munich as Olise is ruled out against Hoffenheim](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTJidnQ0cC1aNm5rT2xOUFptM2xEUzdzSzhvMEF3bzBBdENvTDRoN1liU1BWdnRjZGFOUk9FZ3VPR2JGY3FLVW1vcVJOZ0t3b2JGbDFjRzlwRkF6c2VLb1ltOXhXeVF0YWpMNmQwUERkVS0zRTVmTDVjQ3lSTjg3am1UVFFQd0ZuTnZ6YXZFSFU1bDZlM0liZnUweUxQSmIyM0JVS2xldnpwc0w4d3pjQTFUVUo2MGVoWllPUUs3RVFDOUktNDFlOThHeWhfSk03Y05HRHByZHAwdWM?oc=5) (LiveScore) | rules |
+| 🆕 | Serie A | - | - | 미상 | [Palladino rues missing injured Kean as Bologna visit Como: "I wanted him at Fiorentina"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nempEOUFvNTB6UEdRanhkSk52QXlqa1ZfTE9yN2w1cVpCLXN2QUVPeHMxTm1Kc3hZaC05Y3B2RW1lV0I2N1RWOFdicGZzV2M?oc=5) (懂球帝) | rules |
+| 🆕 | Premier League | - | - | 미상 | [Chelsea injury news: Xabi Alonso provides updates on João Pedro and 2 other players ahead of Manchester City clash](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUpJVDYyMHFyd2NPYnFKMjNjYWR6dk1sX2NVNU5Cc3pRSnBvek9hN0tublBIMlpmdGVQRXBvM3RhYVZUSlpFNVpRUHRaenZVWFRxZGNaLUlvMDVHN3ZwakpWSWtnRC1RNGJ6YkVOaklFUkdWZFZyMG5mSThWNm1kQWJtUWI3MlBFYVZOUG82TkhLT3c5V0NZUTN0X3hmQjJjUFVQTXFrRU5OR2NwN0VEUUllcUpIMGI3LWNPYktwTkNqUjNKZGlsOVlRTEEzTFdlb05MUQ?oc=5) (Sportskeeda) | rules |
+| 🆕 | Premier League | Brenden Aaronson | 발 (중족골 등) | 중증 (8주 이상 / 수술 / 파열) · "3 months" | [US player Brenden Aaronson out for 3 months with Leeds after foot surgery](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTljaXRjc0JUc3R6Q2FzYTRiR3JOM1pFS09OVnd0MFBhMnRINzRlODhkRGFhQnRDRmZJR3pZV25oZnRvY2czdWM0T2V2bG1JREoxUTVXMEUtY193UnNHN2hZVjlEWHFGZkNLYkx1VlhPMHVid0ROWXBUMHdjN21RWkNCZGo5WERiTl9xcFgxYi1kT3YtVVg4M1RBNXQydzE1WnIxdnNUbDZOem13?oc=5) (Audacy) | rules |
+| 🆕 | Serie A | - | 근육 (부위 미상) | 미상 | [Vanoli: Fiorentina's Valdepenas may face long spell out with muscle injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sbWRfRk9WRHFXWnhqUjctNFp2RnFQNXdtN291TXBSeWpUU2dqYTZNZkFMM3BvTWI3YVhrbF8zcGE2b3J3WmVPZWdUUXFPTHM?oc=5) (懂球帝) | rules |
+|  | Premier League | Joao Pedro | - | 미상 | [Xabi Alonso issues Joao Pedro injury update as Chelsea confirm three stars will miss Man City clash](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUmVpaWIybEhnWFhRcl9QcDlZUEUzNV9wWDZTcWNVTWRGd2NsVlp2NVViQ0JKdWJhZmtTR053eTJBTkk5OUhudWgtOThXbkUxX3hOdFhKY0hRWDh5a1VGVGRybjYyR0JIYlNsQU1NZWtNQlJ0MURDUlViZ21abHJKRUZWUkcxZE43aVBkZlBBblZkdmxxSFVpUlJ5bFI1N2psMm9xNk1yWGtRUzNqcS1ZY0ZwQXRkMjhxelprMGpXeHR6ZnJwc3NfbnBlTE8tb1BvcC1wRHpuOUswVE1CcmR1Wl9NNW5MekNQNnBDeWw1MjhOOFlVc1E?oc=5) (LiveScore) | rules |
+| 🆕 | Ligue 1 | Palmieri | - | 미상 | [Emerson Palmieri and Derek Cornelius miss Marseille's Olympico](https://news.google.com/rss/articles/CBMinAFBVV95cUxNalpVNU4zdHpld1dJUndVVzBoTTAtci0tbjJEWW9zMjU5cDFaSFB6X2x4WGVFd1NXNW1UdF9faDZhRDNhWTJfOUxrVlJWdnQ5QV96blBSNlpTMUFBbW5Cd0tOMHZVaHNfTGMzMGxfOEs3SVdCZTZCMWhhdGM3Y0VOMXNqWml3eFdvUjc0T2RqSGdZaFRES2NtQk9mUk8?oc=5) (Tu Futbolero) | rules |
+|  | Serie A | Varela | - | 경미 (2주 미만) | [Juric confirms Varela doubt for Monza game against Juventus](https://football-italia.net/juric-confirm-varela-doubt-monza-juventus/) (Football Italia) | rules |
+| 🆕 | Serie A | Nursing | 발목 | 미상 | [Mancini Nursing Ankle Injury, Could Miss Lazio & Juventus Matches](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpIRjdJUEt0STZaY05vdXB3UnFEcmZuRG1JVFFwcUpCVThEcHB4OUxCRGZWLUo4a3N3NEtjYVVGYjNlbGFWQXNHOVVBaVZOWmRpbS1qb1M3R2txYVdUTk5qZGtEZm9vY2o2WkpJcm50RHlLb05rR2xGa05RZ1NEc1NnbEtVdUh0c2d5THNDOGlQX29U?oc=5) (Yahoo Sports) | rules |
+|  | La Liga | Sorloth | - | 미상 | [Atletico Madrid host Valencia with Lookman, Baena and Sorloth out injured](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJWHoycEVxMXZDZU8xLXJxN1RTYzY4ZUZVdlJQZ21ta2Y0R1dXalppTU9VeEZRTnhzaEltWnc2UWx1RWljSENyaWZCOVNFQ00?oc=5) (懂球帝) | rules |
+| 🆕 | Bundesliga | Ramon Hendriks | - | 미상 | [Ramon Hendriks ruled out: VfB Stuttgart lose another defender](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbF9lc1dwajRPSS1jX19FM0JGU3lnZmg0WHd6VHY0N0dTSV9Lejc2NlhvQ1k2RFlnOC1LUzJfQnJjZjF2LXV0Sm9VRzZ6QWQteWJ1UW9KYVpXT0VwcDVrTDZGR2F5ZlNaRElvNWVBMm9RQ2Z2dEFNenoyTm4tQ2xncUhYNVZnbjhMVFU5SU9KVjc1eklPeVVldmh1c1NCVXV6eExNNERR?oc=5) (Tu Futbolero) | rules |
+| 🆕 | Bundesliga | - | - | 경미 (2주 미만) | [Marvin Schwäbe, Cologne captain, still doubtful with back trouble](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGppUXNxX1RVMFV1MjRQUy05aHFvcVlSMU5VS3M4VnVBV2RkTk9JM3ZWQi1Ed05CTU02WHgtZ1RrYkxaVlVxM0dsQWV0YUgyWXgweXl6RjdzbVdhLUFSdjZ1VGp3aFM5dGxHV29yVm4zVDRoUGdkQ3NGTTBkdUQ3QWRxRHVIR1RXZGFfckJSbHNlaURnUXlhOHpOSWs3VTg?oc=5) (Tu Futbolero) | rules |
+|  | La Liga | Jong | - | 미상 | [Barcelona train for Málaga trip with Lamine Yamal, Pedri and De Jong injured](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xQzhWeW1vRXZnR29KQ096VlZlT3dHVHVzSGotTjJVcFhTOUVIU0JfcGdjb1pkeklWSXpsNXliYzVqQW1NWFduaVV0ODJfNmc?oc=5) (懂球帝) | rules |
+| 🆕 | Bundesliga | Spalt | - | 경미 (2주 미만) | [VfB Stuttgart vs Union Berlin: Chabot, Spalt out injured, Mittelstädt doubtful](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WMDJ3c0FTSHZWU1FlNk1XMnQtS24tbzlVMjZITGFxbElnOEptXzlCMnJsdUQ1RkdVY3dpX0dzMUp6MUVSdm1kYVFyUF9FcXM?oc=5) (懂球帝) | rules |
+| 🆕 | Serie A | Gianluca Mancini | 발목 | 중증 (8주 이상 / 수술 / 파열) | [Mancini out of Lazio derby with ankle injury, Roma fear months out](https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tdjUxRXJqY0s0dWw1cGtyVi1UaXpQNXR3Q1J1QTR1RzUxckM0ZjJHREdEYVJxck9JaXBmVFBJTjN5TDJkV0diNVU0RU9PQnc?oc=5) (懂球帝) | rules |
+|  | Serie A | Issue Thuram | - | 미상 | [Inter Won't Issue Thuram Injury Statement as Chivu Manages Forward](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBETnBsaTlwLW1KM243dXMxWS1YSk9scHdTeU9PbXU5NXFBY3ZvenZ2NXVRdzQ2ZTRFZWhFZjRPUlMtTUVodnozSmlQbU5fS3M?oc=5) (懂球帝) | rules |
+|  | Serie A | Thuram | - | 미상 | [Inter, good news from tests on Thuram and Zielinski: injuries ruled out for both](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQWI3WmdmUWpBZ2JlcmM3UTBiRjZQb1RiRnBKcmxkTHY3WkRLSWl3bXV2UmJaRlptaEVsM192R2IxWjFNakd5Slh2SGJQQUdnM2xkQXc1cTFORmFzRHEwRnFfQlN2WGxwMVJzZFRoeFZwUnhPS0RkU0wtc1JKSHp6MFdQZFZuTXg0bHBZanUyU3F1UzBmWTFLLU05QnFRbkY2Z284ZXRnN1pTUHZ3OXIyUkdZS0tzMlEwMVHSAb8BQVVfeXFMUC0yV2FwV2Mtd0Z1Y0w0R0V0cDJ2Ukk0dExJXzhKcWtQREdvMXlQbnRhaHBCMHlnSWdScS1HcnhaQV95VXpOamNWVHVFRW54X29CaGl1c0haUjF0SFpxVWRfcS14cnNVV2Fub3NLZzdEQ0wxSlZOaFJmVXhtZ1MybnU0WENQajE4Tmptc182TFZUdlJwbEdBRW0yQnM0eHhjZjNFTlRHbXY3NENOdU42UWlhTGsydUZJbzF0S2VQdVk?oc=5) (La Gazzetta dello Sport) | rules |
+| 🆕 | Bundesliga | - | 발 (중족골 등) | 미상 | [Olise set to miss Bayern's clash with Hoffenheim due to foot injury](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjFBMDBoR3d6VzMxOHlUTldTaTROZC1FX01oRkZuSFpyWENaX210T0hpNlhmMmFOLTVyb1VlZHplTjVWeUZ6dmZXTFhXbTFDSFhjMVk5RFZfdW5fNDBZR1lnSkdaOS00QVU5VGtJSDhIR3dWR1g1RUxkU0JXbzdOaA?oc=5) (Bulinews) | rules |
+| 🆕 | Serie A | Gianluca Mancini | 발목 | 미상 | [Roma's Gianluca Mancini suffers second-degree left ankle ligament injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XVmUtNHdqb1FETld2VEJ4akotbTUwOVI0bGR2eXZ1MVhySmhjbXdOWmg5TXlYV0pINEpPSXlvU28wei1HVGxPZU1aNzg4UUE?oc=5) (懂球帝) | rules |
+| 🆕 | La Liga | - | 무릎 (기타) | 중증 (8주 이상 / 수술 / 파열) · "nine months" | [Rodrygo trains with Real Madrid squad nine months after serious knee injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Jb0pwa19SdE1UUHA1QUdrUGFZajNEeXItN05uWmUwZXlxYTFrNjdxcm9HaHhSVktmMDlaem5yMC1qYXJLMGxCNzNHWE5NcXc?oc=5) (懂球帝) | rules |
+| 🆕 | Serie A | Gianluca Mancini | 발목 | 미상 | [Roma's Gianluca Mancini out of Lazio and Juventus clashes with ankle injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeDBjQXVTODl3SXpOWVlPZldPWWd5ZW9rTlN1R3dIeXptMFdzYmQwdnhPQ0gwNHM3R1JLaFBQeFdnRjg5VXdJUnBMcVJWdVE?oc=5) (懂球帝) | rules |
+| 🆕 | La Liga | - | 햄스트링 | 미상 | [Celta's Sebastián Cáceres out with right hamstring injury, to miss Espanyol](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FMjFJa0l3STUyNDhjRkx5Q3Z2M3ZjTy1pQWFTVWMxTnhpWlRpZ25lU09KaDRqNHV2eW9pVGkwZndVc2ZvMHN1VTJER0tBUlk?oc=5) (懂球帝) | rules |
+| 🆕 | Bundesliga | Schick | - | 경미 (2주 미만) | [Leverkusen boss gives update on Schick after injury scare and substitution](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTjFuY3VuUngyR3FPcUN4VndxeDdnN2tpLVloWkxsWHFyVWlIWlhObTVJc3UtcFp5dUgzOE1HRTROQ1FwSmhGaEVJSzFQWG5KUXlIQldEUC1uLVh4QUhvRzRPSXBJbDV6Qzh1SFBmVVFXRkdaU3FRTXVYcE1FQnFzS2dMVERMZjIweXVFbFl0VzdBbGNfWFRv?oc=5) (Bulinews) | rules |
+| 🆕 | Ligue 1 | - | - | 미상 | [AJ Auxerre vs Toulouse Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tYnVCcF9jYW9pYVY0MGY2bmRfZzY3RU11emg1Rm5aeEVsZjZ1Q29BakJOalhiM0R2RFBLNGxaTUNyc0JfYWxRNWhZMG1PcnJVcnJVbENDTQ?oc=5) (懂球帝) | rules |
+| 🆕 | Ligue 1 | Senny Mayulu | - | 미상 | [Senny Mayulu out one match: misses PSG's clash with Paris FC](https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnllbDFzZ2tIVlR0eVlhd1hjV1dKNk9SQl9EYWNfb1ZpS3cweWFHOTFGTHplQnhqMGtjT1RhazdHbUxNN3JmNTZuLW44X1p2ejRNS2hrc1hRYUVKN2RpeUJLcW13UkhESEk2T3RLdHl1ZHFFaDFrakI1OGY4VHh6NHpHQ2RBbHpzX1NkNVNEdndIVGdhd1kwRmpPOWE0UktBLWRoOQ?oc=5) (Tu Futbolero) | rules |
+|  | Bundesliga | Marcus Thuram | 근육 (부위 미상) | 미상 | [Inter fear Marcus Thuram injury after Borussia Dortmund muscle problem, tests today](https://news.google.com/rss/articles/CBMiT0FVX3lxTE84WlVVTTEyNjlOdkZDSk9qTVVXM3MtRVlsbWFMVTdLQlQ5dldTajE3bG93aTVtQ0pvem9FdnBFMjkxVnh0M0NBV3RwUDJlblk?oc=5) (懂球帝) | rules |
+| 🆕 | La Liga | - | - | 경미 (2주 미만) | [Real Madrid injury news: Los Blancos star a 'major' doubt for Osasuna clash due to fitness issue](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1pjRFFkY05pY0xLelN6ZUtiZmlQNXEwdlcxNVRRVm5rcmtaRms0VHQwMjlOaUVhRlpRQzFtamRaZzd2aDRzWkdETGhfbGxGYUQwUS1XLTFpUXB1Tk5ZOTJxRnQ3V1pQN0NXb1JZX3NNaXk5QmVxb3pOdWFELU1KbTZQZzhiUjVzbm9Jdk9aeWtHY2hNTW9fQmw5SmFuVFZhVng3YnZlbnZQUEl1RWZHS0ZOaG1aay1WNzgtTlNYWVowQm9yNDVvQzYyeTRDakZES1o3Qk15X2JzaVg3TmVONg?oc=5) (Sports Mole) | rules |
+| 🆕 | La Liga | Ruud Nijstad | - | 미상 | [Relief for Barcelona as defensive target Ruud Nijstad’s injury is not serious - reports](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGhnRnRJa24xMnRmMy1lWmVBZEtNVElueGNORUtjVWtvcXZCTE1wZmZMbkhzTldmVVNnQklmSWEyNDVFRG9uMzN1ajVkUVE1TlA0U3hHRS1vVktNTEgzTUlXM0lvU2o4OHBUZnU1bmsxajlSQ3BWOHVFZFBDc3hxemRId0NrWXRGcjNzZmoyS2xEZTFrY3hzX3FWM3U3V2gzaVlOck5BZHRTSlBXNGZKWDdENnF0Q0FLVEJjOTVzMVRpUdIBxwFBVV95cUxQS1UzeVVCbXpsaGlYV2JsQzhxVXdZS21MRm5sY0pSRUZpaGRqWXNSZFhHb0VCdEZmd3RtOGM1NWU3MHZjWndLclBoVHhqY0h6MWozbGNjRHkwRmM0dTl6aVJWMFhqZFc0cTY5ampneDJGMVFwTUR2RFF3b1VIczFOWXZzZ0ltejhZTVh5TWRrcURwNlpzMzFIbXRqYU9qeUhYaUxUQm9GS0ZPZU9DS2VqWUl4SXBFOE5JdHJMVkx3THprNFNhS0Nn?oc=5) (Tribuna.com) | rules |
+| 🆕 | Ligue 1 | - | - | 미상 | [Le Havre vs Le Mans Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZTm5nNTJkR2ZSd2NXaDV1OXdublphWHUwaWt4b3FEa1pzRW44Q2xKckZqYkE4SllpYVFEc0g3VEdpM0hhRnNkci1iZ3lLbTBZaGhwTDlSdw?oc=5) (懂球帝) | rules |
+| 🆕 | Bundesliga | Vincent | - | 미상 | [Coach Vincent Kompany faces first true test as Bayern Munich enter crisis mode](https://news.google.com/rss/articles/CBMivwFBVV95cUxPclZhanVmOVlUY2ZDU1VZUHhaRlVJOVEyQTFMYlZYOU5uSnRjNGJ3UmZXUWxpQy0tcEFDYThaX0NnNkJWajUzdVVmTHp1T0otdXZlNUQ4TUs5TnhleWJQTHpaNnZ5MXh1RHpSLTJGMkpYX0dJRzZGdDB5Z0xEa2pCMjVnWU5ENng4REZLY2FPVkJCSGdtY2RCcmI4eFFqZ2hySm15NFc4OWppaHo4ay1aUFM0OENIUTF1RG9HbTdhWQ?oc=5) (The Straits Times) | rules |
+|  | Bundesliga | - | - | 미상 | [Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer](https://news.google.com/rss/articles/CBMingFBVV95cUxNWlhUZGhUZVplRU9KV1htdEhaSV80QTVmYUsyNnltN2JJdVY5NnJEOGZLYVA0TVVlSlhKQV9aVS1IOVBLVDNmNkVLUnlUVF9Zd3NKRkdmY1h5ckV6TmR3Zjh2LWxhZWlxQ3lWYm1ERHlaTWoxQlFnUUZYdUxnR2YzbkxUd1p0aWxPWVZpcEhlUTRONnM3c3pGOWFtaDFEQQ?oc=5) (Yahoo Sports) | rules |
+|  | Bundesliga | - | - | 미상 | [Bayern blow as Kimmich three-match ban upheld](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFAtZ3l1a0d6Q05jZzd0Y3hTYXoxYzNrQVZjSHZsY3d0ckVYZ3d6LTR2bHlIQVZDb043TWVpNnMyYWtzQTUxc1NHdVFleXR3V0ctRUJVUmgtdXJyU01WdHRwWWVPT2hWQUlZbzVVRGVqeWN4QVo5Y1loMy1DRUtNZ1pUNF94Nl9tWVJfTzl2azlELVY4VjdnUUkyOTdWYTFscmVUZUVwNHRBQTBseWxHZlgyN3J3cHMyb3c?oc=5) (beIN SPORTS) | rules |
+|  | Ligue 1 | - | 햄스트링 | 미상 | [Sebastián Cáceres injures right hamstring before Marseille game](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0dOVjEwclVscDIzcDlBN1ZMSVZNRmMzSkd3WmRDYjlNQTlxdThYSWJTWk9peWJFVW1CUWdvNFNjN0llemxnSHJkMVZQV25hVHhfczRYV1Q2ZVo2d0piMEJvbjh5dFZpeHpRa25jOWhzNm54c3VORnRVNEVsQ193ZXA5VW5yUmVHR1NIcGdmY0JBdHdiSTZJbTJLQy1oTkVfMFRF?oc=5) (Tu Futbolero) | rules |
+| 🆕 | Ligue 1 | - | - | 미상 | [PSG vs Paris FC Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MV0ZsZ1BnWU51eFBqZ3V3V2d1dXhINlhFOHJfZ1RWRGo2Y1k0WU9PemREQTkxTUMxU01BTlV6WEx1TVA3VEFvU3FPMTR2aERGcFRqMTczOA?oc=5) (懂球帝) | rules |
+|  | Ligue 1 | Samir Chergui | 허벅지 앞 (대퇴사두근) | 미상 | [Samir Chergui ruled out of PSG derby with thigh injury](https://news.google.com/rss/articles/CBMingFBVV95cUxQcTAySGlBV3d1Y3ludmxOX1VxWTJqdkNmamRRYUNPclphNjhFUTBNUl9PT2Z4ckFRdERLN0N2VjhGNEtXZnhubzVzRkxvelBVQW1BRHlISzZMRnVDTE9MSmV5U2VQc3Q2dXNoVWJMQmRpSnBsTjQ5RGtYT2hucVpkbGxyelRXUGMxYTVTNElsVDhsWVU3dDZxclFXbEstZw?oc=5) (Tu Futbolero) | rules |
 |  | Ligue 1 | Sofiane Diop | - | 미상 | [Boudaoui fit for Lens; Sofiane Diop ruled out at Nice](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDVGMEJfTFczcy1WTGRIN0lqdndwTDEwYmlPZVMteUVEOVpnaGxvdVBJV3laWWQtSmlCMUFkdFNBa2FqRjN3LXZUVlV3NlNQdUt1TDhMNWk5d1JrSzNQQTZsdmtOTlZUXzk0TkZqNEphWnZfM2NsY3JtQWdOaDA3SlV4NjZhQXVaM2dTMDZlQVpDbWxSdDVLVTVVcw?oc=5) (Tu Futbolero) | rules |
-| 🆕 | Bundesliga | - | 무릎 (기타) | 미상 | [Dortmund's in-form goalkeeper out until January with knee injury](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWlWNkh1a3dmcmtZNGtPNXUwblJhanpuaWk1U0dwX3ZiUnloRXI2Yy1sdWZ5WXJ0RjdMeDJHOV9xRG5kSGJ2TVh5X002S2NZX25FNl93WC1LWFhiMDBpY1lCTGhPRVg2VUdiOE41SEVfcVcyVkdYUEFidmhpemRid2dJYTVlc2JIVjg5VDBMelhwZW01WFB0V3NNOGZSMXVsNFFtYWh6OWNORFEzNkR1Y0E1U0gzQQ?oc=5) (Flashscore.com) | rules |
-| 🆕 | La Liga | - | - | 미상 | [‘If he hadn’t suffered injury, he’d still be an undisputed first-choice at Barca’: Ex-Atletico keeper Moya on Ter Stegen](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGU1bzhTU2tWYk9FbG5DT0N4SmlsdHVBOGpxQjJMNmtpRGVzN19hVXhGTjREb21MRVlnY191UEJzdk8wUUZzbUZKZ2ExdWdpUXpxOUUwWW80UzczOFhab2Z0S2ZqZmRFcEpYcF9rOWxfMDFvNmduaGpPNl9sMnpXWEJSZEM0RnVZUFBYV0dKd3FoekNMV3k3VDBZSDZkRWwzZHpPbmUyWE1UeW00Y2J6NEJaall0aEN3OWtqMGNHS2pZWWMyOFFnWNIBzgFBVV95cUxNOVRoSzZCRHNpUm5BNlRfSEwwRVJBVmdZbmV6NTdTMmNQVndzbGIyYjVSc3YzcDc2QVpvTEJscFNqVXpJS19NWEVnSDRoYlFuYm04bDMwYjBmaXliTVdpMHdxX3VLN0dhTXJjR1pRaTlYSU5UQWpURmlrekROSG5TdEhyUjduZDcwVjVsajVUTGR4anpyMndFR2tmbmo1TFhiZmFLLUNBVjNYQVpCQlkyN19rOTRXSU5vdU96aExBV1BUUEppMVdzUW9sNkVvQQ?oc=5) (Tribuna.com) | rules |
-| 🆕 | Serie A | Santos | - | 미상 | [Napoli injury news: Lobotka and Alisson Santos train with squad, Neres still separate](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4eHNvVEhyMlNJcUhUYy1qWEFqNmRWa01qbXEtbXI4eERGTW5jcllxVXJ5Sjg0Z0F4Z0NLYktmOTJsb2ZkVC1QanVWbENZb0E?oc=5) (懂球帝) | rules |
-| 🆕 | Serie A | - | 근육 (부위 미상) | 경미 (2주 미만) | [Gustavo Varela in doubt for Juventus after muscle discomfort](https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTdLWjdqbUdvMlY2dW5fWDVPanpRSXNlaUswN0w3elhCVHk2ZzgxQkM4a2dtdHhKWlZQVFRvTkZnMDVuQnliV2xwcmE3NlI3VmJnN05DeTNKbUF0dVpoR09semZSRVltOWJZZVJmcFlrb253TTlDSmliNjZjeVMyaEsxU3dCY2FXWVU5YnFSS25BdUFsNDhEWm9iN3FPWEhUc0ZjU2l3?oc=5) (Tu Futbolero) | rules |
-| 🆕 | Bundesliga | Kobel | - | 미상 | [Injury blow for Bundesliga leader Borussia Dortmund as Kobel sidelined until January](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ0hsQzFMdHA2dk9SRDNsYnV0S09ZbWFBTHhNakJabDJlUXQzY21ZTWxNdlhoRXd3aXM0aTF1bTBuRkFfTFRueTdMSEV0Rkp4ZGd0elV5M2NLckpsV0FPNGNfVXhoZHJKSFhpdUJoenFBcnhCbVlRZ0dUVXpXY1dTWFdYaTN0NEs0a0lheEx6OWF0VmdhTkZrNHlwYWdidU9RcTU2REpheXhkeEs5eDU3ZEZlcE02VHZXOG0zYkdUYmxqRjhIdVV1dVNDR3psUWduWUwweklCRjU4c0NoX0k4SXlFdE9ZWHZN0gHvAUFVX3lxTE01STh6QnhvU3BpTzhYYllRQm5kMmpKMW5zeEZKWW5LRjhPcllCZ3AzdUdfT0NIQlQwbWxSOXpKQmloVXJCYi1iOTBzNFJIcV9jVV90d0JUOGNnMlhDV0xFN2RYLWoza0hubW5Eei0tSVNuWHlSR0NaR2xudEt3RkxYUjZDMDVJb1lCOXRtUzh6NjF2OGRTN0p5OF9NdUFkcmhCMnpPUTVJTEstZGlVYVdGb1lFSVRLOExBd2Y2Z01HVE40R3RDcl9FRUdNRUx5R3VUcXI0d3l3NjlZaHZ0Nm1oZWwyTmpGOTRZenpmLXk0?oc=5) (Sportstar) | rules |
-| 🆕 | Serie A | - | 근육 (부위 미상) | 미상 | [Inter's Marcus Thuram to undergo tests Friday amid fears of serious muscle injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BeFZNVl9mMF9mZjE3V2J6bXBDWE5oaG00TWg1aWdiblZINUpabUNFbkphYUN5MXA2Qm5DekF1a1ozYzRKdk4xc0k2bHp2WGM?oc=5) (懂球帝) | rules |
-| 🆕 | Serie A | - | 허벅지 앞 (대퇴사두근) | 미상 | [Fiorentina's Victor Valdepenas awaits report after thigh flexor injury against Cagliari](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsTmk0ZkVmRENrZ0J6WGN2SmRWeUdVZkNyNDlabElCNjVDMjdibVp3VTJwbFpSWUxITVNzdlFTaFFZdVVBZ19vX1Q0V2pLT00?oc=5) (懂球帝) | rules |
-| 🆕 | Bundesliga | Daniel Svensson | - | 경미 (2주 미만) | [Daniel Svensson Injury: Remains doubtful for Augsburg](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWZTUEVKcGhJbkhMcklDX1dfNUNhOHBJTWZKU0tSLUItejRsa3BncWVoc3dDLWJwWVYyNExhbTByUU44ZU5IWWEzX2VOaDBLLU5lVGQtaFZDaGlUal9IelFvSXBhTVAzMTFCOEFRTXZnSDJVRkNybTBmWllHRjNYX0NpWDd1OEtLcHJKYXpfalB5OE5WSTFSVzRfel9fTkRDMHVV?oc=5) (RotoWire) | rules |
-| 🆕 | La Liga | Fornals | - | 미상 | [Betis vs Racing: Ceballos, Antony, Natan and Fornals out injured as probable XI named](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zYjhqMThjWnF3TEYydF9RaGN4WGpmeWZLVkY0bVo4Q0pTSG1OV2IydjRBU2pQWFludE13cElfb3FSalk3N2J4bW5QcHdKNWs?oc=5) (懂球帝) | rules |
-| 🆕 | La Liga | - | - | 미상 | [Marseille midfielder Pierre-Emile Højbjerg ruled out of Europa League clash with Celta Vigo](https://www.getfootballnewsfrance.com/2026/marseille-midfielder-pierre-emile-hojbjerg-ruled-out-of-europa-league-clash-with-celta-vigo/) (Get French Football News) | rules |
-| 🆕 | Ligue 1 | - | - | 미상 | [Nice vs PSG Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MOVJtMjNmSnBvZUhGVEtsa2pwcHhhQ3BON1pzd0xJRlRHeDNDZTI4b3AtNG1aUXRqREQxb3d1VEFJVWNvV3oxODd1TUZ5UGMzaGtBNVVpSQ?oc=5) (懂球帝) | rules |
-|  | Bundesliga | Michael Olise | - | 경미 (2주 미만) | [Bayern hold their breath as Michael Olise faces injury scare ahead of Hoffenheim clash](https://news.google.com/rss/articles/CBMipgFBVV95cUxQckI4TVcxbzB0NmtZSEdjakJXUjU0TUNNY19ZenFWVC16NU16MUYtazZfVkpaZEQ0RU1IMkFHVWlueXdBUFE4M1VOdXkwWXdsdXlodWhtVkFwSUZkTndlOUR2VDFnTjI5M2d5cXRyVVNnazhXME9uNGljNHhBd2xxbm5IR0lTQzNTbFl0QVo2cXRKSVBOTXkyd1UyYzBCWldkbnE0SjR3?oc=5) (Bulinews) | rules |
-|  | Bundesliga | Michael Olise | - | 경미 (2주 미만) | [Bayern hold their breath as Michael Olise suffers injury scare ahead of Hoffenheim clash](https://news.google.com/rss/articles/CBMikgFBVV95cUxOVlpDQVZhbnhpbzYxQjZvUHR4eWM0clZ0QVpmTDBZaUVKXzRCTDlqLW80Rjh3RzBpNDZkb19pY2lBZ3hsUFVRX0E1V0dOczVJZWZTemxfNERWc2thYXVRLVphVEVlSUhtOHNrbmF6dTVzcGZFenF4YzNXcHRMdDJJQVViYTNzWFhXM1J4SDFqRUp5Zw?oc=5) (Yahoo Sports) | rules |
-| 🆕 | La Liga | - | - | 미상 | [Osasuna vs Malaga Kick-off Time, TV Channel, Form, H2H & Injuries | La Liga | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE95WkRjOVkweURYNTA4TXJzQmlVQkJyUUhSYTdHeXJKRE90UGt4OE1BS1l2NWhFS043Z1dScWVkZ0NDYWNURWZnVWRKQll4eGF0bWotbTlDcw?oc=5) (懂球帝) | rules |
-| 🆕 | Serie A | - | 허벅지 앞 (대퇴사두근) | 미상 | [Fiorentina's Valdepeñas faces possible long spell out with thigh injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jNllhZlZVZmg4LTk1RzNVa1puWENfOEkzaVBzdkZPc01zeFJuUEtJTnZiaUNFTWttRFJKenJ5VE15MVpIb3FrN2JYaGlvRWs?oc=5) (懂球帝) | rules |
-|  | Ligue 1 | Saint-Gilloise | - | 미상 | [Vicens: Lyon hit by injuries before Europa League clash with Union Saint-Gilloise](https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yNWVGSk1XdjN0TktlV0lhWXB4ZmdNbXJKcVpYQlBtSW1lalRlVnR3SXgwTFlrWWZGN1d6dEx0c3hKcUVYd0xrbDhKb2RCYjg?oc=5) (懂球帝) | rules |
-|  | Serie A | - | - | 미상 | [Inter problems adding up with new Zielinski and Thuram injuries](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDlhR1FhYjduY0ZjcDNzaTZRQjBJbkIyMDFwd29INmdJLVY0NndtcFpsSDF1MVd2cW1uUG1RdWZxRURQSXBUaXRYVmtVTWZ2Z0VTNkZjMS1uR1NMNS1CY2JySWlVUENveHl4Yl9UTWRFclE0Nmd4dF92OTVjN1FlekYxVEhWb2lVU0FtNUJJcTEwLWJIVXBmX1pB?oc=5) (Yahoo Sports) | rules |
-| 🆕 | La Liga | - | - | 미상 | [PSV host Atletico Madrid in Champions League with five players out injured](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FVVJtTTdtT05qdlBTeG9UalpENHVyWnduVHdpU0FsOU5xTG0zNjNXQ1JWdlZHQU1nN3J0bk85M0wzcDlNT3JsVWRQWTA0OHM?oc=5) (懂球帝) | rules |
-| 🆕 | Serie A | - | - | 미상 | [Romano: Inter could move in January as defensive injuries pile up](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rb3ptVWFWeGZCeXRKZ012bGR0OTA3UG1uMFpSSG1ubm1OY2lNLXJlNEk1THpqN3p2bGs3THgtNnc5OEtmTUpoRWtBYkk1Vmc?oc=5) (懂球帝) | rules |
-| 🆕 | La Liga | Antony | 근육 (부위 미상) | 미상 | [Pellegrini confirms Antony, Natan, Fornals and Ceballos out of Betis-Racing with muscle injuries](https://news.google.com/rss/articles/CBMiT0FVX3lxTE84cWtTUnZBdWJCZmtPMFJodjFWTzczanI1Y18xZEZIcGdzZGlBem5PMGhXbEx0UDFfSVRlQVdfNGswc1V2YWtlRUpuSTdIazg?oc=5) (懂球帝) | rules |
-|  | Serie A | Zielinski | - | 미상 | [Zielinski suffers new Inter injury in Champions League](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFBnVVNOUkNZaDJvMG84djc3MVRPSDRRQ28xclJublZ5by1Edm1nbzlDRFZCS29ubkFPcFBBUGcyVGljSHBvMjc3NHM5WkwtbDFNRWRfMUdEa09LYWUwWXE3aXFYVEY3R3hGN1VHMjQ5SjRRdEN1OWhMdEZpTENhcGhzSC1mckVMNUJCOVhsZnBmMUdhbnJRZmVKYlk?oc=5) (Yahoo Sports) | rules |
-|  | La Liga | Iago Aspas | 허벅지 앞 (대퇴사두근) | 중간 (2~8주) · "a month" | [Celta Vigo confirm Iago Aspas thigh tear, out around a month](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qN3A0SWpZUEhzWkF2LTdaclJ5MFlfUzdhRjZvTFZwekQweUp3dVM1Q2ZtRlpLV2ZMR1FrWGhkS3FSRlVBZDhBbGt2QXpoNUE?oc=5) (懂球帝) | rules |
-| 🆕 | La Liga | Antony | 근육 (부위 미상) | 미상 | [Antony injured as Real Betis winger limps off against Como with muscle problem](https://news.google.com/rss/articles/CBMiT0FVX3lxTE43Umd1Z3dfeEVlSnk1M2Rxc292R0ExQkUybS1tYUtiZWdhb1R1bld3cFRhZnF0YUk2ZXVROUlSZWpoSER2UlBIVFA5N1FLSm8?oc=5) (懂球帝) | rules |
-|  | Serie A | - | - | 미상 | [Valdepeñas injury: Fiorentina fear long absence for left-back](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zUW9nUmROV09PR3BtR2hvMXNuR3BGZnZuZGlvV3NJeDgtTmFiX0xPbUZLWDF0bWk3dnZrWlk4SkJUeklxUHhTODN3RHZwRnc?oc=5) (懂球帝) | rules |
-| 🆕 | Serie A | - | 허리 / 등 | 경미 (2주 미만) | [Genoa confirm Leo Ostigard hospitalised with meningitis scare after spinal tap complication](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSODRoYkhyclA1TFFEZ0hUUzZIT29nWVlNRXY1SWVXMk1veVhmbTl6bjg3ZkY4RUdKOERxZEx6VjdCRkJBVzFVZTFOYkRoN00?oc=5) (懂球帝) | rules |
-|  | Bundesliga | Neuer | - | 미상 | [Bayern Munich injury list grows as Laimer, Musiala, Kane and Neuer sidelined](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nUjJrSHVZRjJkZDRoZ0lkdjExMXJrUndnLVNqVjJhbTROdDRvMkg4NkEteFdxMEdQVEtxNXV5aGRsZmtFU2pFOFlLc1hsVWc?oc=5) (懂球帝) | rules |
-|  | Ligue 1 | Saint-Gilloise | 발 (중족골 등) | 미상 | [Mads Bidstrup out of Lyon's Europa League clash with Union Saint-Gilloise through foot injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpQ0NxRlJLVnVTNVI2b1hTZ0hnRExxN3ZGWWdUNTBrQ2hfZXdjMnNBUkwweXRKYjc5djE2c09Tdk9YRU1HNVJKSEs3TWViakU?oc=5) (懂球帝) | rules |
-| 🆕 | Ligue 1 | - | - | 미상 | [CR Belouizdad vs Olympique Akbou Kick-off Time, TV Channel, Form, H2H & Injuries | Algerian Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwSWVNRXNhU3k2RkxsbDU5Z1c1N0JyMmZtdEYyN0VfdzZsMmtibnF2WFJhbWhFMk5CZmZ2Nk94dDRkYkxTVUZoTDdyV0d6cndCU2hYLWhnRQ?oc=5) (懂球帝) | rules |
+|  | Ligue 1 | - | - | 미상 | [Nice vs PSG Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MOVJtMjNmSnBvZUhGVEtsa2pwcHhhQ3BON1pzd0xJRlRHeDNDZTI4b3AtNG1aUXRqREQxb3d1VEFJVWNvV3oxODd1TUZ5UGMzaGtBNVVpSQ?oc=5) (懂球帝) | rules |
 
 ## 오늘의 콘텐츠 후보 (채널 적합도 순)
 
 | 순위 | 선수 | 부위 | 적합도 | 이유 |
 |---|---|---|---|---|
-| 1 | King | 사타구니 / 내전근 | ★★★★★ | 축구 고유 부상. Copenhagen plank 3단계는 저장·공유가 많은 '따라 하는' 형식 |
-| 2 | Tajon Buchanan | 햄스트링 | ★★★★★ | 스프린트 부상 = 채널 주제(속도)와 직결. 시연 운동(Nordic, RDL)이 화면에 잘 보임 |
-| 3 | Iago Aspas | 허벅지 앞 (대퇴사두근) | ★★★★ | 킥 동작과 연결. Reverse Nordic은 시각적으로 강함 |
-| 4 | Samir Chergui | 허벅지 앞 (대퇴사두근) | ★★★★ | 킥 동작과 연결. Reverse Nordic은 시각적으로 강함 |
-| 5 | Michael Olise | 발 (중족골 등) | ★★ | 뼈 부상. '보조기 기간에 할 운동' 정도 |
+| 1 | Buchanan | 햄스트링 | ★★★★★ | 스프린트 부상 = 채널 주제(속도)와 직결. 시연 운동(Nordic, RDL)이 화면에 잘 보임 |
+| 2 | Gianluca Mancini | 발목 | ★★★★ | 가장 흔한 부상. 균형 3동작은 장비 없이 어디서나 촬영 가능 |
+| 3 | Weeks | 허벅지 앞 (대퇴사두근) | ★★★★ | 킥 동작과 연결. Reverse Nordic은 시각적으로 강함 |
+| 4 | Nursing | 발목 | ★★★★ | 가장 흔한 부상. 균형 3동작은 장비 없이 어디서나 촬영 가능 |
+| 5 | Samir Chergui | 허벅지 앞 (대퇴사두근) | ★★★★ | 킥 동작과 연결. Reverse Nordic은 시각적으로 강함 |
 
-### 1. King — 사타구니 / 내전근 (중증 (8주 이상 / 수술 / 파열))
-- [Fulham hit by Bobb groin surgery and King injury before Brentford clash](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vVzJLRm15Q3RQQnRkTi1Db2pibm5Fcmg3R0c2bTFKaUdncWpNOHNqX29sdXJEd1F0NGMtcE9wdndhMzgxbVQ1d3hFaTJ4Ykk?oc=5) · Premier League · 懂球帝
-- 콘텐츠 각도: The Copenhagen plank cut groin injuries by ~40% in studies. Show the 3 levels.
-- 주의: Pain with coughing or deep core pressure can mean a sports hernia rather than a muscle strain.
-
-**어디·무슨 근육**
-- 위치: 허벅지 안쪽 위, 치골(골반 앞 아래)에서 허벅지 안쪽으로 내려가는 부위.
-- 근육: 내전근군 — 장내전근(adductor longus, 가장 자주 다침) · 단내전근 · 대내전근 · 치골근 · 박근. 다리를 안으로 모으고 킥·방향 전환에서 골반을 잡는다. 복근(복직근·복사근)과 치골에서 만나 힘을 주고받는다.
-- 집중: 축구 특유의 부상(킥, 옆으로 밀기, 방향 전환). 장내전근의 편심성 근력 + 복근과의 협응이 핵심. Copenhagen plank가 내전근 부상을 크게 줄였다는 연구가 있다.
-
-**촬영할 단계:** Phase 1 · Calm it down — 통증 없는 등척성으로 내전근을 깨우고, 복근·골반 안정 시작.
-1. Adductor isometric squeeze with a ball, 5×30s — 영상 촬영 필요
-2. Hip flexor and adductor gentle mobility — 영상 촬영 필요
-3. Core bracing: dead bugs — 영상 촬영 필요
-
-<details><summary>전체 3단계</summary>
-
-- **Phase 1 · Calm it down** — 통증 없는 등척성으로 내전근을 깨우고, 복근·골반 안정 시작.: Adductor isometric squeeze with a ball, 5×30s · Hip flexor and adductor gentle mobility · Core bracing: dead bugs
-- **Phase 2 · Strength** — 내전근 편심성 근력. Copenhagen plank를 짧은 레버에서 긴 레버로.: Copenhagen plank, short lever → long lever · Side-lying hip adduction · Lateral lunges, slow
-- **Phase 3 · Football loads** — 옆 방향 이동과 킥을 단계적으로 복귀. 짧은 패스 → 긴 패스 → 전력 방향 전환.: Lateral shuffles and crossover steps · Kicking progression: short → long passes · Full-speed cutting
-
-</details>
-
-**캡션 (EN)**
-```
-King: groin / adductor injury. Here's what the comeback usually looks like.
-
-Most groin / adductor rehab has 3 stages. This is the one that gets rushed:
-Phase 1 · Calm it down
-1. Adductor isometric squeeze with a ball, 5×30s
-2. Hip flexor and adductor gentle mobility
-3. Core bracing: dead bugs
-
-⚠️ General training education, not medical advice. Injured? See a physio first.
-
-💬 Comment SPEED for my 6-week speed program (for healthy players).
-```
-**캡션 (ES)**
-```
-King: lesión de ingle / aductores. Así suele ser la vuelta.
-
-La rehabilitación de ingle / aductores tiene 3 fases. Esta es la que más se apresura:
-1. Adductor isometric squeeze with a ball, 5×30s
-2. Hip flexor and adductor gentle mobility
-3. Core bracing: dead bugs
-
-⚠️ Educación general, no consejo médico. ¿Lesionado? Consulta a un fisio primero.
-
-💬 Comenta VELOCIDAD para mi programa de velocidad de 6 semanas (para jugadores sanos).
-```
-**캡션 (DE)**
-```
-King: Verletzung an der Leiste / Adduktoren. So sieht das Comeback meistens aus.
-
-Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
-Phase 1 · Calm it down
-1. Adductor isometric squeeze with a ball, 5×30s
-2. Hip flexor and adductor gentle mobility
-3. Core bracing: dead bugs
-
-⚠️ Allgemeine Trainingsinfo, kein medizinischer Rat. Verletzt? Erst zum Physio.
-
-💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
-```
-
-### 2. Tajon Buchanan — 햄스트링 (미상)
-- [Tajon Buchanan out for weeks: Villarreal confirm hamstring injury](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlZmSHctQUc0eUVZUVcyUEp1T3NRMzZuRF91VlNrTjR4d0s2YVZrNEQ1cnlubHdLR3R1Q21IelE0Q0tWWXNsby1aN3RmNGFKT2MtZ2dKQjQ5WFRlWld4NjlJQTBHTU80RElBVUgxOWd6VzRrUVg2QkhzV1NMOHlzb05fRFRxZXlWWnlrUEZ2aFdTbktqdmJNTmE3X3dzcFd5UHc?oc=5) · La Liga · Tu Futbolero
+### 1. Buchanan — 햄스트링 (중간 (2~8주))
+- [Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGJYNUwxV3RaU1FQVjR5TTNmSEtiNmJZeHAtVkNabFdvT0k0S2xEcTRDRkxybUVMSlB3ZkdRX1ZnQUJfOFFNTlNYVGxjOTlia0NjQzl1cGJrV0tNTV96MUxDUzB1ZUEtNFE3UzJaQTVLRUFtOEVUZXlfeWdmM1REQ0w2QQ?oc=5) · La Liga · Wisevoter
 - 콘텐츠 각도: Why hamstrings tear at sprint speed, and why Nordic curls are the single most proven prevention drill.
 - 주의: A pop felt at the moment of injury, large bruising or inability to walk means imaging first; recurrence risk is highest when players return too early.
 
@@ -162,7 +99,7 @@ Phase 1 · Calm it down
 
 **캡션 (EN)**
 ```
-Tajon Buchanan: hamstring injury. Here's what the comeback usually looks like.
+Buchanan: hamstring injury. Here's what the comeback usually looks like.
 
 Most hamstring rehab has 3 stages. This is the one that gets rushed:
 Phase 2 · Rebuild strength & length (weeks 2–4)
@@ -176,7 +113,7 @@ Phase 2 · Rebuild strength & length (weeks 2–4)
 ```
 **캡션 (ES)**
 ```
-Tajon Buchanan: lesión de isquiotibiales. Así suele ser la vuelta.
+Buchanan: lesión de isquiotibiales. Así suele ser la vuelta.
 
 La rehabilitación de isquiotibiales tiene 3 fases. Esta es la que más se apresura:
 1. Single-leg Romanian deadlift (bodyweight → light load)
@@ -189,7 +126,7 @@ La rehabilitación de isquiotibiales tiene 3 fases. Esta es la que más se apres
 ```
 **캡션 (DE)**
 ```
-Tajon Buchanan: Verletzung an der Oberschenkelrückseite (Hamstrings). So sieht das Comeback meistens aus.
+Buchanan: Verletzung an der Oberschenkelrückseite (Hamstrings). So sieht das Comeback meistens aus.
 
 Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
 Phase 2 · Rebuild strength & length (weeks 2–4)
@@ -202,8 +139,73 @@ Phase 2 · Rebuild strength & length (weeks 2–4)
 💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
 ```
 
-### 3. Iago Aspas — 허벅지 앞 (대퇴사두근) (중간 (2~8주))
-- [Celta Vigo confirm Iago Aspas thigh tear, out around a month](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qN3A0SWpZUEhzWkF2LTdaclJ5MFlfUzdhRjZvTFZwekQweUp3dVM1Q2ZtRlpLV2ZMR1FrWGhkS3FSRlVBZDhBbGt2QXpoNUE?oc=5) · La Liga · 懂球帝
+### 2. Gianluca Mancini — 발목 (중증 (8주 이상 / 수술 / 파열))
+- [Mancini out of Lazio derby with ankle injury, Roma fear months out](https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tdjUxRXJqY0s0dWw1cGtyVi1UaXpQNXR3Q1J1QTR1RzUxckM0ZjJHREdEYVJxck9JaXBmVFBJTjN5TDJkV0diNVU0RU9PQnc?oc=5) · Serie A · 懂球帝
+- 콘텐츠 각도: Most ankle sprains come back because balance training gets skipped: show the 3 balance drills every footballer should do.
+- 주의: Inability to take 4 steps, bone tenderness or a syndesmosis (high ankle) sprain means imaging and a longer timeline.
+
+**어디·무슨 근육**
+- 위치: 발목 바깥쪽 복사뼈 주변. 발이 안으로 꺾일 때 바깥쪽 인대(전거비인대 ATFL, 종비인대 CFL)가 늘어나거나 찢어진다. 복사뼈 위쪽이 아프면 '하이 앵클(syndesmosis)'로 더 오래 걸린다.
+- 근육: 비골근(peroneals, 종아리 바깥쪽 — 발이 안으로 꺾이는 걸 막는다) · 비복근·가자미근(종아리) · 전경골근(정강이 앞).
+- 집중: 인대는 늘어나면 돌아오지 않으므로 그 역할을 근육과 균형 감각(고유수용감각)이 대신해야 한다. 비골근 강화 + 한 발 균형이 재발 방지의 핵심. 발목 염좌 재발률이 높은 이유는 이 단계를 건너뛰기 때문.
+
+**촬영할 단계:** Phase 1 · Protect & move (days 1–7) — 붓기 관리, 통증 없는 범위에서 움직여 뻣뻣함 방지, 가능한 만큼 체중 싣기.
+1. Ankle alphabet for pain-free range — 영상 촬영 필요
+2. Towel scrunches and toe spreads — 영상 촬영 필요
+3. Weight-bearing as tolerated, seated calf raises — 영상 촬영 필요
+
+<details><summary>전체 3단계</summary>
+
+- **Phase 1 · Protect & move (days 1–7)** — 붓기 관리, 통증 없는 범위에서 움직여 뻣뻣함 방지, 가능한 만큼 체중 싣기.: Ankle alphabet for pain-free range · Towel scrunches and toe spreads · Weight-bearing as tolerated, seated calf raises
+- **Phase 2 · Strength & balance (weeks 2–4)** — 비골근 근력과 한 발 균형. 눈 감고도 설 수 있을 때까지.: Band eversion/inversion, 3×15 · Single-leg balance, eyes open → closed · Standing calf raises, double → single leg
+- **Phase 3 · Return to cutting (weeks 4+)** — 점프 착지와 옆 방향 반응 동작에서 발목이 버티게 한다.: Pogo hops → single-leg hops · Lateral hops with stuck landings · Reactive change-of-direction drills
+
+</details>
+
+**캡션 (EN)**
+```
+Mancini: ankle injury. Here's what the comeback usually looks like.
+
+Most ankle rehab has 3 stages. This is the one that gets rushed:
+Phase 1 · Protect & move (days 1–7)
+1. Ankle alphabet for pain-free range
+2. Towel scrunches and toe spreads
+3. Weight-bearing as tolerated, seated calf raises
+
+⚠️ General training education, not medical advice. Injured? See a physio first.
+
+💬 Comment SPEED for my 6-week speed program (for healthy players).
+```
+**캡션 (ES)**
+```
+Mancini: lesión de tobillo. Así suele ser la vuelta.
+
+La rehabilitación de tobillo tiene 3 fases. Esta es la que más se apresura:
+1. Ankle alphabet for pain-free range
+2. Towel scrunches and toe spreads
+3. Weight-bearing as tolerated, seated calf raises
+
+⚠️ Educación general, no consejo médico. ¿Lesionado? Consulta a un fisio primero.
+
+💬 Comenta VELOCIDAD para mi programa de velocidad de 6 semanas (para jugadores sanos).
+```
+**캡션 (DE)**
+```
+Mancini: Verletzung an der Sprunggelenk. So sieht das Comeback meistens aus.
+
+Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
+Phase 1 · Protect & move (days 1–7)
+1. Ankle alphabet for pain-free range
+2. Towel scrunches and toe spreads
+3. Weight-bearing as tolerated, seated calf raises
+
+⚠️ Allgemeine Trainingsinfo, kein medizinischer Rat. Verletzt? Erst zum Physio.
+
+💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
+```
+
+### 3. Weeks — 허벅지 앞 (대퇴사두근) (중간 (2~8주))
+- [Çalhanoğlu Suffers Thigh Muscle Injury, Inter Midfielder Facing Three Weeks Out](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SRDNQb3MwQVFFMW1IY21DdGhwaUdRUW4xOHRDRGdGRHFiQmRKSmJSdjdmb0ZiQkctc1lzZzdNX3doSVJza0VWVG5WLS00X1U?oc=5) · Serie A · 懂球帝
 - 콘텐츠 각도: Rectus femoris strains come from shooting: show the reverse Nordic and the kicking progression.
 - 주의: A visible gap or bulge in the muscle needs imaging.
 
@@ -227,7 +229,7 @@ Phase 2 · Rebuild strength & length (weeks 2–4)
 
 **캡션 (EN)**
 ```
-Iago Aspas: quadriceps / thigh injury. Here's what the comeback usually looks like.
+Weeks: quadriceps / thigh injury. Here's what the comeback usually looks like.
 
 Most quadriceps / thigh rehab has 3 stages. This is the one that gets rushed:
 Phase 2 · Strength
@@ -241,7 +243,7 @@ Phase 2 · Strength
 ```
 **캡션 (ES)**
 ```
-Iago Aspas: lesión de cuádriceps. Así suele ser la vuelta.
+Weeks: lesión de cuádriceps. Así suele ser la vuelta.
 
 La rehabilitación de cuádriceps tiene 3 fases. Esta es la que más se apresura:
 1. Reverse Nordic (eccentric quad), 3×6
@@ -254,7 +256,7 @@ La rehabilitación de cuádriceps tiene 3 fases. Esta es la que más se apresura
 ```
 **캡션 (DE)**
 ```
-Iago Aspas: Verletzung an der Oberschenkelvorderseite (Quadrizeps). So sieht das Comeback meistens aus.
+Weeks: Verletzung an der Oberschenkelvorderseite (Quadrizeps). So sieht das Comeback meistens aus.
 
 Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
 Phase 2 · Strength
@@ -267,7 +269,72 @@ Phase 2 · Strength
 💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
 ```
 
-### 4. Samir Chergui — 허벅지 앞 (대퇴사두근) (미상)
+### 4. Nursing — 발목 (미상)
+- [Mancini Nursing Ankle Injury, Could Miss Lazio & Juventus Matches](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpIRjdJUEt0STZaY05vdXB3UnFEcmZuRG1JVFFwcUpCVThEcHB4OUxCRGZWLUo4a3N3NEtjYVVGYjNlbGFWQXNHOVVBaVZOWmRpbS1qb1M3R2txYVdUTk5qZGtEZm9vY2o2WkpJcm50RHlLb05rR2xGa05RZ1NEc1NnbEtVdUh0c2d5THNDOGlQX29U?oc=5) · Serie A · Yahoo Sports
+- 콘텐츠 각도: Most ankle sprains come back because balance training gets skipped: show the 3 balance drills every footballer should do.
+- 주의: Inability to take 4 steps, bone tenderness or a syndesmosis (high ankle) sprain means imaging and a longer timeline.
+
+**어디·무슨 근육**
+- 위치: 발목 바깥쪽 복사뼈 주변. 발이 안으로 꺾일 때 바깥쪽 인대(전거비인대 ATFL, 종비인대 CFL)가 늘어나거나 찢어진다. 복사뼈 위쪽이 아프면 '하이 앵클(syndesmosis)'로 더 오래 걸린다.
+- 근육: 비골근(peroneals, 종아리 바깥쪽 — 발이 안으로 꺾이는 걸 막는다) · 비복근·가자미근(종아리) · 전경골근(정강이 앞).
+- 집중: 인대는 늘어나면 돌아오지 않으므로 그 역할을 근육과 균형 감각(고유수용감각)이 대신해야 한다. 비골근 강화 + 한 발 균형이 재발 방지의 핵심. 발목 염좌 재발률이 높은 이유는 이 단계를 건너뛰기 때문.
+
+**촬영할 단계:** Phase 2 · Strength & balance (weeks 2–4) — 비골근 근력과 한 발 균형. 눈 감고도 설 수 있을 때까지.
+1. Band eversion/inversion, 3×15 — 영상 촬영 필요
+2. Single-leg balance, eyes open → closed — 영상 촬영 필요
+3. Standing calf raises, double → single leg — 영상 촬영 필요
+
+<details><summary>전체 3단계</summary>
+
+- **Phase 1 · Protect & move (days 1–7)** — 붓기 관리, 통증 없는 범위에서 움직여 뻣뻣함 방지, 가능한 만큼 체중 싣기.: Ankle alphabet for pain-free range · Towel scrunches and toe spreads · Weight-bearing as tolerated, seated calf raises
+- **Phase 2 · Strength & balance (weeks 2–4)** — 비골근 근력과 한 발 균형. 눈 감고도 설 수 있을 때까지.: Band eversion/inversion, 3×15 · Single-leg balance, eyes open → closed · Standing calf raises, double → single leg
+- **Phase 3 · Return to cutting (weeks 4+)** — 점프 착지와 옆 방향 반응 동작에서 발목이 버티게 한다.: Pogo hops → single-leg hops · Lateral hops with stuck landings · Reactive change-of-direction drills
+
+</details>
+
+**캡션 (EN)**
+```
+Nursing: ankle injury. Here's what the comeback usually looks like.
+
+Most ankle rehab has 3 stages. This is the one that gets rushed:
+Phase 2 · Strength & balance (weeks 2–4)
+1. Band eversion/inversion, 3×15
+2. Single-leg balance, eyes open → closed
+3. Standing calf raises, double → single leg
+
+⚠️ General training education, not medical advice. Injured? See a physio first.
+
+💬 Comment SPEED for my 6-week speed program (for healthy players).
+```
+**캡션 (ES)**
+```
+Nursing: lesión de tobillo. Así suele ser la vuelta.
+
+La rehabilitación de tobillo tiene 3 fases. Esta es la que más se apresura:
+1. Band eversion/inversion, 3×15
+2. Single-leg balance, eyes open → closed
+3. Standing calf raises, double → single leg
+
+⚠️ Educación general, no consejo médico. ¿Lesionado? Consulta a un fisio primero.
+
+💬 Comenta VELOCIDAD para mi programa de velocidad de 6 semanas (para jugadores sanos).
+```
+**캡션 (DE)**
+```
+Nursing: Verletzung an der Sprunggelenk. So sieht das Comeback meistens aus.
+
+Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
+Phase 2 · Strength & balance (weeks 2–4)
+1. Band eversion/inversion, 3×15
+2. Single-leg balance, eyes open → closed
+3. Standing calf raises, double → single leg
+
+⚠️ Allgemeine Trainingsinfo, kein medizinischer Rat. Verletzt? Erst zum Physio.
+
+💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
+```
+
+### 5. Samir Chergui — 허벅지 앞 (대퇴사두근) (미상)
 - [Samir Chergui ruled out of PSG derby with thigh injury](https://news.google.com/rss/articles/CBMingFBVV95cUxQcTAySGlBV3d1Y3ludmxOX1VxWTJqdkNmamRRYUNPclphNjhFUTBNUl9PT2Z4ckFRdERLN0N2VjhGNEtXZnhubzVzRkxvelBVQW1BRHlISzZMRnVDTE9MSmV5U2VQc3Q2dXNoVWJMQmRpSnBsTjQ5RGtYT2hucVpkbGxyelRXUGMxYTVTNElsVDhsWVU3dDZxclFXbEstZw?oc=5) · Ligue 1 · Tu Futbolero
 - 콘텐츠 각도: Rectus femoris strains come from shooting: show the reverse Nordic and the kicking progression.
 - 주의: A visible gap or bulge in the muscle needs imaging.
@@ -332,97 +399,33 @@ Phase 2 · Strength
 💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
 ```
 
-### 5. Michael Olise — 발 (중족골 등) (미상)
-- [Michael Olise injury: Bayern concerned about foot pain](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkpNOGd6MG1ZNG54YVBOQlZnenctcTNwNzI4TURLMVdmVUQ1djNyUEJlYlk2UVNOX3Q2ZzBrcTVZZnFNWmxRdzE0NTVtLVBxVU1WbDBjLTlxYk9jSzEyeFZJdXZGTVo0QzU3MXAtWmFmeGhGUXFTb0ZocjJqUTAwak8zcHZqMFFIQlprNFROTUVoTVVRNTBUYmY5allZa2F0RXJITzctNktraldYZHhsQWtCbVVNVmFp?oc=5) · Bundesliga · KarloBag.eu
-- 콘텐츠 각도: Metatarsal fractures are the classic 'boot and wait' injury: show what to train while in the boot.
-- 주의: Bone healing timelines are set by imaging, not feel.
-
-**어디·무슨 근육**
-- 위치: 발등 가운데의 긴 뼈 5개(중족골)와 발바닥. 축구에서는 5번(새끼발가락 쪽) 중족골 피로골절이 잦다.
-- 근육: 발 내재근(발바닥 안의 작은 근육들, 아치 유지) · 족저근막 · 종아리 근육(발목을 통해 발에 힘 전달).
-- 집중: 뼈는 시간이 필요하므로 보조기 기간에는 '발을 쓰지 않고' 고관절·체간·상체로 체력을 지킨다. 이후 발 아치 근육(short-foot)과 종아리를 키워 충격을 분산한다.
-
-**촬영할 단계:** Phase 2 · Foot strength — 발 아치 근육과 종아리 근력 회복.
-1. Short-foot exercise — 영상 촬영 필요
-2. Towel scrunches, marble pick-ups — 영상 촬영 필요
-3. Calf raises progressing to single leg — 영상 촬영 필요
-
-<details><summary>전체 3단계</summary>
-
-- **Phase 1 · Protect (boot / limited load)** — 뼈가 붙는 동안 발을 보호하고 나머지 몸의 체력 유지.: Toe mobility within the boot's limits · Hip and core work seated · Upper body to stay fit
-- **Phase 2 · Foot strength** — 발 아치 근육과 종아리 근력 회복.: Short-foot exercise · Towel scrunches, marble pick-ups · Calf raises progressing to single leg
-- **Phase 3 · Impact** — 부드러운 바닥부터 충격 노출, 점프, 축구화 신고 방향 전환.: Walking → jogging on soft ground · Pogo hops · Cutting with proper boots
-
-</details>
-
-**캡션 (EN)**
-```
-Michael Olise: foot / metatarsal injury. Here's what the comeback usually looks like.
-
-Most foot / metatarsal rehab has 3 stages. This is the one that gets rushed:
-Phase 2 · Foot strength
-1. Short-foot exercise
-2. Towel scrunches, marble pick-ups
-3. Calf raises progressing to single leg
-
-⚠️ General training education, not medical advice. Injured? See a physio first.
-
-💬 Comment SPEED for my 6-week speed program (for healthy players).
-```
-**캡션 (ES)**
-```
-Michael Olise: lesión de pie / metatarso. Así suele ser la vuelta.
-
-La rehabilitación de pie / metatarso tiene 3 fases. Esta es la que más se apresura:
-1. Short-foot exercise
-2. Towel scrunches, marble pick-ups
-3. Calf raises progressing to single leg
-
-⚠️ Educación general, no consejo médico. ¿Lesionado? Consulta a un fisio primero.
-
-💬 Comenta VELOCIDAD para mi programa de velocidad de 6 semanas (para jugadores sanos).
-```
-**캡션 (DE)**
-```
-Michael Olise: Verletzung an der Fuß / Mittelfuß. So sieht das Comeback meistens aus.
-
-Die Reha hat 3 Phasen. Diese wird am häufigsten überstürzt:
-Phase 2 · Foot strength
-1. Short-foot exercise
-2. Towel scrunches, marble pick-ups
-3. Calf raises progressing to single leg
-
-⚠️ Allgemeine Trainingsinfo, kein medizinischer Rat. Verletzt? Erst zum Physio.
-
-💬 Kommentiere SPEED für mein 6-Wochen-Speed-Programm (für gesunde Spieler).
-```
-
 ## 선수 미확인 (알림 보내지 않음)
 
-- La Liga: [Flick tells Barcelona players to be honest after Pedri adductor injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5penBrX05xYlBXZllJUmVpYVRUWEpEMkRmQVVySEstOVY3dFJnU0l4ODZnUm5JSFNrQ0h4UEdXOUdTdlZzd0VfOHBWZVpIc0E?oc=5) (懂球帝)
+- La Liga: [Atlético Madrid announce injury blow](https://news.google.com/rss/articles/CBMifEFVX3lxTE9tZ1I4Y3EySG5saktOaUtFXzNLZl9uUzBKVFczdHI0YkN5LUE0aFFSUFFLY25DTHdlOTVpSmppeTFTY2MtcFp6dmZxbzBFMlNMa2NrWVV6X1RxTUJ2SFpMekpLZXJiVGRvTmtUNVpTNThWTk40dk1yV21fVU4?oc=5) (Get Spanish Football News)
+- Premier League: [Real Madrid breathe injury sigh of relief after Arsenal](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGlKMUZpMmp0NW9RangtbHBreUV1U0FfVm5sN2JiV2JXZklIZEhXTnlIOWZVbzFkTnFxb3dIRmJmNlBhSmxIVU1IZ0tqS0RBd0pUM3pQYWtNN0lrYU1MWTVTZ2JVMEVjNllPcU9pN25BZUdZWllEcVFHRDRMZG96R19NcXNaSmxGWEU3OWhvbFU?oc=5) (Yahoo Sports)
+- Premier League: [Two Man United stars ruled out of Crystal Palace clash in huge blow](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0RucWpMV0V5bkhVbjdSZ0xKTmF5bUxadXJWV3Rsa1NBTEZ4bjBRZEdtYlpxT3Z6Y290bC1SUTlKMHdCdVZHMzhERU1EQU80ZjBZTHA0ZEhVRWhIMjNqRUhESEcyamhLZ0hLNjVxR1QyenZaU1hGaWxraF84NU1CS2hnRmZqVHBLc1I0UUFkTkxPbjNxaWgtOUZXdmxqMDA?oc=5) (EPL Index)
+- Premier League: [Mikel Arteta provides positive Arsenal injury update ahead of Bournemouth clash](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVNqZGhjRnh2VHRtOTYtZlUxck1jWXF2c0VTUTNtZXFoRThBSmhudnBiaGtHOUdWMDR6RFh2TGJuTUdvOFhoWElPcHpoTExTOFpEeVlYLUtpMHJpMVZldUM5RVBHZWhHQzh3OGxYM3pkTDJoYnlsaWZtSHVRUFdvWjhaQThwTUY5a3pTNnlsdWk5OWZpeHlmRExrajVuT2pjc3BWNkVZQ3luY1ItN3pmQmpR?oc=5) (EPL Index)
+- La Liga: [Rodrygo trains with Real Madrid 9 months after knee injury](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEEtZHEwRDdRSlczSXB2cnRLU25UT1ZKTnVNSnNnLXJjT1hCMUMtYXRVN2tOd09lU2phLUQwZ0hBWDM0NE9hODUzemZKcjJpTkxVeng1cXFRem5VQ3c0dFI2MEJfcXNtYUN2UXpCQ0tTR0FFWk9FOE5oQmdMSFYxSy04NlZ1dnRQY0I4S2lrbVBoQkxacmxka0VHTFlLQ21oSDB3?oc=5) (NEWS.am Sport)
+- La Liga: [Relief for Real Madrid as key player’s injury scare proves to be a false alarm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcXVuOFRTbk1wWjJFWklxeDc5NmVXaGZHazRMUW1MZTEyUEUyNFBFTmRVVFJ5djhuT1ZkSGRXa0d6alJqQWZLMlV0WHJrX3JHVUxZb1ZCSVFjN3BiZWZOUkFIbjU3QWVoRUx3TkpWMTRkMVFRRC04amZGXzdORi16NDV1RHYyTGlfOVM5dU93?oc=5) (Yahoo Sports)
+- Premier League: [Confirmed: Liverpool dealt major injury scare ahead of Leeds United clash](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2twRE5rTm5kaWRCbXBweVc1UlI1LXZpZ3J3UlRfYW43cjVGQWhSM1VOUTlFbUs4VHRYRnI5OG04Q3lvZ3I1enBlTHpHOVZrWGJxUEVCeGlzbUFhNXVaYzdfZGJaREYtV0lGcDBFMzFHbWczRkVLNkJOVEZWcEl3WjRWSklwMlN2ZzZZZEhPTnpmZUlTb0c5cWJJYVViMmVXcnMxYTBTUHc?oc=5) (EPL Index)
+- Premier League: [Everton injury news: Christian Norgaard timeline revealed by David Moyes after surgery update](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGdZcTAtdFRqYUtfdzFfSnF5OEU4SVNMajNvVmMzRlFhYWg1NEZyLUFWeWFFTVRkUFZJcnR4dnlfSmVuLUw2a2UtWkZKdUlZVjlmdUc1bk1TODdVU2RudTVWT2RyellNZHdFZXFoQlJlcEhxdDA0TXluY3BlcXRRcTI3ZEN1aFRIb1dtRjFmamZSbXBpQWlyVDRMdHN0eUFRVnJLSENHSzdLLTlDR2NjWThhXzVnekNFSnEwQjNpdzRhOUV2UmpzM09zeGNJR2tDaDBuMVQ4UzlJcU1PaHRzUHNXN3RJR2REQUk0?oc=5) (Sports Mole)
+- Premier League: [Brentford coach delivers injury update on son of former Super Eagles defender](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlNpUkFmWmphdFYtNUxyTTNJNW1ER1gzYlpGWTVDTTZSY1NJaktyUVJQdy1abUlvX0h1RklEN2EzTG05Nk5nTm9rek5XY3RITXN5cUZta3F5TFdSd3c4endPVnNFWjdMc0F5S2NOdjc2cG9lV1dfOFQtVDJtV1VMaS1yaVZYS0M4ZGVnNGZWeWUydDkyaVZzX2s1VHlhMWxYS1JrWGFrbVNnX0xfLWJJ?oc=5) (AllNigeriaSoccer)
+- Premier League: [Who's injured or suspended for gameweek 15 of the Premier League season?](https://news.google.com/rss/articles/CBMizwFBVV95cUxQT2VqekNOYjFBbGdiajZpWGFCUUtVWXhjMmpXRUNaU0lrU2RhY1kzOU80N3FsUXpjTk9KN0NndzhYeWxhSWx1QXFFd1FfX1VvN19tTmhGcWhiazJpVTdfZ1FPSEU3cHB2b2lfMG5TOEhLazE3VzdmVDNVa0Z0X09VdmtzSThMMnZ2RHNUNlAxZXZXRDFnTUFwOURpYTJrdjREOFhGT1lURmEwMXV5ZWx6NUtGZURKSFdOOHQwR3p2QmpIME1xTnZDcmZPTHlpTUE?oc=5) (Flashscore UK)
+- La Liga: [Flick names 22-man Barcelona squad for Málaga trip with six injured players out](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96LUs4WkxMNkRDcVlUNHlTcFRvX1p2OU9WdjBxeTRKdEpmT08zeDlvTEd2SzlaU1dZRWF1NG1wSzhVWFhfM0JBV0NSWWlDMUU?oc=5) (懂球帝)
+- Premier League: [Defensive Changes As Injuries Pile Up: Man Utd Predicted XI vs Crystal Palace (Premier League)](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaDdIZkY4N3Jwdk5pVDBNTlpTUzVhcHd2R0hEMHhqMnRzWlZrNGswNkZqNUtFTG9Hd0Rnc3dCTnF2Y3FCaEhEZW1EeVRtR0ZEUFdqVmNtd25neDJlZUp1VGJkajNwZXRDaGFaUG4ySGtMY1ktX2lhWERVUUdFS0tTOFVTaWJjN2hCOV93WGJsOVZUVHZ6Vl84MExMbEhjY1FCd1RNMFhaRnNjQW03MlYtOWo5cW13MnF6WUZnUWUyM0JBRFBrV1Awa29TNlJpSF9VeFIyXzZ4RVg4VktrdGY1VnI3ZG95QkVncHVNakRwQ3o1YmQxZ20wWg?oc=5) (roundtable.io)
+- Bundesliga: [Saibari brings good news for Bayern Munich as Olise is ruled out against Hoffenheim](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTJidnQ0cC1aNm5rT2xOUFptM2xEUzdzSzhvMEF3bzBBdENvTDRoN1liU1BWdnRjZGFOUk9FZ3VPR2JGY3FLVW1vcVJOZ0t3b2JGbDFjRzlwRkF6c2VLb1ltOXhXeVF0YWpMNmQwUERkVS0zRTVmTDVjQ3lSTjg3am1UVFFQd0ZuTnZ6YXZFSFU1bDZlM0liZnUweUxQSmIyM0JVS2xldnpwc0w4d3pjQTFUVUo2MGVoWllPUUs3RVFDOUktNDFlOThHeWhfSk03Y05HRHByZHAwdWM?oc=5) (LiveScore)
+- Serie A: [Palladino rues missing injured Kean as Bologna visit Como: "I wanted him at Fiorentina"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nempEOUFvNTB6UEdRanhkSk52QXlqa1ZfTE9yN2w1cVpCLXN2QUVPeHMxTm1Kc3hZaC05Y3B2RW1lV0I2N1RWOFdicGZzV2M?oc=5) (懂球帝)
+- Premier League: [Chelsea injury news: Xabi Alonso provides updates on João Pedro and 2 other players ahead of Manchester City clash](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUpJVDYyMHFyd2NPYnFKMjNjYWR6dk1sX2NVNU5Cc3pRSnBvek9hN0tublBIMlpmdGVQRXBvM3RhYVZUSlpFNVpRUHRaenZVWFRxZGNaLUlvMDVHN3ZwakpWSWtnRC1RNGJ6YkVOaklFUkdWZFZyMG5mSThWNm1kQWJtUWI3MlBFYVZOUG82TkhLT3c5V0NZUTN0X3hmQjJjUFVQTXFrRU5OR2NwN0VEUUllcUpIMGI3LWNPYktwTkNqUjNKZGlsOVlRTEEzTFdlb05MUQ?oc=5) (Sportskeeda)
+- Serie A: [Vanoli: Fiorentina's Valdepenas may face long spell out with muscle injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sbWRfRk9WRHFXWnhqUjctNFp2RnFQNXdtN291TXBSeWpUU2dqYTZNZkFMM3BvTWI3YVhrbF8zcGE2b3J3WmVPZWdUUXFPTHM?oc=5) (懂球帝)
+- Bundesliga: [Marvin Schwäbe, Cologne captain, still doubtful with back trouble](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGppUXNxX1RVMFV1MjRQUy05aHFvcVlSMU5VS3M4VnVBV2RkTk9JM3ZWQi1Ed05CTU02WHgtZ1RrYkxaVlVxM0dsQWV0YUgyWXgweXl6RjdzbVdhLUFSdjZ1VGp3aFM5dGxHV29yVm4zVDRoUGdkQ3NGTTBkdUQ3QWRxRHVIR1RXZGFfckJSbHNlaURnUXlhOHpOSWs3VTg?oc=5) (Tu Futbolero)
+- Bundesliga: [Olise set to miss Bayern's clash with Hoffenheim due to foot injury](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjFBMDBoR3d6VzMxOHlUTldTaTROZC1FX01oRkZuSFpyWENaX210T0hpNlhmMmFOLTVyb1VlZHplTjVWeUZ6dmZXTFhXbTFDSFhjMVk5RFZfdW5fNDBZR1lnSkdaOS00QVU5VGtJSDhIR3dWR1g1RUxkU0JXbzdOaA?oc=5) (Bulinews)
+- La Liga: [Rodrygo trains with Real Madrid squad nine months after serious knee injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Jb0pwa19SdE1UUHA1QUdrUGFZajNEeXItN05uWmUwZXlxYTFrNjdxcm9HaHhSVktmMDlaem5yMC1qYXJLMGxCNzNHWE5NcXc?oc=5) (懂球帝)
+- La Liga: [Celta's Sebastián Cáceres out with right hamstring injury, to miss Espanyol](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FMjFJa0l3STUyNDhjRkx5Q3Z2M3ZjTy1pQWFTVWMxTnhpWlRpZ25lU09KaDRqNHV2eW9pVGkwZndVc2ZvMHN1VTJER0tBUlk?oc=5) (懂球帝)
+- Ligue 1: [AJ Auxerre vs Toulouse Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tYnVCcF9jYW9pYVY0MGY2bmRfZzY3RU11emg1Rm5aeEVsZjZ1Q29BakJOalhiM0R2RFBLNGxaTUNyc0JfYWxRNWhZMG1PcnJVcnJVbENDTQ?oc=5) (懂球帝)
+- La Liga: [Real Madrid injury news: Los Blancos star a 'major' doubt for Osasuna clash due to fitness issue](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1pjRFFkY05pY0xLelN6ZUtiZmlQNXEwdlcxNVRRVm5rcmtaRms0VHQwMjlOaUVhRlpRQzFtamRaZzd2aDRzWkdETGhfbGxGYUQwUS1XLTFpUXB1Tk5ZOTJxRnQ3V1pQN0NXb1JZX3NNaXk5QmVxb3pOdWFELU1KbTZQZzhiUjVzbm9Jdk9aeWtHY2hNTW9fQmw5SmFuVFZhVng3YnZlbnZQUEl1RWZHS0ZOaG1aay1WNzgtTlNYWVowQm9yNDVvQzYyeTRDakZES1o3Qk15X2JzaVg3TmVONg?oc=5) (Sports Mole)
+- Ligue 1: [Le Havre vs Le Mans Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZTm5nNTJkR2ZSd2NXaDV1OXdublphWHUwaWt4b3FEa1pzRW44Q2xKckZqYkE4SllpYVFEc0g3VEdpM0hhRnNkci1iZ3lLbTBZaGhwTDlSdw?oc=5) (懂球帝)
 - Bundesliga: [Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer](https://news.google.com/rss/articles/CBMingFBVV95cUxNWlhUZGhUZVplRU9KV1htdEhaSV80QTVmYUsyNnltN2JJdVY5NnJEOGZLYVA0TVVlSlhKQV9aVS1IOVBLVDNmNkVLUnlUVF9Zd3NKRkdmY1h5ckV6TmR3Zjh2LWxhZWlxQ3lWYm1ERHlaTWoxQlFnUUZYdUxnR2YzbkxUd1p0aWxPWVZpcEhlUTRONnM3c3pGOWFtaDFEQQ?oc=5) (Yahoo Sports)
 - Bundesliga: [Bayern blow as Kimmich three-match ban upheld](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFAtZ3l1a0d6Q05jZzd0Y3hTYXoxYzNrQVZjSHZsY3d0ckVYZ3d6LTR2bHlIQVZDb043TWVpNnMyYWtzQTUxc1NHdVFleXR3V0ctRUJVUmgtdXJyU01WdHRwWWVPT2hWQUlZbzVVRGVqeWN4QVo5Y1loMy1DRUtNZ1pUNF94Nl9tWVJfTzl2azlELVY4VjdnUUkyOTdWYTFscmVUZUVwNHRBQTBseWxHZlgyN3J3cHMyb3c?oc=5) (beIN SPORTS)
-- Premier League: [Nico Gonzalez set to start for Newcastle at Ipswich as Livramento misses out with thigh injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KbUhoQ0NQOGtsSFd4bFhCSXJBRGU5NlBSUlloYkJ1bHR6QncyZ2t4cXR1SHlmaV93MkhtU0ttbklQMllKMmVSazRnUVJoQVk?oc=5) (懂球帝)
-- Premier League: [“Timid and Frail” Parker Confirms Huge West Ham Blow Ahead Of Bristol City Clash](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG4wMWtzRkoyNmdxbl9jVjVIS2wtWEhleXhIQUloOHRrWXc1WGhoNGJwUEZ1ZEFSb0xlSWhQNmRyTy12ZDVxc05ZUmdoTVpuZEF3OEd5QVpmaE5JckljSHljN2FhMWFPdmd6MTNIN0N1Rlg1akk3RHRXUEpSMnBOMkhGRnJmbnNpVHE4czllRnFzdG1LNlpXQlVUQmduM3ZGdURBZTVmYTVKamxiVVFZ?oc=5) (Claret & Hugh)
-- Premier League: [Premier League injury doubts this weekend: 17 players facing late fitness checks](https://news.google.com/rss/articles/CBMidEFVX3lxTE5rSWVxNnlLNkZkc0I5Z1p4cXFoeEhtV0xpWERBYzlSZW9ZbmtXZnZIWHZsNWJqeEtlZ0s5Z29IUk5jdkhxVFJJMUFKTThUTjV6Qml6SEdFOExGU1N5N0kyNE5QNVl2Y2w1RDhWY3NBclprTGxD?oc=5) (Dave.Sport)
 - Ligue 1: [Sebastián Cáceres injures right hamstring before Marseille game](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0dOVjEwclVscDIzcDlBN1ZMSVZNRmMzSkd3WmRDYjlNQTlxdThYSWJTWk9peWJFVW1CUWdvNFNjN0llemxnSHJkMVZQV25hVHhfczRYV1Q2ZVo2d0piMEJvbjh5dFZpeHpRa25jOWhzNm54c3VORnRVNEVsQ193ZXA5VW5yUmVHR1NIcGdmY0JBdHdiSTZJbTJLQy1oTkVfMFRF?oc=5) (Tu Futbolero)
-- Premier League: [Poyet: Ugarte can reinvent himself at Man Utd under Pochettino after injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZMkVydTBIRTZVN1U4THlRWl80a01CN21MYnVxRmx5SzNYWmN5Sk9lLWdHdUlPeGd2dkJ5UTRhZUUxUXFEMWpTM1RhTlFzcDQ?oc=5) (懂球帝)
-- Premier League: [Nørgaard Injury Update: Everton Confirm Achilles Surgery (10 December)](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDhnTlVmd3hndnQwR2VMbEJ6RXJiaVRTbzVKa2dsekJESzZPQW54Tk5EbUlTY1RpVUZsOHA2bzNnNklOYnJJLVNDZnVndlJlRmRTcGxaNF9ycnF3Ty1OMTNVb2NUZlVGbnhYMVpGM1lrNDlSYjNJV01KR2EyLW55R3BkUEwwY2F4WHF1ZE5adVRaNVdhOTVlNWVReGg?oc=5) (The False 9)
-- Premier League: [Leeds United unlikely to sell Dan James in January as Wrexham target stays out injured](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCZUtCME9abUZPNFFhTkxwWnZUX3lFRzZud0dUa2ZoTF9ybTZmMGJka2ROSFBXYkFNTEFhSW1tRmpTTWRqYVM2YUJVSDloVU0?oc=5) (懂球帝)
-- Serie A: [Spalletti: ‘No Juventus alibis, mustn’t doubt strength in depth’](https://football-italia.net/spalletti-no-juventus-alibis-no-doubt-strength/) (Football Italia)
-- Premier League: [Liverpool suffer major injury scare ahead of Leeds United clash](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcFJCdm9ncE55bV9nRHZSSXpzbHNWdkJacm1qbl83QnB0VlZrMXZ5QUFjRkV4QlM4aTF1S2FvUm9vVW5Bdi05bWN3QnA0UlNhY3Y3OTJnX1o1REhmUTZfdDlGaGU3UlV5dk1qc3Bma0JzM3d5WjlqNnMzX0o5cnZCUXBiX0FxTEZJUnhN?oc=5) (Yahoo)
-- Bundesliga: [Dortmund's in-form goalkeeper out until January with knee injury](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWlWNkh1a3dmcmtZNGtPNXUwblJhanpuaWk1U0dwX3ZiUnloRXI2Yy1sdWZ5WXJ0RjdMeDJHOV9xRG5kSGJ2TVh5X002S2NZX25FNl93WC1LWFhiMDBpY1lCTGhPRVg2VUdiOE41SEVfcVcyVkdYUEFidmhpemRid2dJYTVlc2JIVjg5VDBMelhwZW01WFB0V3NNOGZSMXVsNFFtYWh6OWNORFEzNkR1Y0E1U0gzQQ?oc=5) (Flashscore.com)
-- La Liga: [‘If he hadn’t suffered injury, he’d still be an undisputed first-choice at Barca’: Ex-Atletico keeper Moya on Ter Stegen](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGU1bzhTU2tWYk9FbG5DT0N4SmlsdHVBOGpxQjJMNmtpRGVzN19hVXhGTjREb21MRVlnY191UEJzdk8wUUZzbUZKZ2ExdWdpUXpxOUUwWW80UzczOFhab2Z0S2ZqZmRFcEpYcF9rOWxfMDFvNmduaGpPNl9sMnpXWEJSZEM0RnVZUFBYV0dKd3FoekNMV3k3VDBZSDZkRWwzZHpPbmUyWE1UeW00Y2J6NEJaall0aEN3OWtqMGNHS2pZWWMyOFFnWNIBzgFBVV95cUxNOVRoSzZCRHNpUm5BNlRfSEwwRVJBVmdZbmV6NTdTMmNQVndzbGIyYjVSc3YzcDc2QVpvTEJscFNqVXpJS19NWEVnSDRoYlFuYm04bDMwYjBmaXliTVdpMHdxX3VLN0dhTXJjR1pRaTlYSU5UQWpURmlrekROSG5TdEhyUjduZDcwVjVsajVUTGR4anpyMndFR2tmbmo1TFhiZmFLLUNBVjNYQVpCQlkyN19rOTRXSU5vdU96aExBV1BUUEppMVdzUW9sNkVvQQ?oc=5) (Tribuna.com)
-- Serie A: [Gustavo Varela in doubt for Juventus after muscle discomfort](https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTdLWjdqbUdvMlY2dW5fWDVPanpRSXNlaUswN0w3elhCVHk2ZzgxQkM4a2dtdHhKWlZQVFRvTkZnMDVuQnliV2xwcmE3NlI3VmJnN05DeTNKbUF0dVpoR09semZSRVltOWJZZVJmcFlrb253TTlDSmliNjZjeVMyaEsxU3dCY2FXWVU5YnFSS25BdUFsNDhEWm9iN3FPWEhUc0ZjU2l3?oc=5) (Tu Futbolero)
-- Serie A: [Inter's Marcus Thuram to undergo tests Friday amid fears of serious muscle injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BeFZNVl9mMF9mZjE3V2J6bXBDWE5oaG00TWg1aWdiblZINUpabUNFbkphYUN5MXA2Qm5DekF1a1ozYzRKdk4xc0k2bHp2WGM?oc=5) (懂球帝)
-- Serie A: [Fiorentina's Victor Valdepenas awaits report after thigh flexor injury against Cagliari](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsTmk0ZkVmRENrZ0J6WGN2SmRWeUdVZkNyNDlabElCNjVDMjdibVp3VTJwbFpSWUxITVNzdlFTaFFZdVVBZ19vX1Q0V2pLT00?oc=5) (懂球帝)
-- La Liga: [Marseille midfielder Pierre-Emile Højbjerg ruled out of Europa League clash with Celta Vigo](https://www.getfootballnewsfrance.com/2026/marseille-midfielder-pierre-emile-hojbjerg-ruled-out-of-europa-league-clash-with-celta-vigo/) (Get French Football News)
+- Ligue 1: [PSG vs Paris FC Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MV0ZsZ1BnWU51eFBqZ3V3V2d1dXhINlhFOHJfZ1RWRGo2Y1k0WU9PemREQTkxTUMxU01BTlV6WEx1TVA3VEFvU3FPMTR2aERGcFRqMTczOA?oc=5) (懂球帝)
 - Ligue 1: [Nice vs PSG Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MOVJtMjNmSnBvZUhGVEtsa2pwcHhhQ3BON1pzd0xJRlRHeDNDZTI4b3AtNG1aUXRqREQxb3d1VEFJVWNvV3oxODd1TUZ5UGMzaGtBNVVpSQ?oc=5) (懂球帝)
-- La Liga: [Osasuna vs Malaga Kick-off Time, TV Channel, Form, H2H & Injuries | La Liga | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTE95WkRjOVkweURYNTA4TXJzQmlVQkJyUUhSYTdHeXJKRE90UGt4OE1BS1l2NWhFS043Z1dScWVkZ0NDYWNURWZnVWRKQll4eGF0bWotbTlDcw?oc=5) (懂球帝)
-- Serie A: [Fiorentina's Valdepeñas faces possible long spell out with thigh injury](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jNllhZlZVZmg4LTk1RzNVa1puWENfOEkzaVBzdkZPc01zeFJuUEtJTnZiaUNFTWttRFJKenJ5VE15MVpIb3FrN2JYaGlvRWs?oc=5) (懂球帝)
-- Serie A: [Inter problems adding up with new Zielinski and Thuram injuries](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDlhR1FhYjduY0ZjcDNzaTZRQjBJbkIyMDFwd29INmdJLVY0NndtcFpsSDF1MVd2cW1uUG1RdWZxRURQSXBUaXRYVmtVTWZ2Z0VTNkZjMS1uR1NMNS1CY2JySWlVUENveHl4Yl9UTWRFclE0Nmd4dF92OTVjN1FlekYxVEhWb2lVU0FtNUJJcTEwLWJIVXBmX1pB?oc=5) (Yahoo Sports)
-- La Liga: [PSV host Atletico Madrid in Champions League with five players out injured](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FVVJtTTdtT05qdlBTeG9UalpENHVyWnduVHdpU0FsOU5xTG0zNjNXQ1JWdlZHQU1nN3J0bk85M0wzcDlNT3JsVWRQWTA0OHM?oc=5) (懂球帝)
-- Serie A: [Romano: Inter could move in January as defensive injuries pile up](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rb3ptVWFWeGZCeXRKZ012bGR0OTA3UG1uMFpSSG1ubm1OY2lNLXJlNEk1THpqN3p2bGs3THgtNnc5OEtmTUpoRWtBYkk1Vmc?oc=5) (懂球帝)
-- Serie A: [Valdepeñas injury: Fiorentina fear long absence for left-back](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zUW9nUmROV09PR3BtR2hvMXNuR3BGZnZuZGlvV3NJeDgtTmFiX0xPbUZLWDF0bWk3dnZrWlk4SkJUeklxUHhTODN3RHZwRnc?oc=5) (懂球帝)
-- Serie A: [Genoa confirm Leo Ostigard hospitalised with meningitis scare after spinal tap complication](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSODRoYkhyclA1TFFEZ0hUUzZIT29nWVlNRXY1SWVXMk1veVhmbTl6bjg3ZkY4RUdKOERxZEx6VjdCRkJBVzFVZTFOYkRoN00?oc=5) (懂球帝)
-- Ligue 1: [CR Belouizdad vs Olympique Akbou Kick-off Time, TV Channel, Form, H2H & Injuries | Algerian Ligue 1 | All Football](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwSWVNRXNhU3k2RkxsbDU5Z1c1N0JyMmZtdEYyN0VfdzZsMmtibnF2WFJhbWhFMk5CZmZ2Nk94dDRkYkxTVUZoTDdyV0d6cndCU2hYLWhnRQ?oc=5) (懂球帝)
