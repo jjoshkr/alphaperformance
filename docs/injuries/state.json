@@ -21785,6 +21785,504 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:virgilvandijkruledoutofliverpoolvleedstoendpremierleaguestreak": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Virgil van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:tiagosantosruledoutfortherestoftheseasonatlille": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Tiago Santos",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridvsosasunainjurynewsas6ruledoutand1confirmedfit": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadriddefendertakesanothersteptowardsrecoveryafterinjurysetback": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "alvarez:unknown": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "Huge blow for Diego Simeone! Atletico Madrid release worrying Julian Alvarez injury update ahead of Valencia clash"
+  },
+  "title:hugeblowfordiegosimeoneatleticomadridreleaseworryingjulianalvarezinjur": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Julian Alvarez",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:europemichaeloliseinjurybayernfacefreshblowaheadofhoffenheimclash": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Michael Olise",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:badnewsforbayernkompanyrevealsanotherinjurysetback": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "juli:unknown": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "Atlético confirm Julián Álvarez injury: ruled out against Valencia barring a miracle"
+  },
+  "title:atlticoconfirmjulinlvarezinjuryruledoutagainstvalenciabarringamiracle": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Juli",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "beraldo:calf": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "Lucas Beraldo ruled out of PSG’s derby vs Paris FC due to calf injury"
+  },
+  "title:lucasberaldoruledoutofpsgsderbyvsparisfcduetocalfinjury": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Lucas Beraldo",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "essugo:unknown": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "Strasbourg predicted XI v Angers: Dario Essugo and Genesis Antwi miss out with injuries"
+  },
+  "title:strasbourgpredictedxivangersdarioessugoandgenesisantwimissoutwithinjur": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Essugo",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hansiflicksaysbarcelonaneednojanuarysigningsdespiteinjuries": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "boudaoui:unknown": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "OGC Nice predicted XI v Lens: Hicham Boudaoui a doubt, Sofiane Diop out"
+  },
+  "title:ogcnicepredictedxivlenshichamboudaouiadoubtsofianediopout": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Hicham Boudaoui",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:newinjuryrulesrealmadridstaroutuntiljanuary": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brightondealtinjuryblowassevenplayersruledoutoffacingevertonnotready": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mancityvschelseainjurynewsas4ruledoutand1doubt": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manchestercityholdanenviableinjuryadvantageaheadofchelseashowdown": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fiorentinavsparmavanolikeeps10startersjoaomarioinforinjuredvaldepenas": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "baena:quad": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "Atlético Madrid’s Álex Baena Sidelined by Left Thigh Injury, Set to Miss Remainder of 2026"
+  },
+  "title:atlticomadridslexbaenasidelinedbyleftthighinjurysettomissremainderof20": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Baena",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:atleticomadridsalexbaenaruledoutforamonthwiththighinjury": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Alex Baena",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "quad",
+    "severity": "moderate",
+    "duration_weeks": 4.3,
+    "duration_phrase": "a month",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:farkeonavailabilityoffivekeyplayersandfreshinjuryblow": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "baena:unknown": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "Alex Baena injury: Atlético Madrid absence explained"
+  },
+  "title:alexbaenainjuryatlticomadridabsenceexplained": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Alex Baena",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mikelartetarevealsbukayosakainjurylatestintwomanarsenalupdate": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Bukayo Saka",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hammamlifvsolympiquedebejakickofftimetvchannelformh2hinjuriestunisianl": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialatleticomadridsbaenainjuredleekanginsrolesettogrow": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Baena",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:jssaouravstmouchentkickofftimetvchannelformh2hinjuriesalgerianligue1al": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "kovacic:unknown": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "Man City host Chelsea with Kovacic out and five Chelsea players injured"
+  },
+  "title:mancityhostchelseawithkovacicoutandfivechelseaplayersinjured": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Kovacic",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:intersthuramclearedofinjurytomisstorinobutbackforsupercoppa": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fcinternewsintersdefensivefrailtiesholdthembackfiveplayersruledoutinju": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "ceballos:muscle_general": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "title": "Antony and Dani Ceballos ruled out for Real Betis until 2027 with muscle injuries"
+  },
+  "title:antonyanddaniceballosruledoutforrealbetisuntil2027withmuscleinjuries": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Dani Ceballos",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolhostleedswithekitikebradleygravenberchoutinjured": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Gravenberch",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:michaelolisesettomisshoffenheimclashafterfreshinjurysetback": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": "Michael Olise",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:intersthuramandzielinskiclearofmuscleinjuriesafterdortmundtrip": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:osoruledoutofangerstripasstrasbourgsdefensiveproblemsdeepen": {
+   "first_seen": "2026-12-12T14:00:31.174852+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
