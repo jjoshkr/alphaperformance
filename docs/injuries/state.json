@@ -22283,6 +22283,516 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "emegha:unknown": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "title": "EPL: 'Big blow' - Chelsea manager Alonso gives injury update on Emmanuel Emegha"
+  },
+  "title:eplbigblowchelseamanageralonsogivesinjuryupdateonemmanuelemegha": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Emmanuel Emegha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:julinlvarezinjuryblowforatlticomadridattack": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:atleticomadridattackincrisisasbaenaandalvarezsufferinjuries": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:atleticoattacklosesbaenaandalvareztoinjuriesincreasingpressureonleekan": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Baena",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernvsbremenkickofftimetvchannelformh2hinjuriesbundesligaallfootball": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "kangin:unknown": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "title": "Atlético Madrid's Lee Kang-in Faces Solitary Football as Injuries Mount"
+  },
+  "title:atlticomadridsleekanginfacessolitaryfootballasinjuriesmount": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Kang-in",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cremonesehostfiveinarowcarrareseasbarbieridropsoutinjured": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:oliselikelytomissbayernstriptohoffenheim": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:footballalvarezfootinjuryaddstoatleticosproblemsinattackaheadofvalenci": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pochettinomanutdwontbebusyinjanuaryinjuredstarsarethesignings": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:emmanuelemeghainjuryupdateafterchelseadrawvsmancity": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Emmanuel Emegha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:interwelcomebackthurambutlostzielinskitoinjury": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:simeoneurgesatleticotoadapttoinjuries": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:emeghainjuredinchelseaspremierleagueclashwithmanchestercityafter26minu": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Emegha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "emegha:quad": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "title": "Chelsea striker Emmanuel Emegha limps off with thigh injury against Manchester City"
+  },
+  "title:chelseastrikeremmanuelemeghalimpsoffwiththighinjuryagainstmanchesterci": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Emmanuel Emegha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:emmanuelemeghainjuredintearsaschelsealeadmancity": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Emmanuel Emegha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolvandijkinjuryendspremierleaguerun": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:emmanuelemeghaintearsaschelseastrikersuffersnewhamstringinjuryatmanche": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "bench:unknown": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "title": "Gattuso: Injured Marusic to Sit on Lazio Bench for Roma Derby"
+  },
+  "title:gattusoinjuredmarusictositonlaziobenchforromaderby": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Bench",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:virgilvandijkstreakoverliverpoolcaptainmissesleedstieends53gamerun": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolandleedsgotoetotoebutmisslatechancestolandwinningblow": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:vandijks53matchpremierleaguerunendsaskneeinjuryruleshimoutofleeds": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kenanyildizandjuancaballeadjuventusinjuryupdate": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "lamine:unknown": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "title": "Barcelona Travel to Malaga Without Injured Lamine Yamal in LaLiga Clash"
+  },
+  "title:barcelonatraveltomalagawithoutinjuredlamineyamalinlaligaclash": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Lamine",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kneeinjuryendsvandijksrunof53straightpremierleaguegamesforliverpool": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:diegosimeoneconfirmshugejulianalvarezinjuryblowasatleticomadridstarrul": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Julian Alvarez",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sassuolovsparmakickofftimetvchannelformh2hinjuriesserieaallfootball": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:villarrealhostsrayovallecanoasinjuryconcernsmount": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:wewishyouaslowrecoveryatleticofanslaunchbrutalattackonjulianalvarezfol": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Julian Alvarez",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bertolaccisaysmilaninjuriesdeniedfanstherealhim": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mancinioutoflazioromaderbywithankleligamentinjurywesleyalsomissingforg": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Mancini",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hichamboudaouiadoubtfornicevslenswithvirussofianediopstillout": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Hicham Boudaoui",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:nicevslenskickofftimetvchannelformh2hinjuriesligue1allfootball": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:estunisvsbizertinkickofftimetvchannelformh2hinjuriestunisianligue1allf": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:zaccagnifiresuplazioforrecordgrossingderbyasromalosemancinitoankleinju": {
+   "first_seen": "2026-12-13T05:52:02.093092+00:00",
+   "facts": {
+    "player": "Mancini",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
