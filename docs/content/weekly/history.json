@@ -82,5 +82,19 @@
  {
   "week": "2026-W50",
   "pattern": "physio_reacts"
+ },
+ {
+  "week": "2026-W51",
+  "pattern": "three_drills",
+  "player_key": "molina",
+  "titles": [
+   "Molina 허벅지 앞 (대퇴사두근) 부상 반응",
+   "S&C · 3 drills to fix X",
+   "Rehab · 근거 기반 신화 깨기"
+  ]
+ },
+ {
+  "week": "2026-W51",
+  "pattern": "myth_bust"
  }
 ]
