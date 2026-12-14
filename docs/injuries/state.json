@@ -23209,6 +23209,432 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "decline:unknown": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "title": "Bayern Munich’s Decline Has Been Shocking. Injuries Alone Don’t Explain It"
+  },
+  "title:bayernmunichsdeclinehasbeenshockinginjuriesalonedontexplainit": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": "Decline",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:acosybubblefortwoandahalfyearsisvincentkompanytoosoftonbayernmunichsse": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:footballstillhasaheadinjuryproblemafterlatestmanchesterunitedincidentb": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "concussion",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mateotramonimuscleinjuryandpossiblelongpisaabsence": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:marescaunderfireafterlazioromaderbysoulgoalruledoutmalenpenaltydenied": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sunderlandnewstodayonienequaliserinjuryupdatesandghisolfihint14decembe": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:matheuscunhaanddeligtinjurynewsbeforearsenal": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "day:unknown": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt"
+  },
+  "title:defensiveshamblesandmissedchancesmanutdsurvivalinseriousdoubt": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": "Christmas Day",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:frustrateddebruyneforcedoffinjuredinpotentialfinalhomegamefornapoli": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonaslamineyamalandpedritrainindividuallyininjuryrecovery": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:matheuscunhaandmatthijsdeligtinjuryupdatesaheadofarsenalvsmanutd": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:astonvillainjurynewsgoretzkaandlindelfoffatcoventry13december": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:tahbayernmunichmuststoptalkingaboutinjuriesafterfirstdefeat": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "ligt:unknown": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "title": "Cunha and De Ligt ruled out for Man United at Palace"
+  },
+  "title:cunhaanddeligtruledoutformanunitedatpalace": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": "Ligt",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "sadiki:unknown": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "title": "Le Bris injury update on Sadiki, Talbi and Isidor"
+  },
+  "title:lebrisinjuryupdateonsadikitalbiandisidor": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": "Sadiki",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:emanuelemeghainjurychelseaawaitmedicalresults": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": "Emanuel Emegha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:olimpiamilanosbanchirulesoutsigningperimeterreplacementforinjuredgudur": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "rocchiccioli:unknown": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "title": "AUS vs NZ: Australia snub Lyon despite Rocchiccioli’s injury, back new spin options"
+  },
+  "title:ausvsnzaustraliasnublyondespiterocchicciolisinjurybacknewspinoptions": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": "Rocchiccioli",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:australiaoverlooknathanlyonagainasrocchicciolifracturerulesrookieout": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cenktosunsaysinjuriescosthimpremierleaguegoalsateverton": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:gasperinisentoffassoulsderbygoalforromaisruledoutbyvar": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:natancouldtraveltozamorawithbetisaftermusclescare": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "muscle_general",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernmunichstarsjonasurbigmichaeloliseoutforhoffenheim": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": "Michael Olise",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:stanisidumbobackfrompsoasinjurywithassistasmonacoheadtorennes": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:athleticclubwomenvisitgranadawithoutsuspendedvaleroandinjuredgurtubay": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brestfacetroyeswithbothteamsmissingkeyplayers": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kompanycallsbayernmunichinjuryrununusualasfreundconfirmsclubanalysis": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:simeoneurgesatleticotoadaptafteralvarezandbaenainjuries": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brunogenesiopierreemilehjbjerghassciaticnerveinjurydoubtfulforlyonclas": {
+   "first_seen": "2026-12-14T13:00:18.377676+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
