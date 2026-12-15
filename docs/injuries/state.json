@@ -23635,6 +23635,702 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:marusicbackinlaziosquadforfrosinoneaftermonthsoutinjured": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:robertodezerbiconfirmsspursinjuryblowafterhullcitydefeat": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manutdmidfielderonestepcloserafterpassingmajorinjurymilestone": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:parisbrunnerextendswithmonacoto2030despiteinjury": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:nahuelmolinainjuredasromaforcedintohalftimechangeinlazioderby": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Nahuel Molina",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:earlyleedsunitedfulhaminjurynewsassixweekhammerblowleaves7out3doubts": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 6,
+    "duration_phrase": "six-week",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "ugarte:unknown": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Manuel Ugarte injury update"
+  },
+  "title:manuelugarteinjuryupdate": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Manuel Ugarte",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kanetomissseveralmonthswithankleinjurybayern": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Kane",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "ankle",
+    "severity": "severe",
+    "duration_weeks": 12.9,
+    "duration_phrase": "several months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "yildiz:foot": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Yildiz out with foot injury as Juventus host Monza on Monday"
+  },
+  "title:yildizoutwithfootinjuryasjuventushostmonzaonmonday": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Yildiz",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "tosin:calf": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Tosin injury adds to Tottenham concerns as De Zerbi confirms calf pain at Hull"
+  },
+  "title:tosininjuryaddstotottenhamconcernsasdezerbiconfirmscalfpainathull": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Tosin",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:everyworddezerbisaidonnewtottenhaminjuryandwhyhedidntusemateusfernande": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalsbukayosakalikelytomissmanchesterunitedmatchaftermikelartetaupd": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "manage:unknown": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Patrik Schick's Absence Against Bremen Explained As Leverkusen Manage Injury Concerns"
+  },
+  "title:patrikschicksabsenceagainstbremenexplainedasleverkusenmanageinjuryconc": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Manage",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kevindebruynesinjurynotseriousitalianmediareportafternapolidraw": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Bruyne",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kevindebruyneoutvsfiorentinadoubtfulforatalanta": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Bruyne",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "painful:unknown": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Painful blow for Flick: Barcelona star forced off injured ahead of Atletico clash"
+  },
+  "tonali:unknown": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Van Hecke and Tonali ruled out of Spurs' trip to Hull City"
+  },
+  "title:vanheckeandtonaliruledoutofspurstriptohullcity": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Tonali",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "him:unknown": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Tonali Injury Update: Spurs Leave Him Out at Hull, Liverpool Next (14 December)"
+  },
+  "title:tonaliinjuryupdatespursleavehimoutathullliverpoolnext14december": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Leave Him",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romasnahuelmolinainjuredinderbydefeatleavingemmanuelelulliasonlyfitful": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Nahuel Molina",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:janpaulvanheckeandsandrotonaliinjuryupdateaftermissinghullvsspurs": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Sandro Tonali",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:esbenaknounvsmcalgerkickofftimetvchannelformh2hinjuriesalgerianligue1a": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "ferguson:unknown": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Lewis Ferguson out six to eight weeks with Bologna injury"
+  },
+  "title:lewisfergusonoutsixtoeightweekswithbolognainjury": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Lewis Ferguson",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 8,
+    "duration_phrase": "eight weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "head:concussion": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Manchester United: Head injury charity calls for temporary concussion subs after Ayden Heaven incident"
+  },
+  "title:manchesterunitedheadinjurycharitycallsfortemporaryconcussionsubsaftera": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Head",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "concussion",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lukebaunlikelyforleipzigdortmundaftermuscleinjury": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonatrainingconfirmspositiveinjurynews": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romafacedwithcrisisoutwideasnahuelmolinaisdeemedinjuredonlyemmanuelelu": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:psgturnattentiontoantonionusaafterlongterminjuriestodoueandkvaratskhel": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "carlos:quad": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Parma confirm Diego Carlos has suffered a low-grade pectineus muscle injury in his left thigh"
+  },
+  "title:parmaconfirmdiegocarloshassufferedalowgradepectineusmuscleinjuryinhisl": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Diego Carlos",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:augsburgvspaderbornkickofftimetvchannelformh2hinjuriesbundesligaallfoo": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "djen:unknown": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Bordalás confirms Djené and Carvajal out for Getafe at Real Sociedad"
+  },
+  "title:bordalsconfirmsdjenandcarvajaloutforgetafeatrealsociedad": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Djen",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:jonathantahsaysbayernmunichcannotblameinjuriesanymore": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:usmalgervsmcalgerkickofftimetvchannelformh2hinjuriesalgerianligue1allf": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hamburgersvwomenvsbayernmnchenkickofftimewheretowatchformh2hinjuries": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "tzimas:knee_other": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Hurzeler confirms Tzimas 'out for months' with knee injury"
+  },
+  "title:hurzelerconfirmstzimasoutformonthswithkneeinjury": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Tzimas",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:coreyrocchiccioliruledoutofnewzealandseriesasnathanlyonoverlooked": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Corey Rocchiccioli",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:debruynesankleinjurynotaconcernskyreportsafternapolimilan": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "molina:hamstring": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "title": "Roma's Nahuel Molina doubtful for Juventus after hamstring injury in derby loss"
+  },
+  "title:romasnahuelmolinadoubtfulforjuventusafterhamstringinjuryinderbyloss": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Nahuel Molina",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "hamstring",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:strasbourghoveraboverelegationzoneasessugoinjuryleavesbluecowithdilemm": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Essugo",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:nahuelmolinaoutforromavsjuventusafterderbyinjury": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Nahuel Molina",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cssfaxienvshammamlifkickofftimetvchannelformh2hinjuriestunisianligue1a": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kompanysbayernmunichlosetohoffenheimasbundesligacrisisdeepens": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:leverkusenvsfrankfurtkickofftimetvchannelformh2hinjuriesbundesligaallf": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:osasunavsvillarrealkickofftimetvchannelformh2hinjurieslaligaallfootbal": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:rocchiccioliruledoutofnzseriesaussiescallswepsonkuhnemannaslyonoverloo": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Rocchiccioli",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:noexcusesafterbayernslatestsetbacksayskompany": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonavsrealzaragozalamineyamaloutwithhamstringinjuryuntiljanuary": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:atleticomadridstartsleekanginvsvalenciaininjurycrunch": {
+   "first_seen": "2026-12-15T11:52:50.743488+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
