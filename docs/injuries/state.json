@@ -24729,6 +24729,334 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:arsenalinjuries102intitleseasonthemostineurope16december": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:premierleagueinjurycostsalarming378mbillexplained": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brightoncaptainlewisdunkcouldremainoutwithinjuryfornexttwogames": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalsfirstpremierleaguetitlein22yearscameatcostof102injuriesreportf": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "football:unknown": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "title": "Arsenal won title despite most injuries in Europe"
+  },
+  "title:arsenalwontitledespitemostinjuriesineurope": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Football",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalhadmostinjuriesineuropeastheywonpremierleaguetitle": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ligue1monacoextendparisbrunnerscontractuntil2030despiteinjury": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:espanyolspsgloaneegabrielmoscardoundergoesaclsurgery": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Gabriel Moscardo",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pedrogonalvesdoubtfulfornapoliclashwithmusclefatigue": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "muscle_general",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:backreallysoonliverpoolstarissuesinjuryupdatewhichllhavekopitesrejoici": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "dijk:knee_other": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "title": "Van Dijk to Miss Bournemouth Match Through Knee Injury"
+  },
+  "title:vandijktomissbournemouthmatchthroughkneeinjury": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:euroleagueround17injuryreportbesiktasruleoutfiveformilanclash": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:gasperinibannedfortwogamesmolinainjuredasromaprepareforjuventus": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Molina",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "hazlewood:unknown": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "title": "Josh Hazlewood ruled out of second New Zealand Test, replacement named"
+  },
+  "title:joshhazlewoodruledoutofsecondnewzealandtestreplacementnamed": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Josh Hazlewood",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:newsharrykanetakespositivestepinbayernmunichinjuryrecovery": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "isidor:unknown": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "title": "Sunderland News Today: Forest Draw, Isidor Injury and Palace Cup (16 December)"
+  },
+  "title:sunderlandnewstodayforestdrawisidorinjuryandpalacecup16december": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Isidor",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:havertzcouldbebayerns60manswertokanesinjurybuteberlcoolsanyjanuarymove": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Kane",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "through:unknown": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "title": "Lazio Full-Back Risks Missing Frosinone Game Through Injury"
+  },
+  "title:laziofullbackrisksmissingfrosinonegamethroughinjury": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Through",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:psgready70meurosforantonionusaafterkvaratskheliaanddoueinjuries": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:whypsghaveincludedinjureddesiredoueandkhvichakvaratskheliain2026interc": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:formerbarcelonadefenderrecallsemotionalmeetingwithlaportainjurystruggl": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernsmusialasidelinedbyinjury": {
+   "first_seen": "2026-12-16T16:50:13.555110+00:00",
+   "facts": {
+    "player": "Musiala",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
