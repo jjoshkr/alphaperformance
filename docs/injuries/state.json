@@ -25057,6 +25057,380 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:vanolihadnodoubtsonfiorentinasuccessafterknockingnapoliout": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:igormatanovioutwithafootinjurycouldfacestuttgart": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialsevillastarsuffersacltear": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "huijsen:unknown": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "title": "Real Madrid star to miss the club’s next two fixtures"
+  },
+  "title:realmadridstartomisstheclubsnexttwofixtures": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": "Huijsen",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "giovane:unknown": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "title": "Napoli suffer new injury setback as Giovane stretchered off"
+  },
+  "title:napolisuffernewinjurysetbackasgiovanestretcheredoff": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": "Giovane",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalwonpremierleaguedespiteeuropesworstinjurytoll": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolinjurylistwhenwillgravenberchvandijkandekitikebeback": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "huijsen:knee_other": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "title": "Dean Huijsen suffers right knee injury as Real Madrid lose key defender ahead of the end of 2026"
+  },
+  "title:deanhuijsensuffersrightkneeinjuryasrealmadridlosekeydefenderaheadofthe": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": "Dean Huijsen",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "karlobag:unknown": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "title": "Football injuries cost Europe's top five leagues €936 million, with Real Madrid leading clubs in the 2025/26 season"
+  },
+  "title:footballinjuriescosteuropestopfiveleagues936millionwithrealmadridleadi": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": "KarloBag",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brightoninjurynews5damagingabsencesbeforeathens": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:anotherheadacheformourinhorealmadridofficiallyconfirminjurytokeyplayer": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realavilavsrealmadridinjurynewsas1doubt3ruledoutand5unavailable": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernmunichplayersleavechristmaspartyearlyasharrykaneoffersinjuryupda": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalsstaggeringinjuryproblemslaidbareaftermikelartetasintervention": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:injuryendsrealmadridplayersyearasmourinhofacesadilemma": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalwontitlelastseasondespitehavingmostinjuriesineurope": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lewandowskiwouldhavebeenmorethanhappytohelpinjuryhitbayern": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:injuryendsrealmadridplayersyearleavingmourinhoinabind": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridconfirmdeanhuijsensinjury": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": "Dean Huijsen",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "hansen:unknown": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "title": "Obermair back for Paderborn, Hansen a doubt for Augsburg"
+  },
+  "title:obermairbackforpaderbornhansenadoubtforaugsburg": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": "Hansen",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalwonpremierleaguetitledespiteeuropesmostinjuriesindexshows": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalwonpremierleaguedespiteeuropehigh102injurieslastseason": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "fern:knee_acl": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "title": "Sevilla confirm Peque Fernández suffers ACL tear in right knee"
+  },
+  "title:sevillaconfirmpequefernndezsuffersacltearinrightknee": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": "Peque Fern",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:despiteinjuriespunditthinksbayernmunichpsgarecreamofchampionsleaguecro": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:philipplahmtellsbayernmunichtoimprovedespiteinjuryconcerns": {
+   "first_seen": "2026-12-16T23:50:36.308232+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
