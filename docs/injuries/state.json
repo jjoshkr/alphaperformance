@@ -25551,6 +25551,136 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:kompanybankingonstrengthtruthandgrowthamidbayerncrisis": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mancityputthreepastaustriaviennabutmissoutontopfour": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:karimadeyemistepsupforinjuredlamineyamalasbarcelonahitfourgamewinnings": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kompanyhintsatfreshbayerninjuryconcernsaheadofwerderclash": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:freshinjuryconcernsatbayernmunichlennartkarlleavestrainingafterjust30m": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "lahm:unknown": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "title": "Philipp Lahm doubts Vincent Kompany’s system at Bayern Munich"
+  },
+  "title:philipplahmdoubtsvincentkompanyssystematbayernmunich": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": "Philipp Lahm",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadriddressingroomholds31yearolddefenderinhighregarddespiteprolong": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridrockedbynewinjuryblowdeanhuijsenoutuntil2027": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": "Dean Huijsen",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolvsbournemouthnineplayersoutforcarabaocupquarterfinal": {
+   "first_seen": "2026-12-17T12:35:22.507546+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
