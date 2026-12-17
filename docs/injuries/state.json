@@ -25431,6 +25431,126 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "essombe:unknown": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "title": "Kenyan Premier League: Blow for Gor Mahia as striker Essombe ruled out for six weeks"
+  },
+  "title:kenyanpremierleagueblowforgormahiaasstrikeressomberuledoutforsixweeks": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "facts": {
+    "player": "Essombe",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 6,
+    "duration_phrase": "six weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:psgsufferdoubleinjuryblowasluisenriquerevealsstrategyforintercontinent": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:asatribereplacesbenmckinneyafterenglandinjurysetback": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:englandsufferinjuryblowaheadofsouthafricatestsasatribereplacesbenmckin": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "carmona:ankle": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "title": "Olga Carmona suffers serious ankle injury for PSG Women"
+  },
+  "title:olgacarmonasuffersseriousankleinjuryforpsgwomen": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "facts": {
+    "player": "Olga Carmona",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fleetwoodvevertoninjurynews1damagingabsence": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:juventustargetmancitysatnouriascabalinjuryshiftswinterprioritytoleftba": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "facts": {
+    "player": "Cabal",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:camavingajoinsrealmadridinjurylist": {
+   "first_seen": "2026-12-17T05:00:33.740138+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
