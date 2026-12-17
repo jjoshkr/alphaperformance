@@ -25681,6 +25681,472 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:injuryrobsliverpoolofanabsolutelygenerationaltalent": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridstardealtdevastatinginjurysetback": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadriddefendersuffersinjurysetbackundergoesimmediatesurgery": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sunderlandlatestxhakasufferssetback": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Xhaka",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "there:unknown": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "title": "‘There has been some contact’- Ruud Nijstad talks Barcelona and shares injury update"
+  },
+  "title:therehasbeensomecontactruudnijstadtalksbarcelonaandsharesinjuryupdate": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "There",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kompanywarnsofnewinjuryworriesforbayernbeforebremen": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "europe:unknown": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "title": "Real Madrid pay the heaviest price, Barcelona fourth: Europe’s injury bill nears €1 billion"
+  },
+  "title:realmadridpaytheheaviestpricebarcelonafourtheuropesinjurybillnears1bil": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Europe",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "emegha:hamstring": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "title": "Emegha out for weeks with Chelsea after hamstring injury"
+  },
+  "title:emeghaoutforweekswithchelseaafterhamstringinjury": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Emegha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "record:unknown": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "title": "Premier League Champions Arsenal Defy Record Injury Toll To Sit Six Points Clear"
+  },
+  "title:premierleaguechampionsarsenaldefyrecordinjurytolltositsixpointsclear": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Defy Record",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:vincentkompanyalludestomoreinjuryissuesaheadofwerderbrementilt": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "diouf:unknown": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "title": "Diouf injury confirmed ahead of Inter test against Lecce"
+  },
+  "title:dioufinjuryconfirmedaheadofintertestagainstlecce": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Diouf",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:olisekarlandluisdazindoubtforbayernagainstbremen": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalhadmostinjuriesineuropestopleaguesin202526": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:regislebrisissuesmajorsunderlandinjuryupdateaheadofcrystalpalaceclash": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialnewcastleunitedinjuryupdatemadepublicaheadofthisbrentfordmatch": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chelseabossxabialonsoprovidesoptimisticupdateonjoaopedroinjury": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernstartrioindoubtforwerderbremenclash": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:confirmedrealmadriddefenderundergoessurgerytodayafterinjuryrelapse": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:xabialonsogivesjoaopedroinjuryupdateaheadofastonvillaclashspeedline": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sunderlanddealtgranitxhakainjurysetbackaslebrisprovidessquadupdate": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Granit Xhaka",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "stach:unknown": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "title": "Anton Stach Injury: Improving ahead of Fulham clash"
+  },
+  "title:antonstachinjuryimprovingaheadoffulhamclash": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Stach",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ismaelsaibariresumesrunningwithbayernafteranklesurgery": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "ankle",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:premierleagueclubspaidover300mtoinjuredstarseyewateringcostoffootballs": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:serieainjurieswhataheavypricetopaytheseasons881casessofarcost125m": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "asencio:unknown": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "title": "From recovery to another setback: Raúl Asencio suffers fresh injury blow at Real Madrid"
+  },
+  "title:fromrecoverytoanothersetbackralasenciosuffersfreshinjuryblowatrealmadr": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Asencio",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:breakingralasencioinjuredagainatrealmadrid": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Asencio",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "nature:knee_other": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "title": "Real Madrid Confirms Nature of Dean Huijsen’s Knee Injury"
+  },
+  "title:realmadridconfirmsnatureofdeanhuijsenskneeinjury": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": "Nature",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:grassiafiorentinacrisisworsethanlastyearclubmustactinsidedressingroom": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chielliniandmarottamissoutonfederalcouncilseatsasjuveintermilanrelatio": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:andreacolombotorefereeromajuventusattheolimpicoonsaturday": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:isdebruynesitalianadventureovernapolisufferdoubleblow": {
+   "first_seen": "2026-12-17T19:34:36.042761+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
