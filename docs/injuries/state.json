@@ -26147,6 +26147,182 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:watchmcburnieruledoutforatleastthreetofourweeks": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": "McBurnie",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": "four weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sunderlandblowasskippersuffersinjurysetbackandsettomissfestiveperiod": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialatlticomadridannounceinjuryblow": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridstartobeabsentuntilfebruarythroughinjury": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "hjulmand:quad": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "title": "Morten Hjulmand out with thigh injury, misses Celta game"
+  },
+  "title:mortenhjulmandoutwiththighinjurymissesceltagame": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": "Morten Hjulmand",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:raulasenciosrealmadridcareerinseriousjeopardyashesuffersanotherserious": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manyknocksandbruisesfarkeoncalvertlewinsinjuryandmore": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": "Calvert-Lewin",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:serieainjuryscareclubsface125millioninoneseason": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:dominiccalvertlewininjuryupdateaheadofleedsunitedvsfulham": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": "Dominic Calvert-Lewin",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "bisseck:unknown": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "title": "Yann Aurel Bisseck Injury: Option for Lecce match"
+  },
+  "title:yannaurelbisseckinjuryoptionforleccematch": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": "Aurel Bisseck",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:alessandrobastoniinjuryavailableversuslecce": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": "Alessandro Bastoni",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ferramorimsmilanstillmissingfinishingzoneprecision": {
+   "first_seen": "2026-12-18T00:17:29.783302+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
