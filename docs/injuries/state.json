@@ -26775,6 +26775,112 @@
   "sportivo:unknown": {
    "first_seen": "2026-12-18T17:29:30.516656+00:00",
    "title": "Serie A injury scare: clubs face €125 million in one season"
+  },
+  "title:sakazubimendiarsenalinjuryupdateaheadofmanchesterunitedpremierleaguecl": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "delebashiru:unknown": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "title": "Dele-Bashiru limps off in Frosinone-Lazio, Frattesi comes on"
+  },
+  "title:delebashirulimpsoffinfrosinonelaziofrattesicomeson": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "facts": {
+    "player": "Dele-Bashiru",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonabossflickprovideslamineyamalinjuryupdate": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "facts": {
+    "player": "Lamine Yamal",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:guardiolareportsnofreshinjuryconcernsaheadofwestham": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:andoniiraolagivesvirgilvandijkinjuryupdateaheadoftottenhamhotspurvisit": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "facts": {
+    "player": "Virgil van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manchesterunitedruleoutjanuarymoveforrealmadridoutcastfollowinginjurys": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "barcola:ankle": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "title": "PSG's Barcola ruled out for several weeks with ankle injury"
+  },
+  "title:psgsbarcolaruledoutforseveralweekswithankleinjury": {
+   "first_seen": "2026-12-18T21:41:23.115251+00:00",
+   "facts": {
+    "player": "Barcola",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "ankle",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "several weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
