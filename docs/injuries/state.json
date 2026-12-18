@@ -26407,6 +26407,374 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:tottenhamcoachstandsbysolankesharesinjuryupdate": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:robertodezerbigivesfourplayertottenhamhotspurinjuryupdateaheadofliverp": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:leverkusenfrankfurtsaturdayleverkusenaremissingthreeplayers": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:virgilvandijkinjurylatestliverpoolcaptainimprovingasnewupdateemergesbe": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Virgil van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "virgil:unknown": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "title": "Andoni Iraola delivers mixed Liverpool injury update on Virgil van Dijk and Ryan Gravenberch ahead of Tottenham clash"
+  },
+  "title:andoniiraoladeliversmixedliverpoolinjuryupdateonvirgilvandijkandryangr": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Virgil",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:astonvillanews2injuryblowsasemeryrulesduoout": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "machida:unknown": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "title": "Conté and Machida doubtful for Hoffenheim vs Union Berlin"
+  },
+  "title:contandmachidadoubtfulforhoffenheimvsunionberlin": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Machida",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "lindelof:unknown": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "title": "Aston Villa News: Goretzka and Lindelof Out for Chelsea"
+  },
+  "title:astonvillanewsgoretzkaandlindelofoutforchelsea": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Lindelof",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:andoniiraolaprovidesvirgilvandijkinjuryupdateaheadofliverpoolvstottenh": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Virgil van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:eplpochettinogivesmanutdinjuryupdatesaheadofarsenalclash": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialbrentfordinjuryupdatemadepublicaheadofthisnewcastleunitedmatch": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "wood:hamstring": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "title": "Nottingham Forest’s Chris Wood out for up to three weeks with hamstring injury – Oliver Glasner"
+  },
+  "title:nottinghamforestschriswoodoutforuptothreeweekswithhamstringinjuryolive": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Chris Wood",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:aleksandarpavlovioutforbayernagainstwerderbremen": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "saka:knee_other": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "title": "Premier League Injury Report: Van Dijk Knee Concern, Saka Setback and Cunha Doubt Among Top 10 Weekend Worries"
+  },
+  "title:premierleagueinjuryreportvandijkkneeconcernsakasetbackandcunhadoubtamo": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Saka",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": 10,
+    "duration_phrase": "10 week",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:iraolarevealsliverpoolinjuryblowsaheadofspursclash": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "hermoso:unknown": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "title": "Gasperini: ‘Harsh’ two-game ban, Hermoso doubt for Juventus clash"
+  },
+  "title:gasperiniharshtwogamebanhermosodoubtforjuventusclash": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Hermoso",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:atlticomadridconfirmmortenhjulmandthighinjury": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Morten Hjulmand",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayerndealtshockinjuryblowaheadofwerderclash": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:zanettihailsworldclasszanioloandrevealsalabashelpamidudinesecrisis": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "sano:unknown": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "title": "Kaishu Sano ruled out of Mainz clash with Köln due to eye injury"
+  },
+  "title:kaishusanoruledoutofmainzclashwithklnduetoeyeinjury": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Kaishu Sano",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mainzconfirminjurysetbackaheadofklnclash": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:danielsvenssoninjurylatecallforleipzig": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": "Daniel Svensson",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:serieaunavailabilitiesinjuredandsuspendedplayersformatchday16": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:atleticomidfielderhjulmandtobesidelinedforthreeweekswithmuscleinjuryre": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "muscle_general",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "sportivo:unknown": {
+   "first_seen": "2026-12-18T17:29:30.516656+00:00",
+   "title": "Serie A injury scare: clubs face €125 million in one season"
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
