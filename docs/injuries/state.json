@@ -27465,6 +27465,312 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:raphinhadedicatesbarcelonagoaltoinjuredteammate": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:breakingmilandefendermariogilasuffersseasonendingkneeinjury": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:acmilandefendermariogilasuffersgruesomelookingkneeinjury": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "gila:knee_acl": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "title": "Milan confirm worst Mario Gila injury with complete rupture of patellar tendon"
+  },
+  "title:milanconfirmworstmariogilainjurywithcompleteruptureofpatellartendon": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milangoalkeepermaignangilawouldnthavebeeninjurediftherefereedidhisjob": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:carnevalijuventushaveneverdoubtedspalletticlubchangedtoomanytimes": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manchesterunitedblamepremierleagueforlenyyoroinjury": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Leny Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milanstumbleonanightofinjuriesandvarascomotakeapreciouspoint": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:raulasenciosuffersfreshinjuryblowasmanchesterunitedpullplugonjanuarymo": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Raul Asencio",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:absolutelyawfulfansreacttostomachchurningkneeinjuryasacmilanstarleftwr": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:alexscottheadinjurynotabigconcernbournemouthboss": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "concussion",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:eduexpsitosuffersaclavicleinjuryinespanyolsmestallawin": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "shoulder",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:watchgilastretcheredoffthepitchaftersufferinghorrorinjuryinmilancomo": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:gilasuffersnastyinjuryinmilanvcomorossoneridefendercarriedoffonstretch": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milanfearformariogilaaftercaqueretchallengeleaveshimwithleftkneeinjury": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:predictingevertonsxivsnottinghamforestashackneyinjurynewsemerges": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mariogilastretcheredoffinagonyasmilanfearforseriousinjury": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:whydidvirgilvandijkmissliverpoolvstottenhampremierleagueclash": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:haalandseesoffhulldespitescareafterdonnarummaerror": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "martinelli:unknown": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "title": "Arteta provides injury update on Martinelli and Hincapie"
+  },
+  "title:artetaprovidesinjuryupdateonmartinelliandhincapie": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Martinelli",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "rowe:unknown": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "title": "Emile Smith Rowe Injury: Misses Leeds clash"
+  },
+  "title:emilesmithroweinjurymissesleedsclash": {
+   "first_seen": "2026-12-19T20:58:31.671891+00:00",
+   "facts": {
+    "player": "Smith Rowe",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
