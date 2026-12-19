@@ -27771,6 +27771,240 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:maignanblamestherefereeforgilasinjuryatacmilan": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "nine:unknown": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "title": "Nine Players Could Miss Arsenal vs Manchester United Premier League Clash"
+  },
+  "title:nineplayerscouldmissarsenalvsmanchesterunitedpremierleagueclash": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": "Nine",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bloodyscenespoilsbarcelonasnightworryinginjuryforflicksgoalkeeper": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:spurscryingoutforagoalscorerandapenalty": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bloodyscenespoilsbarcelonasbignightworryinginjuryforflicksgoalkeeper": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "accidental:knee_other": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "title": "Barcelona Replaces Joan Garcia After Accidental Knee Injury"
+  },
+  "title:barcelonareplacesjoangarciaafteraccidentalkneeinjury": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": "Accidental",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "facial:unknown": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "title": "Joan Garcia Leaves Barcelona Match After Facial Injury"
+  },
+  "title:joangarcialeavesbarcelonamatchafterfacialinjury": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": "After Facial",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "garcia:unknown": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "title": "Joan Garcia picks up facial injury after collision with Cubarsi in Barca-Sociedad"
+  },
+  "title:joangarciapicksupfacialinjuryaftercollisionwithcubarsiinbarcasociedad": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": "Joan Garcia",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "bloody:unknown": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "title": "Bloody injury hands Barcelona star a golden opportunity"
+  },
+  "title:bloodyinjuryhandsbarcelonastaragoldenopportunity": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": "Bloody",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joangarcainjurylivakovireplacesbarcelonagoalkeeper": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:blowforamorimmilannewcomerruledoutfortherestoftheseasonwithaseriousinj": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:friendlyfirebarcelonagoalkeepersuffersinjuryaftercollisionwithteammate": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mariogilarupturespatellartendonmilanconfirmtheinjury": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:raulasenciosinjurycurseishurtingrealmadridinmorewaysthanone": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": "Raul Asencio",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "alhassane:unknown": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "title": "Rahim Alhassane Injury: Ruled out for Fiorentina tilt"
+  },
+  "title:rahimalhassaneinjuryruledoutforfiorentinatilt": {
+   "first_seen": "2026-12-19T23:49:03.108786+00:00",
+   "facts": {
+    "player": "Rahim Alhassane",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
