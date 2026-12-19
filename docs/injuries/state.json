@@ -27085,6 +27085,168 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "williamsbarnett:unknown": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "title": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'"
+  },
+  "title:spurslatestwilliamsbarnetttomissliverpoolgamewithfatigue": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": "Williams-Barnett",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:laligalookmanbackinatleticotrainingafterinjurylayoff": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:laligalookmanresumesatleticomadridtrainingafterinjurylayoff": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:thepeopleinfootballwithamissiontosavelives": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mancityinjurylatestasenzomarescagivespositiveupdatebeforehull": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mancityvshullcityinjuryupdatestigersdealtamajorinjuryblow": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:footballsanotomissleaguegameformainzfor1sttimeduetoeyeinjury": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": "Sano",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manutdspochettinoblamespremierleagueoveryoroinjury": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": "Yoro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "watkins:unknown": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "title": "Watch: Emery's injury update on Watkins"
+  },
+  "title:watchemerysinjuryupdateonwatkins": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": "Watkins",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:atlticomadridquartetmisstrainingbeforeceltavigo": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:zaccagniandnunotavaresindoubtforlazioatfrosinone": {
+   "first_seen": "2026-12-19T11:38:54.657067+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
