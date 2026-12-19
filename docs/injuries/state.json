@@ -27247,6 +27247,224 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:alvarezstilloutforatlticomadridwithfootinjury": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:simeonetalksopportunitiesdefendinginjuriesbeforeceltavisit": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:amardediinjurynewcastledefendermissesbrentfordtrip": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:borjaiglesiasfeelsdiscomfortagainandmissestheceltasquad": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:unaiemeryconfirmsdoubleastonvillainjuryblowaheadofchelsea": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "carlos:knee_other": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "title": "Kevin Carlos ruled out of Cagliari trip to Torino with knee problem"
+  },
+  "title:kevincarlosruledoutofcagliaritriptotorinowithkneeproblem": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": "Kevin Carlos",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:julinlvarezoutagainstceltaatlticoinjuryblow": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:unitedaddinjurypreventionspecialistsilviatuyavinastopochettinosstaffbe": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonareceivehugeinjuryupdate": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolcaptainvandijkruledoutastottenhamvisitanfield": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": "Van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mangala:unknown": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "title": "Orel Mangala Injury: Late call against Levante"
+  },
+  "title:orelmangalainjurylatecallagainstlevante": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": "Orel Mangala",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:yuriberchichedoubtfulforbetisafterterzicsprecaution": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:andoniiraolaexplainshowgiovannileonihugoekitikeandconorbradleyinjuries": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manutdsofficialsocialmediasharemajorinjuryupdateoutofcarringtononeveof": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mariohermosodoubtfulforromaclashwithjuventusafterknock": {
+   "first_seen": "2026-12-19T16:40:21.586475+00:00",
+   "facts": {
+    "player": "Mario Hermoso",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
