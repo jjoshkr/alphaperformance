@@ -26881,6 +26881,210 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:glasnerprovidesforestinjuryupdate": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:howeoninjuriesprogressandisakaheadofspursclash": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalaceinjurynews3freshblowsbeforesunderland": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brentfordinjurynewskeithandrewsrevealsjannikschustersurgeryinlatestbee": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:dortmundmdrickenpraiseskovacasinjuryhitdortmundtopbundesliga": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "rrahmani:unknown": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "title": "Amir Rrahmani Injury: Absent versus Atalanta"
+  },
+  "title:amirrrahmaniinjuryabsentversusatalanta": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": "Amir Rrahmani",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:simeonefacesinjuryconcernsaheadofatlticomadridstriptoceltavigo": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:spursforwardsuffersfreshinjurysetback": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manutdhavefourinjuryissuesaheadofarsenalgame": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manchesterunitedruleoutjanuarymoveforrealmadriddefenderasencioafterinj": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:aleksandarpavlovioutforbayernmunichvswerderbremen": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "frimpong:hamstring": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "title": "Frimpong ruled out with hamstring injury"
+  },
+  "title:frimpongruledoutwithhamstringinjury": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": "Frimpong",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:oppositioninsightformilancomoforminjuriespredictedxiandmore": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayerndealtshocksetbackaheadofwerderclash": {
+   "first_seen": "2026-12-19T04:21:53.750622+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
