@@ -28459,6 +28459,178 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "gruesome:knee_other": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "title": "Milan Defender Mario Gila Out for the Season After Gruesome Knee Injury Against Como"
+  },
+  "title:milandefendermariogilaoutfortheseasonaftergruesomekneeinjuryagainstcom": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": "After Gruesome",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:from120injuriestoasuddenturnaroundhowdidmourinhoandhistrustedmenendrea": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:anothercollapseandaworryinginjurypalaceruelatestcostlyfinale": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mandragorawithsuspectedstrainaftertorinoswin": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milaneyeingnapolisrrahmaniandthreeothertargetsaftergilainjury": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:acmilansgilaoutforrestofseasonafterkneeoperation": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:desperateurgetocastblameforgilainjurywillnothelpacmilandefenderovernex": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 51.6,
+    "duration_phrase": "12 months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:andoniiraolaprovidespositiveliverpoolinjuryupdateafterspurswin": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:acmilandefendergilaruledoutforrestofseasonafterkneesurgery": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:stretchedsunderlandsuffermoreinjurywoebeforecrystalpalaceclash": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:maxencecaqueretreceivesdeaththreatsafterapologisingtoinjuredmilandefen": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brentfordsmilambotoundergosurgeryafteraclinjury": {
+   "first_seen": "2026-12-20T21:14:12.402257+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
