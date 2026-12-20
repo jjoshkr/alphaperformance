@@ -28231,6 +28231,234 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:milanconfirmsuccessfulgilasurgeryasintersendwellwishes": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:gilabreakssilenceafterhorrorkneeinjuryiwillalwaysbeoneofyou": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:forestwintoleapfrogevertondespitelatescares": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonastarpostsakeyupdateafterinjuryvssociedadimmorethanhandsometha": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:marcusrashfordsettostartformanutdatarsenalsfterhipinjurylayoffreports": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hip",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:yerryminagoesoffinjuredintorinocagliariafter40minutes": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "with:unknown": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "title": "Sunderland Face Crystal Palace With Major Injury Concerns"
+  },
+  "title:sunderlandfacecrystalpalacewithmajorinjuryconcerns": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": "With",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mariogilahassurgerysixtotenmonthsoutformilan": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 43.0,
+    "duration_phrase": "ten months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolu21bosspleasedwithgiovannileoniprogressasplayerplaysfirst90mi": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:caqueretdeaththreatsaftergilainjuryandapologytomilandefender": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sunderlanddealtfreshmajordoubleinjuryblowascrisisdeepensforblackcats": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pedrogonalvesinjuredinfiorentinasclashwithbologna": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mariogilasseriousinjuryatmilancouldcomplicatethepotentialsigningofendr": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milanconsiderrrahmaniaftergilainjurywithfirstnapolitalksexpectedtoday": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:acmilanconfirmdevastatingnewsaftermariogilasuffersseriouskneeinjury": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:newcastleuniteddealtfreshinjuryconcernaskeymanspottedlimpingoutofbrent": {
+   "first_seen": "2026-12-20T16:59:01.306075+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
