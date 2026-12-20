@@ -28005,6 +28005,98 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:alanshearerseessilverliningofinjurytobayernmunichstarharrykane": {
+   "first_seen": "2026-12-20T04:01:58.919221+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mariogilainjuryseriouskneedamagesidelinesmilanstar": {
+   "first_seen": "2026-12-20T04:01:58.919221+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lyonshunnedasaustraliasrocchiccioliruledoutofnewzealandseries": {
+   "first_seen": "2026-12-20T04:01:58.919221+00:00",
+   "facts": {
+    "player": "Australia Rocchiccioli",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "sparks:unknown": {
+   "first_seen": "2026-12-20T04:01:58.919221+00:00",
+   "title": "Joan García Sparks Injury Concerns at Barcelona"
+  },
+  "title:joangarcasparksinjuryconcernsatbarcelona": {
+   "first_seen": "2026-12-20T04:01:58.919221+00:00",
+   "facts": {
+    "player": "Sparks",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "battle:unknown": {
+   "first_seen": "2026-12-20T04:01:58.919221+00:00",
+   "title": "Martin Odegaard Opens Up on Mental Battle During Arsenal Injury Nightmare"
+  },
+  "title:martinodegaardopensuponmentalbattleduringarsenalinjurynightmare": {
+   "first_seen": "2026-12-20T04:01:58.919221+00:00",
+   "facts": {
+    "player": "Mental Battle",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:whosmissingvandijkruledoutofliverpoolsclashwithtottenham": {
+   "first_seen": "2026-12-20T04:01:58.919221+00:00",
+   "facts": {
+    "player": "Van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
