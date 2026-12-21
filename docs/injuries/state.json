@@ -28737,6 +28737,214 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:injuredbayernstartakesnextstepforwardinrecovery": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernmunichceodreesenshutsdownmaxeberloverharrykanecrisis": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "massive:unknown": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "title": "Massive Injury Forces Milan to Pivot on the Market"
+  },
+  "title:massiveinjuryforcesmilantopivotonthemarket": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": "Massive",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:matthuswarnsbayernagainstjanuarymoveforhavertzashebacksinjuredstarstor": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:horrorkneeinjurycanpushnikolamilenkovicclosertonottinghamforestexit": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "scuffet:unknown": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "title": "Scuffet injured: Confente gets his chance in goal at Pisa"
+  },
+  "title:scuffetinjuredconfentegetshischanceingoalatpisa": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": "Scuffet",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milaneyenewdefensivesigningaftergilasinjurytiagogabrielandganiouonther": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manchesterunitedhandedshockinjuryscareafterarsenaldefeatasnewfootageem": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "james:unknown": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "title": "Xabi Alonso provides Chelsea injury update on Reece James, Jamie Gittens and Jorrel Hato ahead of Aston Villa clash"
+  },
+  "title:xabialonsoprovideschelseainjuryupdateonreecejamesjamiegittensandjorrel": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": "Reece James",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:jurgenklinsmannbacksbayernmunichtoconsidermanutdforwardjoshuazirkzeeas": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:victorosimheniskanesinjuryajanuaryopeningatbayern": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": "Kane",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bradleyandgomezinjuryupdate": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:alanshearercallsharrykanesinjuryahugeblowforbayernbutarestforengland": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": "Harry Kane",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:evertonshikarukitagawaoutofhospitalafterneckinjuryscareinwsl": {
+   "first_seen": "2026-12-21T14:32:12.299897+00:00",
+   "facts": {
+    "player": "Hikaru Kitagawa",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
