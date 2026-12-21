@@ -28945,6 +28945,364 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:athleticclubloseruizdegalarretatoinjuryagainstbetis": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Ruiz",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "gerli:quad": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Cremonese lose Gerli to a thigh muscle injury"
+  },
+  "title:cremoneselosegerlitoathighmuscleinjury": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Gerli",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lebrisprovidesinjuryupdateaheadofpalacetrip": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "galarreta:unknown": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Athletic Loses Galarreta to Injury Against Real Betis"
+  },
+  "title:athleticlosesgalarretatoinjuryagainstrealbetis": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Galarreta",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonacouldterminateandreaschristensenscontractoverinjuryproblemsre": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:athleticclubdealtinjuryblowvsrealbetis": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milansoundoutleccefortiagogabrielaftergilainjury": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonadefendersinjuryproblemsputmillionsinbonusesandhisfutureatrisk": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:laziosuffermajorinjuryblowaheadofitaliansupercupfinalagainstinter": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:klarabhlinjuredinhamburgandoutforweekswithbayern": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mbeumo:unknown": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Bryan Mbeumo limps out of the Emirates as bottom-placed Man United fear new injury blow"
+  },
+  "title:bryanmbeumolimpsoutoftheemiratesasbottomplacedmanunitedfearnewinjurybl": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Bryan Mbeumo",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "ache:unknown": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Ragnar Ache suffers fresh injury blow at FC Koln"
+  },
+  "title:ragnarachesuffersfreshinjuryblowatfckoln": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Ragnar Ache",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chivuweknowthenarrativearoundintertherehavebeenmanyinjuriesbuttheyaren": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:klarabhlsustainsmuscletendoninjury": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "price:unknown": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Price withdraws from 2027 Premier League Darts"
+  },
+  "title:pricewithdrawsfrom2027premierleaguedarts": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Gerwyn Price",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:premierleagueinjurieslatestinjurynewsupdatessuspensions": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romainjuryupdatemanciniwesleyandpellegrini": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "trossard:unknown": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Arteta provides an update on Trossard’s injury"
+  },
+  "title:artetaprovidesanupdateontrossardsinjury": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Trossard",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mateta:unknown": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Crystal Palace 'devastated' as true extent of Jean-Philippe Mateta injury revealed"
+  },
+  "title:crystalpalacedevastatedastrueextentofjeanphilippematetainjuryrevealed": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Jean-Philippe Mateta",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:frankudogietobeassessedafterbeingforcedoffinjured": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "scott:unknown": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Bournemouth head to Spurs winless in six after Coventry’s late header and a Scott injury"
+  },
+  "title:bournemouthheadtospurswinlessinsixaftercoventryslateheaderandascottinj": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Scott",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:injuriesriskdousingpsgchampionsleaguedreamofferinghopetorivals": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "bigas:unknown": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "title": "Bigas suffers another injury setback against Alavés"
+  },
+  "title:bigassuffersanotherinjurysetbackagainstalavs": {
+   "first_seen": "2026-12-21T22:25:37.740461+00:00",
+   "facts": {
+    "player": "Bigas",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
