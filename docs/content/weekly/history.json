@@ -96,5 +96,19 @@
  {
   "week": "2026-W51",
   "pattern": "myth_bust"
+ },
+ {
+  "week": "2026-W52",
+  "pattern": "before_after_test",
+  "player_key": "barcola",
+  "titles": [
+   "Barcola 발목 부상 반응",
+   "S&C · 측정 before/after (10m 스프린트, 점프 높이)",
+   "Rehab · 어디·무슨 근육 (해부 설명 + 시연)"
+  ]
+ },
+ {
+  "week": "2026-W52",
+  "pattern": "anatomy_explainer"
  }
 ]
