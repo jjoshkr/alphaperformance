@@ -29657,6 +29657,176 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:virgilvandijkpicturedatliverpooltrainingbutinjurydoubtsstilllinger": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "chukwueze:hip": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "title": "Chukwueze out with hip surgery, back in February for Milan"
+  },
+  "title:chukwuezeoutwithhipsurgerybackinfebruaryformilan": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": "Chukwueze",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "hip",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:scaronidiscussesgilasinjurychangeinjanuaryplansandmilansscudettohopes": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:atlticomineirorecorded35injurylayoffsin2026withvictorhugoleadingatfour": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mina:calf": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "title": "Cagliari confirm Yerry Mina soleus injury; Kevin Carlos trains individually"
+  },
+  "title:cagliariconfirmyerryminasoleusinjurykevincarlostrainsindividually": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": "Yerry Mina",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chelseamidfielderfacingmonthsoutafterseriousinjuryblow": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mina:unknown": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "title": "Yerry Mina injured again: he goes off against Torino"
+  },
+  "title:yerryminainjuredagainhegoesoffagainsttorino": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": "Yerry Mina",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:gartenmannmissessampdoriaveronaafteronematchban": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sunderlanddealtinjuryblowaheadofevertonasstarmanstruckdownandseveralpl": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "saelemakers:unknown": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "title": "Milan, Rabiot wants to face Monza: injury update on Saelemakers and Chukwueze"
+  },
+  "title:milanrabiotwantstofacemonzainjuryupdateonsaelemakersandchukwueze": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": "Saelemakers",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridtopseuropeanclubsininjurylossesdyallashoot": {
+   "first_seen": "2026-12-22T20:43:30.874693+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
