@@ -29423,6 +29423,240 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:atlticosinjurycountsoars80to92secondhighestinlaliga": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hellbebacksoonagentsayssunderlandstarpayingpriceforplayingthroughinjur": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "cucurella:unknown": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "title": "McFarlane provides injury updates on Cucurella, Sanchez and Fofana"
+  },
+  "title:mcfarlaneprovidesinjuryupdatesoncucurellasanchezandfofana": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": "Cucurella",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernstarscouldlosebonusesiftheymissthetopthree": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "willian:unknown": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "title": "Enzo Maresca issues Estevao Willian injury update"
+  },
+  "title:enzomarescaissuesestevaowillianinjuryupdate": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": "Estevao Willian",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:beatpradosseriouskneeinjuryatathleticbilbao": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolinjurylatestvirgilvandijkryangravenberchandmore": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:matetainjuryupdate75flagforarsenalaftersunderlandscare22december": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonahopefulofwelcominginjuredmidfielderbackintimeforosasunaclash": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "akinsanmiro:unknown": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "title": "Serie A: Monza coach admits concern over Akinsanmiro's injury"
+  },
+  "title:serieamonzacoachadmitsconcernoverakinsanmirosinjury": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": "Akinsanmiro",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:punditwarnsbayernmunichstarharrykanenottorushbackfrominjury": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "dalot:unknown": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "title": "Cunha, Mount and Dalot ruled out"
+  },
+  "title:cunhamountanddalotruledout": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": "Dalot",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "leaves:unknown": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "title": "Betis Scores as Galarreta Leaves Injured Against Athletic"
+  },
+  "title:betisscoresasgalarretaleavesinjuredagainstathletic": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": "Galarreta Leaves",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:rolandomandragoraandardianismajliinjuredattorino": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": "Ardian Ismajli",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "amid:unknown": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "title": "Akinsanmiro Scores First Serie A Goal as Monza Beat Venezia Amid Injury Concern"
+  },
+  "title:akinsanmiroscoresfirstserieagoalasmonzabeatveneziaamidinjuryconcern": {
+   "first_seen": "2026-12-22T13:39:55.630681+00:00",
+   "facts": {
+    "player": "Venezia Amid",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
