@@ -29303,6 +29303,126 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:chelseainjurynewscolwillbannedforcoventrybyfifthbooking22december": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ruizdegalarretainjuredasbetisscoreagainstathletic": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "facts": {
+    "player": "Galarreta",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "prados:knee_acl": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "title": "Beñat Prados faces likely ACL tear after Betis clash"
+  },
+  "title:beatpradosfaceslikelyacltearafterbetisclash": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "facts": {
+    "player": "Prados",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:moyesinjuryupdateongrealishalcarazandcoleman": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "facts": {
+    "player": "Grealish",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joopedroisbackonchelseasbenchafterlonginjury": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mariogilaundergoeskneesurgeryafterseriousinjuryleavingmilanwithoutakey": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "facts": {
+    "player": "Mario Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ryanflamingoonacmilanslistbaftergilasinjury": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "kuhnemann:unknown": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "title": "Lyon back in Test selection frame after Kuhnemann injured"
+  },
+  "title:lyonbackintestselectionframeafterkuhnemanninjured": {
+   "first_seen": "2026-12-22T05:54:46.488915+00:00",
+   "facts": {
+    "player": "Kuhnemann",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
