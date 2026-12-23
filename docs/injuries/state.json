@@ -30045,6 +30045,310 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:crystalpalacesuffermassiveinjuryblowaheadofarsenalclash": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Suffer Massive",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:iakiwilliamsmissesracingmatchafterbetisredcard": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "hull:unknown": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "title": "Sergej Jakirovic confirms Hull City star ruled out of Liverpool game"
+  },
+  "title:sergejjakirovicconfirmshullcitystarruledoutofliverpoolgame": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Hull",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mateta:hamstring": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "title": "Crystal Palace’s Jean-Philippe Mateta out several weeks with hamstring injury"
+  },
+  "title:crystalpalacesjeanphilippematetaoutseveralweekswithhamstringinjury": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Jean-Philippe Mateta",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "several weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalacedealtmajorinjuryblowaheadofarsenalclash": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:dutchghanaianbrianbrobbeyruledoutofsunderlandsnextthreegamesafterfresh": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Dutch-Ghanaian Brian Brobbey",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sunderlandsbrobbeysufferssignificantinjurysetback": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Brobbey",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brianbrobbeyruledoutforsunderlandsnextthreegamesafterfreshinjurysetbac": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Brian Brobbey",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "davis:hamstring": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "title": "Keinan Davis ruled out of Udinese-Atalanta with hamstring injury"
+  },
+  "title:keinandavisruledoutofudineseatalantawithhamstringinjury": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Keinan Davis",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:profileinjuryhaltspavelulcsprogressatlyon": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sunderlandstrikerbrobbeysufferssignificantinjuryblow": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Brobbey",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lfcinjuryupdatevandijkgravenberchleonibradleyandekitike": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "christmas:unknown": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "title": "Wolves suffer Christmas injury blow as defender ruled out"
+  },
+  "title:wolvessufferchristmasinjuryblowasdefenderruledout": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Christmas",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "italiana:unknown": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "title": "Inter postpone Dimarco tests after Supercoppa Italiana injury withdrawal"
+  },
+  "title:interpostponedimarcotestsaftersupercoppaitalianainjurywithdrawal": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Supercoppa Italiana",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:acmilantargetlensdefenderismaeloganiouasgilasinjuryreplacementreports": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kenanyildizonpsgsradartheyaskabouthisinjury": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:gabbiaandsaelemaekerscontinueinjuryrecoveryatmilanelloduringmilanbreak": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:1221injuriesinoneseasonlaligatopseuropesleagues": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milanidentifythreedefensivetargetsincludingghilarditiagogabrielandsing": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "kluivert:hamstring": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "title": "Barca Atletic star Shane Kluivert suffers relapse of hamstring injury, sidelined for another two months - reports"
+  },
+  "title:barcaatleticstarshanekluivertsuffersrelapseofhamstringinjurysidelinedf": {
+   "first_seen": "2026-12-23T18:47:19.582268+00:00",
+   "facts": {
+    "player": "Shane Kluivert",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "severe",
+    "duration_weeks": 8.6,
+    "duration_phrase": "two months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
