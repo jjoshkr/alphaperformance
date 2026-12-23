@@ -29901,6 +29901,150 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "juanmi:unknown": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "title": "LaLiga blocks Getafe from using Juanmi's injury wage relief"
+  },
+  "title:laligablocksgetafefromusingjuanmisinjurywagerelief": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": "Juanmi",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:abillioneurosofpainrealmadridthebiggestvictimsandspaintheinjurycapital": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonayoungstersuffersinjuryrelapseandfacestwomoremonthsout": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolsquadlatestforhullclashasinjuriesandillnessreducenumbersintra": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joanlaportavisitsinjuredbarcelonastarinhospitalfollowingnosefracture": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:twelveplayerscouldmissevertonvssunderlandasdavidmoyesdealtblowaheadofn": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:claudiolotitoequalssergiocragnottis7trophiesatlazioonlyserieatitlemiss": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridlose521mtoinjuriesastopfiveleagueshitrecord9363m": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridleadeuropewith521minjurybillaslaligahitsrecord1221injuries": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:psgchasechampionsleaguethreepeatin2027afterlosingkvaratskheliaanddouto": {
+   "first_seen": "2026-12-23T09:40:09.299337+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
