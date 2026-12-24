@@ -30529,6 +30529,98 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:doubleinjuryblowforsunderlandgranitxhakaandbrianbrobbeyruledoutofevert": {
+   "first_seen": "2026-12-24T09:56:22.891704+00:00",
+   "facts": {
+    "player": "Brian Brobbey",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "suffer:unknown": {
+   "first_seen": "2026-12-24T09:56:22.891704+00:00",
+   "title": "Crystal Palace Suffer Big Injury Blow Ahead Of Arsenal Clash"
+  },
+  "title:crystalpalacesufferbiginjuryblowaheadofarsenalclash": {
+   "first_seen": "2026-12-24T09:56:22.891704+00:00",
+   "facts": {
+    "player": "Suffer",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "stamenic:unknown": {
+   "first_seen": "2026-12-24T09:56:22.891704+00:00",
+   "title": "Swansea City confirm major Marko Stamenic blow ahead of Wolves showdown"
+  },
+  "title:swanseacityconfirmmajormarkostamenicblowaheadofwolvesshowdown": {
+   "first_seen": "2026-12-24T09:56:22.891704+00:00",
+   "facts": {
+    "player": "Marko Stamenic",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:stayfocusedandbestrongmentallybarcelonasroonybardghjitoldhecancomeback": {
+   "first_seen": "2026-12-24T09:56:22.891704+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:watchroseconfirmsnofreshinjuryconcernsforbournemouth": {
+   "first_seen": "2026-12-24T09:56:22.891704+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:matetaoutforsomeweekswhilestrandlarsenalsoinjured": {
+   "first_seen": "2026-12-24T09:56:22.891704+00:00",
+   "facts": {
+    "player": "Mateta",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
