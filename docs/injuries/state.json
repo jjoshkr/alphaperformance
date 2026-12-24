@@ -30349,6 +30349,186 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:profileethanmbappspathremainspittedevenintheabsenceofinjuriesthathadha": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ulissesgarciaminoradductorinjurybackforbrest": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "groin",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "haaland:unknown": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "title": "Enzo Maresca on Erling Haaland selection headache and double injury update ahead of Newcastle"
+  },
+  "title:enzomarescaonerlinghaalandselectionheadacheanddoubleinjuryupdateaheado": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": "Erling Haaland",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brightonandhovealbionbossgiveskeyinjuryupdates": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:beatpradosanotheracltear14inlaligainfivemonths": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_acl",
+    "severity": "severe",
+    "duration_weeks": 21.5,
+    "duration_phrase": "five months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalacerevealmajorinjuryblowaheadofarsenalshowdown": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:benjaminseskocarlosbalebalenyyoroandmanuelugartereportedlyoutformanche": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mastantuono:unknown": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting"
+  },
+  "title:mastantuonoworryseesfiorentinaandrealmadridhavecrisismeeting": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": "Franco Mastantuono",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:opiniondidarsenalrushdavidrayabackfrominjurytoosoon": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalacesjeanphilippematetaoutforseveralweekswithhamstringinjury": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": "Jean-Philippe Mateta",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "several weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:slotconfirmskonateinjury": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": "Konate",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "andoni:unknown": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "title": "‘He is not far away’ – Andoni Iraola has great news on long-term Liverpool injury absentee"
+  },
+  "title:heisnotfarawayandoniiraolahasgreatnewsonlongtermliverpoolinjuryabsente": {
+   "first_seen": "2026-12-24T01:13:47.980473+00:00",
+   "facts": {
+    "player": "Andoni",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
