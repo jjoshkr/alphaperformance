@@ -51,3 +51,14 @@
 
 ### 아직 비어 있는 자리 (원우 님/혜성 님이 채우면 바로 살아남)
 - `site/videos/` 히어로 루프, 타일 클립(`<video data-lazy data-src=…>` 주석 위치), `site/img/coach.jpg`, 상품 사진(`products.json`의 `image`), 릴스 썸네일+URL(홈 From the reels, 샵 Video clip), 파트너 구매 링크(`buy_url`의 REPLACE), 가격(`price`).
+
+## v3.2 — 단계 시스템 네이밍 (2026-12-24)
+GDWEB 벤치마크(연세오케이정형외과 "6단계 OK CHANGE 시스템", 티케이병원 "수술→재활→일상 복귀")에서 가져온 원칙: 과정에 이름을 붙여 고정 섹션으로 보여준다.
+
+| 이름 | 뜻 | 사이트 위치 |
+|---|---|---|
+| **The 0·21·42 Method** | 스피드 프로그램 전체 시스템. 같은 테스트 3종(First 3 Steps Test 10 m · 30 m · 외발 홉)을 day 0·21·42에 반복 | `/programs/#plan` 섹션 제목 + `.gates` 타임라인(Gate 0 Baseline · Gate 21 Mid-check · Gate 42 Retest), 히어로 facts, trust 스트립, What you get, 마지막 CTA |
+| **Push → Cut → Fly** | 6주를 3페이즈로. Push(1–2주 가속·접지) · Cut(3–4주 감속·방향전환) · Fly(5–6주 최고속도) | 페이즈 카드 h3 + `.sub` 부제, 주차 카드 라벨(`Push · Week 1`), 홈 STEP 01·프로그램 카드·드릴 타일 |
+| **Return-to-Sprint Ladder** | 재활 가이드 공통 프레임. Load → Build → Sprint, 단계 사이 pass/fail gate | `/programs/#rehab` 리드 문장 + 3개 카드, 홈 재활 타일·STEP 02·드릴 타일(“Ladder rung 2 · Build”), about 원칙 02 |
+
+규칙: 새 콘텐츠·PDF·릴스 캡션에서도 같은 이름을 쓴다. "Phase 1/2/3"만 단독으로 쓰지 말고 Push/Cut/Fly 또는 Load/Build/Sprint를 붙인다. CSS는 `site.css` 맨 아래 "v3.2" 블록(`.gates`, `.gate`, `.ladder`, `.phase .sub`).

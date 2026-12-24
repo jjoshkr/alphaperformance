@@ -2,6 +2,11 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-24 (Claude Code) — 단계 시스템 네이밍 적용 (사이트 v3.2)
+- 혜성 님 선택: GDWEB 적용 포인트 중 "단계 시스템 네이밍"부터. 이름 고정: **The 0·21·42 Method**(Gate 0·21·42) + **Push → Cut → Fly**(스피드 6주), **Return-to-Sprint Ladder: Load → Build → Sprint**(재활 가이드). `docs/playbooks/site-structure.md` v3.2 절, PROJECT_CONTEXT 결정 기록, 2027 IP 표에 반영.
+- 사이트: `/programs/` plan 섹션 제목·Gate 타임라인(`.gates`)·페이즈 카드·주차 라벨·What you get·가이드 카드·CTA, 홈 STEP/카드/드릴 타일, about 원칙 02. 데스크톱·폰 렌더 확인, JS 오류 없음. 번들 `dist/8_SITE-v3.2-method-naming.zip`.
+- 다음 할 일: 나머지 4개 포인트(검증 가능한 숫자, Gear 큐레이션 압축, 코치 레슨 상품화, 기간·과정·결과형 리뷰) 중 다음 선택. PDF 본문도 같은 이름으로 맞춰야 함(원우 님 PDF 수정).
+
 ## 2026-12-24 (Claude Code) — GDWEB 유사 섹터 리스트업
 - 혜성 님이 준 GDWEB 링크는 「생활」 카테고리였음. 생활 + 건강/의학 + 레져/여행 + 쇼핑 + 패션 + 뷰티 6개 카테고리(68페이지, 3,169개)를 전부 수집해 스포츠·재활·피트니스·기어 관련 56개를 4그룹으로 정리 → `docs/research/gdweb-sector-benchmark.md` (CSV 동봉).
 - 핵심 참고 대상: 스포애니·어반블루(피트니스), 더원정형외과·연세오케이·참포도나무(재활 단계 브랜드화), 더 기어샵(큐레이션 스토어), 콕뭉치(코치 레슨+커뮤니티), 웰킨(성공사례 섹션).
