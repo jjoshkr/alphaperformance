@@ -57,7 +57,6 @@ p{margin:0 0 1em}
   .top nav{display:none}
   .menu-btn{display:block}
 }
-}
 
 /* Hero: full-bleed media + mesh fallback */
 .hero{position:relative;min-height:min(92vh,900px);display:flex;align-items:flex-end;overflow:hidden;padding:120px 0 56px;margin-top:-70px}
@@ -489,6 +488,7 @@ footer .lang{margin:14px 0 0}
 .tabbar .tab{border:0;flex:0 0 auto}
 .tabbar .tab[aria-selected="true"]{background:var(--text);color:var(--bg)}
 .panel[hidden]{display:none}
+section.panel{padding:0}
 .panel{animation:fadein .25s var(--ease)}
 @keyframes fadein{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 /* Modal: <dialog class="modal" id="x"><div class="modal-head"><h3>…</h3><button class="x" data-close>×</button></div><div class="modal-body">…</div></dialog>  opener: <button data-modal="x"> */

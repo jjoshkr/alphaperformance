@@ -221,3 +221,20 @@
   function onScroll() { var c = scrollY > 40; if (c !== last) { top.classList.toggle('compact', c); last = c; } }
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 })();
+
+/* ===== v4.3 My Kit: ids kept in localStorage; the drawer UI lives on the shop pages (apKitDrawer) ===== */
+(function () {
+  var KEY = 'ap:kit', ids = [];
+  try { ids = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(ids)); } catch (e) {} document.dispatchEvent(new CustomEvent('ap:kit', { detail: ids.slice() })); paint(); }
+  function paint() { document.querySelectorAll('[data-kit-count]').forEach(function (n) { n.textContent = ids.length; n.setAttribute('data-n', ids.length); }); }
+  window.apKit = {
+    list: function () { return ids.slice(); }, count: function () { return ids.length; },
+    has: function (id) { return ids.indexOf(id) !== -1; },
+    add: function (id) { if (ids.indexOf(id) === -1) { ids.push(id); save(); } return true; },
+    remove: function (id) { var i = ids.indexOf(id); if (i !== -1) { ids.splice(i, 1); save(); } return false; },
+    toggle: function (id) { return ids.indexOf(id) === -1 ? this.add(id) : this.remove(id); },
+    clear: function () { ids = []; save(); }
+  };
+  document.addEventListener('DOMContentLoaded', paint);
+})();

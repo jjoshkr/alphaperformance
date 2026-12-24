@@ -46,6 +46,41 @@
 .related .pgrid2{margin-top:18px}
 .spec{display:grid;grid-template-columns:140px 1fr;gap:8px 16px;font-size:15px;color:var(--text-2)}
 .spec dt{color:var(--mute);font:600 12px/1.6 var(--body);letter-spacing:.1em;text-transform:uppercase}.spec dd{margin:0}
+.jobtag{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.jobtag a{font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none;border:1px solid rgba(230,255,63,.35);border-radius:999px;padding:9px 12px}
+.jobtag a:hover{background:rgba(230,255,63,.1)}
+.badge-inline{font:700 11px/1 var(--display);letter-spacing:.12em;text-transform:uppercase;background:var(--volt);color:var(--volt-ink);border-radius:999px;padding:8px 10px}
+.buyrow{display:grid;gap:10px}
+.buyrow .btn.ghost{min-height:52px}
+.buyrow .btn.ghost[aria-pressed="true"]{border-color:var(--volt);color:var(--volt)}
+.buyrow .plus{font:400 22px/1 var(--body);margin-right:4px}
+.buyrow .btn.ghost[aria-pressed="true"] .plus{transform:rotate(45deg)}
+.buymeta{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-top:1px solid var(--line);padding-top:12px}
+.buymeta li{font-size:13px;color:var(--text-2)}
+.buymeta b{display:block;font:600 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+@media (max-width:520px){.buymeta{grid-template-columns:1fr}.buymeta li{display:flex;gap:10px}.buymeta b{margin:0;min-width:64px}}
+.drills,.ticks{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.drills li,.ticks li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 16px;display:grid;grid-template-columns:32px 1fr auto;gap:12px;align-items:center;color:var(--text-2);font-size:15px}
+.drills li b.n{font:800 18px/1.1 var(--display);color:var(--volt)}
+.ticks li .tick{width:22px;height:22px;border-radius:50%;background:rgba(230,255,63,.14);color:var(--volt);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
+.drills .play{appearance:none;border:1px solid var(--line-2);background:transparent;color:var(--text);border-radius:999px;padding:8px 12px;font:700 12px var(--display);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.drills .play:hover{border-color:var(--volt);color:var(--volt)}
+.twocol{display:grid;gap:40px;grid-template-columns:1fr 1fr}
+@media (max-width:900px){.twocol{grid-template-columns:1fr}}
+.h2s{font-size:clamp(28px,4vw,48px);margin-top:10px}
+.usedin{display:grid;gap:10px}
+.usedin a{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 16px;text-decoration:none;color:var(--text-2)}
+.usedin a:hover{border-color:var(--line-2)}
+.usedin b{display:block;color:var(--text);font:700 16px/1.2 var(--body)}
+.usedin small{font-size:13px;color:var(--mute)}
+.usedin .arr{color:var(--volt);font-size:20px}
+.askbox{margin-top:18px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;border:1px dashed var(--line-2);border-radius:var(--r-sm);padding:16px 18px}
+.askbox b{color:var(--text)}.askbox p{margin:4px 0 0;font-size:14px;color:var(--text-2)}
+@media (max-width:520px){.askbox{grid-template-columns:1fr}}
+.ask-text{width:100%;border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--text);border-radius:14px;padding:14px 16px;font:400 15px/1.5 var(--body);resize:vertical}
+.pmedia .play-overlay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;display:flex;align-items:center;gap:10px;background:rgba(10,15,12,.75);backdrop-filter:blur(8px);border:1px solid var(--line-2);color:var(--text);border-radius:999px;padding:12px 18px 12px 14px;font:700 13px var(--display);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.pmedia .play-overlay i{width:34px;height:34px;border-radius:50%;background:var(--volt);display:grid;place-items:center}
+.pmedia .play-overlay i::after{content:"";border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent var(--volt-ink);margin-left:3px}
 </style>
 </head>
 <body data-page="item">
@@ -90,18 +125,17 @@
 <section class="hero item-hero">
   <div class="media" aria-hidden="true"><div class="mesh"></div><div class="lines"></div></div>
   <div class="wrap">
-    <div class="crumbs"><a href="../../">Home</a><span>/</span><a href="../">Gear</a><span>/</span><span id="crumb-cat">…</span></div>
+    <div class="crumbs"><a href="../../">Home</a><span>/</span><a href="../">Gear</a><span>/</span><a id="crumb-job" href="../">…</a></div>
     <div class="item" id="item">
       <div class="gallery">
-        <div class="pmedia" id="main-media"><span class="type" id="type-fallback"></span></div>
+        <div class="pmedia" id="main-media"><span class="type" id="type-fallback"></span><div class="skel" style="position:absolute;inset:0;border-radius:0" id="media-skel"></div></div>
         <div class="thumbs" id="thumbs" hidden></div>
         <p class="tiny" id="credit" hidden style="margin:8px 0 0;font-size:11px"></p>
       </div>
       <div>
-        <p class="eyebrow" id="seg-label">Gear</p>
-        <h1 id="name" style="margin-top:10px">Loading…</h1>
+        <div class="jobtag" id="jobtag"><a href="../" id="jobtag-link"><span class="skel text" style="width:160px;margin:0"></span></a><span class="badge-inline" id="prog-badge" hidden>In the program</span></div>
+        <h1 id="name" style="margin-top:12px"><span class="skel text" style="width:70%;height:40px;margin:0"></span></h1>
         <p class="lede" id="tagline" style="margin-top:12px"></p>
-        <div class="tags" id="used" style="margin-top:8px"></div>
         <div class="buybox">
           <div class="price" id="price"></div>
           <div class="live" id="live" hidden>
@@ -109,24 +143,63 @@
             <span id="live-week"><em id="live-week-n">0</em>&nbsp;viewed this week</span>
             <span id="live-sold" hidden><em id="live-sold-n">0</em>&nbsp;bought</span>
           </div>
-          <a class="btn btn-wide" id="buy" href="#">Buy at partner store <span class="arr">→</span></a>
+          <div class="buyrow">
+            <a class="btn btn-wide" id="buy" href="#">Buy at partner store <span class="arr">→</span></a>
+            <button class="btn ghost" id="kit-btn" type="button" aria-pressed="false"><span class="plus" aria-hidden="true">+</span><span id="kit-label">Add to My Kit</span></button>
+          </div>
+          <ul class="buymeta">
+            <li><b>Sold by</b><span id="partner">Partner store</span></li>
+            <li><b>Pay</b><span>Card or PayPal at the store</span></li>
+            <li><b>Returns</b><span>Store policy, usually 14 days in the EU</span></li>
+          </ul>
           <p class="tiny" id="buy-note" style="margin:0">Payment, shipping and returns run through the partner store. Price shown there in your currency.</p>
-          <p class="tiny" style="margin:0">Questions about which one to get? <a data-ig-dm href="#" target="_blank" rel="noopener" style="color:var(--volt)">DM me</a>.</p>
         </div>
         <div class="coachnote" style="margin-top:22px" id="coachnote-wrap"><b>Coach note</b><span id="coachnote"></span></div>
 
-        <div class="block"><h2>Why it's here</h2><p class="lede" id="why" style="font-size:17px"></p></div>
-        <div class="block"><h2>How I use it</h2><ol id="how"></ol></div>
-        <div class="block"><h2>Choose the right one</h2><ul id="choose"></ul></div>
-        <div class="block"><h2>How buying works</h2>
-          <ol>
-            <li><b class="n">01</b><span>Tap <b>Buy at partner store</b>. You land on the product page of the store I partner with; the link carries my code so the store knows you came from here. The price is the same for you.</span></li>
-            <li><b class="n">02</b><span>Pay there with card or PayPal. The store ships and handles returns under its own policy, usually 14 days in the EU.</span></li>
-            <li><b class="n">03</b><span>Stuck with it? DM me a clip of the drill. I answer every message myself.</span></li>
-          </ol>
+        <div class="tabbar" role="tablist" aria-label="Product details" style="margin-top:30px">
+          <button class="tab" role="tab" id="tab-use" aria-controls="p-use" aria-selected="true">How I use it</button>
+          <button class="tab" role="tab" id="tab-choose" aria-controls="p-choose">Choose</button>
+          <button class="tab" role="tab" id="tab-reviews" aria-controls="p-reviews">Reviews</button>
+          <button class="tab" role="tab" id="tab-details" aria-controls="p-details">Details</button>
         </div>
-        <div class="block reviews"><h2>Reviews</h2><p class="tiny" style="margin:-4px 0 12px;color:var(--mute)">Every review here follows one format: how long, what they did, what changed.</p><div id="reviews"></div></div>
-        <div class="block"><h2>Details</h2><dl class="spec" id="spec"></dl></div>
+        <section class="panel" role="tabpanel" id="p-use" aria-labelledby="tab-use">
+          <p class="lede" id="why" style="font-size:17px;margin-bottom:14px"></p>
+          <ol class="drills" id="how"></ol>
+        </section>
+        <section class="panel" role="tabpanel" id="p-choose" aria-labelledby="tab-choose" hidden>
+          <ul class="ticks" id="choose"></ul>
+          <p class="tiny" style="margin:14px 0 0;color:var(--mute)">Between two sizes or weights? <a data-ig-dm href="#" target="_blank" rel="noopener" style="color:var(--volt)">DM me</a> your height and weight and I will tell you which.</p>
+        </section>
+        <section class="panel reviews" role="tabpanel" id="p-reviews" aria-labelledby="tab-reviews" hidden>
+          <p class="tiny" style="margin:0 0 12px;color:var(--mute)">Every review here follows one format: how long, what they did, what changed.</p>
+          <div id="reviews"></div>
+        </section>
+        <section class="panel" role="tabpanel" id="p-details" aria-labelledby="tab-details" hidden>
+          <div class="table-wrap"><table class="table" id="spec"><tbody></tbody></table></div>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="twocol">
+      <div>
+        <p class="eyebrow">Before you buy</p>
+        <h2 class="h2s">Three honest checks</h2>
+        <p class="lede" style="font-size:16px;margin:10px 0 16px">Tick what is true. If the first two are not, you do not need this yet; the program runs without it.</p>
+        <ul class="check" id="before" data-check="buy"></ul>
+      </div>
+      <div>
+        <p class="eyebrow">Where it shows up</p>
+        <h2 class="h2s">Used in</h2>
+        <p class="lede" style="font-size:16px;margin:10px 0 16px">The sessions and guides that call for this piece. Tap through to see the drill in context.</p>
+        <div class="usedin" id="usedin"></div>
+        <div class="askbox">
+          <div><b>Not sure it is for you?</b><p>Send me the drill you are stuck on, or what you want to fix. I answer every DM myself.</p></div>
+          <button class="btn ghost small" type="button" data-modal="ask">Ask the coach</button>
+        </div>
       </div>
     </div>
   </div>
@@ -138,7 +211,28 @@
     <div class="pgrid2" id="related"></div>
   </div>
 </section>
+
+<section class="band">
+  <div class="wrap faq" style="max-width:820px">
+    <p class="eyebrow">Questions</p>
+    <h2 class="h2s" style="margin-bottom:18px">Before you tap buy</h2>
+    <div id="faq"></div>
+    <p class="note" style="margin-top:18px"><b>Affiliate note.</b> Links go to a partner store. If you buy through them I may earn a commission; the price is the same for you. Nothing is on this page because a brand asked.</p>
+  </div>
+</section>
 </main>
+
+<dialog class="modal" id="ask">
+  <div class="modal-head"><h3>Ask the coach</h3><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="modal-body">
+    <p>Copy the message, open the DM and paste it. Fill the blanks; the more specific, the better the answer.</p>
+    <textarea class="ask-text" id="ask-text" rows="6" spellcheck="false"></textarea>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <button class="btn small" type="button" id="ask-copy">Copy message</button>
+      <a class="btn ghost small" data-ig-dm href="#" target="_blank" rel="noopener">Open Instagram DM</a>
+    </div>
+  </div>
+</dialog>
 
 <footer>
   <div class="wrap">
@@ -165,53 +259,91 @@
   var id = new URLSearchParams(location.search).get('id');
   var SHORT = {"grip-socks":"Grip<br>Socks","headband":"Head<br>Band","knee-band":"Knee<br>Band","yoga-mat":"Mat","balance-ball":"Balance<br>Disc","aqua-bag":"Aqua<br>Bag","medicine-ball":"Med<br>Ball","vipr":"ViPR","trx":"Sus-<br>pension"};
   var CAT = {speed:"Speed & Agility",strength:"Strength",stability:"Stability & Core",recovery:"Recovery & Protect",wear:"Train Wear"};
+  var T = window.apT;
   function fix(u){ return (u||'').replace(/^\.\.\//,'../../'); }
   function el(t,c,h){ var e=document.createElement(t); if(c) e.className=c; if(h!=null) e.innerHTML=h; return e; }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function text(i,v){ var e=document.getElementById(i); if(e) e.textContent=v||''; }
   function buyUrl(p){ if(!p.buy_url||p.buy_url.indexOf('REPLACE')!==-1) return null; var u=new URL(p.buy_url); if(!u.searchParams.has('utm_source')){u.searchParams.set('utm_source','alphaperformance');u.searchParams.set('utm_medium','shop');u.searchParams.set('utm_campaign',p.id);} return u.toString(); }
+  function isFile(v){ return /\.(mp4|webm|mov)(\?|$)/i.test(v||''); }
   function card(p){
     var a=el('a','card'); a.href='./?id='+p.id; a.style.textDecoration='none';
-    var m=el('div','pmedia '+(p.category||''),'<span class="type">'+(SHORT[p.id]||p.name)+'</span>'); if(p.image) m.innerHTML='<img src="'+fix(p.image)+'" alt="" loading="lazy">';
-    var b=el('div','pbody','<h3>'+p.name+'</h3><p class="tiny">'+(p.tagline||'')+'</p><div class="price">'+(p.price||'')+'</div>');
+    var m=el('div','pmedia '+(p.category||''),'<span class="type">'+(SHORT[p.id]||esc(p.name))+'</span>'); if(p.image) m.innerHTML='<img src="'+fix(p.image)+'" alt="" loading="lazy">';
+    var b=el('div','pbody','<h3>'+esc(p.name)+'</h3><p class="tiny">'+esc(p.tagline||'')+'</p><div class="price">'+esc(p.price||'')+'</div>');
     a.append(m,b); return a;
   }
   fetch('../../assets/products.json').then(function(r){return r.json();}).then(function(d){ d=window.apI18n?window.apI18n.data(d):d;
     var p = d.products.find(function(x){return x.id===id;}) || d.products[0];
+    var job = (d.jobs||[]).find(function(j){ return j.pick===p.id || (j.also||[]).indexOf(p.id)!==-1; });
+    var jobIdx = job ? d.jobs.indexOf(job)+1 : 0;
+    var lang = window.apI18n ? window.apI18n.lang : 'en';
     document.title = p.name+' | Alpha Performance';
-    text('crumb-cat', apT(CAT[p.category]||'Gear')); text('seg-label', (p.segment==='pro'?apT('Coach / Pro kit'):apT('Player essentials'))+' · '+apT(CAT[p.category]||''));
-    text('name', p.name); text('tagline', p.tagline); text('coachnote', p.coach_note); text('why', p.why);
-    document.getElementById('price').innerHTML = (p.price||'$—')+'<small>'+apT('partner store price')+'</small>';
-    var used=document.getElementById('used'); (p.used_in||[]).forEach(function(t){ used.appendChild(el('span',null,t)); }); if(p.program) used.appendChild(el('span',null,apT('Used in the 6-week program')));
-    var how=document.getElementById('how'); (p.how||[]).forEach(function(s,i){ how.appendChild(el('li',null,'<b class="n">0'+(i+1)+'</b><span>'+s+'</span>')); });
-    var ch=document.getElementById('choose'); (p.choose||[]).forEach(function(s){ ch.appendChild(el('li',null,'<span class="tick">✓</span><span>'+s+'</span>')); });
-    // media
-    var mm=document.getElementById('main-media'); mm.className='pmedia '+(p.category||'');
-    if (p.image){ mm.innerHTML='<img src="'+fix(p.image)+'" alt="'+p.name+'">'; } else { document.getElementById('type-fallback').innerHTML=SHORT[p.id]||p.name; }
-    if (p.image_credit){ var cr=document.getElementById('credit'); cr.hidden=false; cr.innerHTML=apT('Placeholder photo: ')+p.image_credit+(p.image_credit_url?' · <a href="'+p.image_credit_url+'" target="_blank" rel="noopener" style="color:var(--mute)">source</a>':''); }
-    if (p.video && /\.(mp4|webm|mov)(\?|$)/i.test(p.video)){ mm.innerHTML='<video autoplay muted loop playsinline src="'+fix(p.video)+'"'+(p.image?' poster="'+fix(p.image)+'"':'')+'></video>'; }
-    // buy
+    // 1. crumbs + job tag
+    var cj=document.getElementById('crumb-job'); cj.textContent = job ? job.title : T(CAT[p.category]||'Gear'); cj.href = job ? '../#job-'+job.id : '../';
+    var jl=document.getElementById('jobtag-link'); jl.textContent = job ? T('Job {n} · ',{n:jobIdx})+job.title+(job.pick===p.id?'':' · '+T('The alternative').toLowerCase()) : T(CAT[p.category]||'Gear'); jl.href=cj.href;
+    if (p.program) document.getElementById('prog-badge').hidden=false;
+    text('name', p.name); text('tagline', p.tagline); text('why', p.why);
+    text('coachnote', lang==='ko' ? (p.coach_note||p.coach_note_en) : (p.coach_note_en||p.coach_note));
+    // 2. gallery
+    var mm=document.getElementById('main-media'); mm.className='pmedia '+(p.category||''); mm.innerHTML='';
+    var imgs=(p.images&&p.images.length?p.images:(p.image?[p.image]:[]));
+    function showImg(src){ mm.innerHTML='<img src="'+fix(src)+'" alt="'+esc(p.name)+'">'; addPlay(); }
+    function addPlay(){ if(!p.video) return; var b=el('button','play-overlay','<i></i>'+T('Play clip')); b.type='button'; b.setAttribute('data-video',fix(p.video)); b.setAttribute('data-title',p.name); mm.appendChild(b); }
+    if (imgs.length) showImg(imgs[0]); else { mm.innerHTML='<span class="type">'+(SHORT[p.id]||esc(p.name))+'</span>'; addPlay(); }
+    if (p.video && isFile(p.video) && !imgs.length){ mm.innerHTML='<video autoplay muted loop playsinline src="'+fix(p.video)+'"></video>'; }
+    if (imgs.length>1){ var th=document.getElementById('thumbs'); th.hidden=false; imgs.forEach(function(src,i){ var b=el('button',null,'<img src="'+fix(src)+'" alt="" loading="lazy">'); b.type='button'; b.setAttribute('aria-pressed',i===0); b.addEventListener('click',function(){ showImg(src); th.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b);}); }); th.appendChild(b); }); }
+    if (p.image_credit){ var cr=document.getElementById('credit'); cr.hidden=false; cr.innerHTML=T('Placeholder photo: ')+esc(p.image_credit)+(p.image_credit_url?' · <a href="'+esc(p.image_credit_url)+'" target="_blank" rel="noopener" style="color:var(--mute)">'+T('source')+'</a>':''); }
+    // 3. buybox
+    document.getElementById('price').innerHTML = esc(p.price||'$—')+'<small>'+T('partner store price')+'</small>';
+    if (C.PARTNER_NAME && C.PARTNER_NAME!=='REPLACE') text('partner', C.PARTNER_NAME);
     var u=buyUrl(p), buy=document.getElementById('buy'), sb=document.getElementById('sticky-buy');
-    [buy,sb].forEach(function(b){ if(u){ b.href=u; b.target='_blank'; b.rel='noopener sponsored'; } else { b.textContent=apT('Coming soon'); b.classList.add('ghost'); b.href='#'; b.addEventListener('click',function(e){e.preventDefault();}); } b.addEventListener('click',function(){ window.apTrack('gear_buy_'+p.id); }); });
-    if(!u) document.getElementById('buy-note').textContent=apT('Partner link not live yet. DM me and I will tell you where I buy mine.');
-    text('sticky-name', p.name); document.getElementById('sticky-name').appendChild(el('small',null,p.price||'partner store'));
-    // reviews (real only, story format)
+    [buy,sb].forEach(function(b){ if(u){ b.href=u; b.target='_blank'; b.rel='noopener sponsored'; } else { b.textContent=T('Coming soon'); b.classList.add('ghost'); b.href='#'; b.addEventListener('click',function(e){e.preventDefault();}); } b.addEventListener('click',function(){ window.apTrack('gear_buy_'+p.id); }); });
+    if(!u) document.getElementById('buy-note').textContent=T('Partner link not live yet. DM me and I will tell you where I buy mine.');
+    text('sticky-name', p.name); document.getElementById('sticky-name').appendChild(el('small',null,esc(p.price||T('partner store'))));
+    // My Kit
+    var kb=document.getElementById('kit-btn');
+    function paintKit(){ var on=window.apKit&&window.apKit.has(p.id); kb.setAttribute('aria-pressed',!!on); text('kit-label', on?T('In My Kit'):T('Add to My Kit')); }
+    if (window.apKit){ paintKit(); kb.addEventListener('click',function(){ var on=window.apKit.toggle(p.id); paintKit(); window.apTrack((on?'kit_add_':'kit_remove_')+p.id); if(on) window.apUI.toast(T('Added to My Kit')+' · <a href="#" data-drawer="kit">'+T('Open')+' ('+window.apKit.count()+')</a>'); }); } else kb.hidden=true;
+    // 5. tabs content
+    var how=document.getElementById('how'); (p.how||[]).forEach(function(s,i){ var o=typeof s==='string'?{text:s}:s; var li=el('li',null,'<b class="n">0'+(i+1)+'</b><span>'+esc(o.text)+'</span>'); if(o.video){ var b=el('button','play','▶ '+T('Clip')); b.type='button'; b.setAttribute('data-video',fix(o.video)); b.setAttribute('data-title',o.text); li.appendChild(b); } how.appendChild(li); });
+    var ch=document.getElementById('choose'); (p.choose||[]).forEach(function(s){ ch.appendChild(el('li',null,'<span class="tick">✓</span><span>'+esc(s)+'</span>')); });
     var rv=document.getElementById('reviews');
-    if ((p.reviews||[]).length){ p.reviews.forEach(function(r){ rv.appendChild(window.apStory.card(r)); }); }
+    if ((p.reviews||[]).length){ p.reviews.forEach(function(r){ rv.appendChild(window.apStory.card(r)); }); document.getElementById('tab-reviews').textContent=T('Reviews')+' ('+p.reviews.length+')'; }
     else { rv.appendChild(window.apStory.empty('gear')); }
-    // details
-    var sp=document.getElementById('spec');
-    [['Category',CAT[p.category]||''],['For',p.segment==='pro'?'Coaches, pros, return-to-play work':'Players training on their own'],['Used in',(p.used_in||[]).join(', ')],['Program',p.program?'Yes, optional drills in the 6-week program':'Not needed for the program'],['Sold by','Partner store (payment, shipping, returns)']].forEach(function(r){ sp.appendChild(el('dt',null,apT(r[0]))); sp.appendChild(el('dd',null,apT(r[1]))); });
-    // related: same kit first, then same category
-    var kit=(d.kits.find(function(k){return k.items.indexOf(p.id)!==-1;})||{items:[]}).items.filter(function(i){return i!==p.id;});
-    var rel=d.products.filter(function(x){return x.id!==p.id && (kit.indexOf(x.id)!==-1 || x.category===p.category);}).slice(0,4);
+    var sp=document.getElementById('spec').tBodies[0];
+    var rows=[['Category',CAT[p.category]||''],['For',p.segment==='pro'?'Coaches, pros, return-to-play work':'Players training on their own'],['Used in',(p.used_in||[]).join(', ')],['Program',p.program?'Yes, optional drills in the 6-week program':'Not needed for the program'],['Sold by','Partner store (payment, shipping, returns)']].concat(p.specs||[]);
+    rows.forEach(function(r){ var tr=el('tr'); tr.appendChild(el('th',null,esc(T(r[0])))); tr.appendChild(el('td',null,esc(T(r[1])))); sp.appendChild(tr); });
+    // 6. before you buy
+    var bf=document.getElementById('before'); bf.dataset.check='buy-'+p.id;
+    [T('I have done the no-equipment version of this drill for two weeks.'), T('I know which week of the program, or which rung of the ladder, this is for.')].concat(p.before||[]).forEach(function(t,i){ bf.appendChild(el('li',null,'<label><input type="checkbox" value="'+i+'"><span>'+esc(t)+'</span></label>')); });
+    // 7. used in
+    var ui=document.getElementById('usedin'); var links=[];
+    if (job) links.push(['../#job-'+job.id, T('Job {n} · ',{n:jobIdx})+job.title, job.when]);
+    if (p.program) links.push(['../../programs/#plan', T('6-Week Speed Program'), T('Optional drills · Push → Cut → Fly')]);
+    var tags=(p.used_in||[]).join(' ').toLowerCase();
+    if (/return|hamstring|groin|ankle|knee/.test(tags)) links.push(['../../programs/#guides', T('Return-to-Sprint guides'), T('Ladder: Load → Build → Sprint')]);
+    var kit=(d.kits||[]).find(function(k){return k.items.indexOf(p.id)!==-1;}); if (kit) links.push(['../#kits', kit.title, kit.blurb]);
+    links.push(['../../lab/', T('The Lab'), T('Weekly session cards use the same pieces')]);
+    links.forEach(function(l){ ui.appendChild(el('a',null,'<div><b>'+esc(l[1])+'</b><small>'+esc(l[2]||'')+'</small></div><span class="arr">→</span>')).href=l[0]; });
+    // 8. related
+    var kitItems=(kit||{items:[]}).items.filter(function(i){return i!==p.id;});
+    var rel=d.products.filter(function(x){return x.id!==p.id && (kitItems.indexOf(x.id)!==-1 || x.category===p.category);}).slice(0,4);
     if(rel.length<4) d.products.filter(function(x){return x.id!==p.id && rel.indexOf(x)===-1;}).slice(0,4-rel.length).forEach(function(x){rel.push(x);});
     var rg=document.getElementById('related'); rel.forEach(function(x){ rg.appendChild(card(x)); });
+    // ask the coach template
+    var seg = window.apSegment ? window.apSegment.get() : 'player';
+    var ta=document.getElementById('ask-text'); ta.value = T('Hi Coach, about the {name}: I am a {who}. What I want to fix: ___ . Where I am stuck: ___ .',{name:p.name, who: seg==='pro'?T('coach'):T('player')});
+    document.getElementById('ask-copy').addEventListener('click',function(){ ta.select(); try{ navigator.clipboard.writeText(ta.value); }catch(e){ document.execCommand('copy'); } this.textContent=T('Copied'); window.apTrack('ask_copy_'+p.id); });
+    // 9. faq
+    var fq=document.getElementById('faq'); (d.faq_gear||[]).forEach(function(q){ fq.appendChild(el('details',null,'<summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p>')); });
     // live counters: only when a realtime backend is configured (see docs/playbooks/gear-shop.md)
     if (C.LIVE_URL && window.apLive) window.apLive(p.id, {now:'live-now-n',week:'live-week-n',sold:'live-sold-n',box:'live'});
-    // sticky
+    // sticky + init components
     var sticky=document.getElementById('sticky');
     if('IntersectionObserver' in window) new IntersectionObserver(function(e){ sticky.classList.toggle('show', !e[0].isIntersecting); }).observe(buy);
-  }).catch(function(){ text('name',apT('Could not load this item')); });
+    window.apUI.init(document);
+    if (window.apI18n) window.apI18n.apply(document.getElementById('item'));
+  }).catch(function(e){ text('name',T('Could not load this item')); if (window.console) console.error(e); });
 })();
 </script>
 </body>

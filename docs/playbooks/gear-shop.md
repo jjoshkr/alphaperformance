@@ -69,3 +69,8 @@ GDWEB 벤치마크 "더 기어샵"(소수 브랜드 큐레이션 + 스토리) �
 - 새 제품은 반드시 어느 job의 pick 또는 also에 넣어야 페이지에 보임. job이 5개를 넘으면 압축 원칙이 깨지므로 기존 job을 합치거나 제품을 뺀다.
 - 추적 이벤트 추가: `gear_alt_<id>`(대안 클릭), `gear_kit_<id>`(키트 클릭). 기존 `gear_buy_<id>` 유지.
 - 상세 페이지(`/shop/item/`)와 홈·프로그램의 shop 링크(`shop/`, `shop/?for=pro`, `#gear`)는 그대로 동작.
+
+## 상세 페이지 v2 (site v4.3, 2026-12-24)
+섹션 순서(위→아래): ① 브레드크럼 + Job 태그(대표/대안 표시) + "프로그램 사용" 배지 → ② 갤러리(`images[]` 썸네일, `video`가 있으면 Play clip 모달; mp4·YouTube·Instagram 링크 모두 처리) → ③ 구매 박스(가격·파트너·구매·**My Kit 담기**·판매/결제/반품 3칸) → ④ 코치 노트(KO는 `coach_note`, EN은 `coach_note_en`) → ⑤ 탭: How I use it(`how`, 항목에 `{text, video}`를 주면 Clip 버튼) · Choose(`choose`) · Reviews(스토리 형식) · Details(`.table`, 기본 5행 + `specs[[k,v]]`) → ⑥ Before you buy 체크리스트(공통 2 + 제품별 `before[]`, 체크 상태 저장) → ⑦ Used in(용도·프로그램·가이드·키트·Lab 링크) + Ask the coach(DM 템플릿 복사 모달) → ⑧ Pairs with → ⑨ FAQ(`faq_gear`) + 제휴 고지.
+- 제품 JSON에 새로 생긴 필드: `coach_note_en`, `before[]`, 선택 `images[]`, `specs[]`, `how[].video`. 루트에 `faq_gear`.
+- My Kit: `apKit`(localStorage `ap:kit`)에 id만 저장. 드로어 UI는 v4.4(Gear Flow)에서.

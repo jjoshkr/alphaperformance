@@ -34,7 +34,7 @@ def strings():
     def walk(o):
         if isinstance(o, dict):
             for k, v in o.items():
-                if k.startswith('_') or k in ('id', 'image', 'video', 'buy_url', 'image_credit_url', 'pick', 'also', 'items', 'segment', 'category', 'price', 'icon'): continue
+                if k.startswith('_') or k in ('id', 'image', 'video', 'buy_url', 'image_credit_url', 'coach_note_en', 'pick', 'also', 'items', 'segment', 'category', 'price', 'icon'): continue
                 walk(v)
         elif isinstance(o, list):
             for x in o: walk(x)

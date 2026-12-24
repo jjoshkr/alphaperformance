@@ -1,5 +1,5 @@
 {
- "_note": "제품 목록. segment: player(축구 좋아하는 20~30대) | pro(코치·선수·전문가 지망). buy_url에 파트너 링크(제휴 코드 포함). video: ../videos/x.mp4 또는 인스타 릴스/유튜브 URL. image: ../img/x.jpg. REPLACE가 남아 있으면 버튼은 'Coming soon'. | why/how/choose: 상세 페이지 본문. reviews: 실제 후기만(허락 받은 DM·댓글), 형식은 {name, place, period, process:[..], result, quote, source}. 별점 없음. sold: 파트너 판매 수는 알 수 없으므로 null 유지. | jobs: 용품 페이지의 \"One pick per job\" 구조. job당 pick 1개 + also 1~2개. 새 제품은 반드시 어느 job에 넣을지 정한 뒤 추가(없으면 페이지에 안 보임). | 숫자 규칙: 가격이 전부 채워지기 전에는 키트 합계 같은 금액 표현을 쓰지 않는다(페이지가 자동 계산). 팔로워 수는 config.js FOLLOWERS 한 곳.",
+ "_note": "제품 목록. segment: player(축구 좋아하는 20~30대) | pro(코치·선수·전문가 지망). buy_url에 파트너 링크(제휴 코드 포함). video: ../videos/x.mp4 또는 인스타 릴스/유튜브 URL. image: ../img/x.jpg. REPLACE가 남아 있으면 버튼은 'Coming soon'. | why/how/choose: 상세 페이지 본문. reviews: 실제 후기만(허락 받은 DM·댓글), 형식은 {name, place, period, process:[..], result, quote, source}. 별점 없음. sold: 파트너 판매 수는 알 수 없으므로 null 유지. | jobs: 용품 페이지의 \"One pick per job\" 구조. job당 pick 1개 + also 1~2개. 새 제품은 반드시 어느 job에 넣을지 정한 뒤 추가(없으면 페이지에 안 보임). | 숫자 규칙: 가격이 전부 채워지기 전에는 키트 합계 같은 금액 표현을 쓰지 않는다(페이지가 자동 계산). 팔로워 수는 config.js FOLLOWERS 한 곳. coach_note는 코치 육성(한국어), coach_note_en은 영어판. before: Before-you-buy 체크리스트의 제품별 항목(공통 2개는 상세 페이지에 고정). faq_gear: 모든 용품 상세에 공통으로 붙는 FAQ.",
  "categories": [
   {
    "id": "all",
@@ -63,7 +63,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "Andy Hay, CC BY 2.0, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Football_boots_(3293104040).jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Football_boots_(3293104040).jpg",
+   "coach_note_en": "If the foot slides inside the boot in the first three steps, force leaks out. The cheapest speed upgrade there is.",
+   "before": [
+    "Your boots fit: a sock cannot fix a half-size-too-big boot."
+   ]
   },
   {
    "id": "headband",
@@ -94,7 +98,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "Captain Cobra16, CC BY-SA 4.0, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Runners_to_your_mark.jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Runners_to_your_mark.jpg",
+   "coach_note_en": "Brand over function. First candidate for our own branded piece.",
+   "before": [
+    "You actually lose focus from sweat in sprint sets. If not, skip it."
+   ]
   },
   {
    "id": "knee-band",
@@ -126,7 +134,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "Frankinsmoke, CC BY-SA 3.0, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Kinesio_Taping_for_Soleus_and_Achilles_tendon.jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Kinesio_Taping_for_Soleus_and_Achilles_tendon.jpg",
+   "coach_note_en": "Not for hiding pain: a helper in the weeks you raise the load. Never rely on it without a diagnosis.",
+   "before": [
+    "A physio has named the problem. The band is for training days, not for walking pain-free."
+   ]
   },
   {
    "id": "yoga-mat",
@@ -159,7 +171,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "Shixart1985, CC BY 2.0, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Fitness_enthusiast_performs_plank_exercise_at_home_on_yoga_mat.jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Fitness_enthusiast_performs_plank_exercise_at_home_on_yoga_mat.jpg",
+   "coach_note_en": "If you want to do Nordic curls at home, this has to be under your knees.",
+   "before": [
+    "You have a spot at home to do Nordics and Copenhagens twice a week."
+   ]
   },
   {
    "id": "balance-ball",
@@ -191,7 +207,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "Ashashyou, CC BY-SA 3.0, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Balance_training_board_2.jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Balance_training_board_2.jpg",
+   "coach_note_en": "What stops an ankle sprain from coming back is single-leg balance work, not taping.",
+   "before": [
+    "You can already stand on one leg on the floor for 30 s, eyes closed."
+   ]
   },
   {
    "id": "aqua-bag",
@@ -225,7 +245,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "U.S. Army photo by Cpl. Ryan Parr, Public domain, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:15th_Engineer_Battalion_Hammer_Forge_Fitness_Test_(8285389).jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:15th_Engineer_Battalion_Hammer_Forge_Fitness_Test_(8285389).jpg",
+   "coach_note_en": "The water sloshes, so the body has to find its own balance. The tool I use most in my sessions.",
+   "before": [
+    "You have done the bodyweight anti-rotation and single-leg work for two weeks first."
+   ]
   },
   {
    "id": "medicine-ball",
@@ -258,7 +282,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "Capt. Ryan Powell, Public domain, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:USMC_Wounded_Warrior_Regiment_Warrior_Athlete_Reconditioning_Program_Swim_Camp_130716-M-DE387-019.jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:USMC_Wounded_Warrior_Regiment_Warrior_Athlete_Reconditioning_Program_Swim_Camp_130716-M-DE387-019.jpg",
+   "coach_note_en": "Kick power comes from rotation, not the leg. Medicine-ball rotational throws are the basic.",
+   "before": [
+    "You have a wall or a partner to throw against. Throws into the air teach nothing."
+   ]
   },
   {
    "id": "vipr",
@@ -290,7 +318,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "HybridFitty, CC BY 4.0, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg",
+   "coach_note_en": "The tool that makes change of direction strong. For coaches and pros.",
+   "before": [
+    "You run sessions for others, or you are past the aqua bag. For most players the aqua bag does this job."
+   ]
   },
   {
    "id": "trx",
@@ -323,7 +355,11 @@
    "reviews": [],
    "sold": null,
    "image_credit": "Slyngebehandling, CC BY-SA 3.0, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Man_performing_inverted_row_with_suspension_trainer.jpg"
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Man_performing_inverted_row_with_suspension_trainer.jpg",
+   "coach_note_en": "Hang it on a goalpost and the pitch becomes a gym. Good for progressing hamstring curls.",
+   "before": [
+    "You have a door anchor at home or a goalpost you can use. Without an anchor it stays in the bag."
+   ]
   }
  ],
  "kits": [
@@ -392,5 +428,19 @@
     "vipr"
    ]
   }
+ ],
+ "faq_gear": [
+  [
+   "Is this required for the program?",
+   "No. Every program session runs with no equipment. Gear covers the optional drills and the return-to-sprint work."
+  ],
+  [
+   "Why a partner store and not your own?",
+   "Stock, shipping and returns are a full-time job. The partner handles those under its own policy; I pick what goes on this page and nothing else."
+  ],
+  [
+   "Will the price be higher through your link?",
+   "No. The link carries a code that tells the store you came from here; the price you pay is the store's normal price."
+  ]
  ]
 }
