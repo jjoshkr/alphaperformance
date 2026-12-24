@@ -59,3 +59,13 @@ alpha-performance.netlify.app/img/      ← 제품 사진
 - `site/img/gear/<id>.jpg` 9장, 위키미디어 공용에서 가져온 자유 라이선스(퍼블릭도메인·CC BY·CC BY-SA) 사진을 4:5로 잘라 넣음. 출처·라이선스는 `products.json`의 `image_credit`/`image_credit_url`에 있고 상세 페이지 갤러리 아래에 자동 표기됨(CC BY 계열은 표기 의무).
 - 전부 임시. 원우 님 실제 사용 사진이나 파트너사 공식 제품 사진으로 바꿀 때 `image`를 교체하고 `image_credit`을 지우면 표기도 사라짐.
 - Pexels/Unsplash/Pixabay는 API 키 없이는 차단되어 쓰지 못함. 키를 받으면 더 나은 사진으로 교체 가능.
+
+## 큐레이션 압축 (2026-12-24, 사이트 v3.3)
+GDWEB 벤치마크 "더 기어샵"(소수 브랜드 큐레이션 + 스토리) 원칙을 적용. 9개 제품은 그대로, 보여주는 방식을 압축.
+
+- 없앤 것: 카테고리 원형 6개, BEST ITEMS 탭 3개, 필터 바(칩 4개 + 카운트), "Browse everything" 전체 그리드. 9개짜리 매장에 필터는 과했음.
+- 새 구조: 히어로("Nine pieces. Nothing else.") → 신뢰 스트립(9 pieces · 4 jobs · 1 pick per job · 0 required) → **Start with three**(기존 두 키트, 맨 위로) → **One pick per job**(`#gear`): job 4개마다 대표 1개(큰 `.pick` 카드: why 전문·used_in·가격·구매·상세 링크) + 대안 1~2개(`.alt` 한 줄) → 영상 클립 → 규칙 4개(Used, or gone 추가) → 프로그램 CTA.
+- job 정의는 `products.json`의 `jobs` 배열: `grip`(그립 삭스 / 헤어밴드), `home-rehab`(매트 / TRX), `landing`(밸런스 디스크 / 무릎 밴드), `load`(아쿠아백 / 메디신볼·ViPR). 세그먼트(I play / I coach)는 숨기지 않고 **순서만** 바꿈(코치면 `load`가 맨 위).
+- 새 제품은 반드시 어느 job의 pick 또는 also에 넣어야 페이지에 보임. job이 5개를 넘으면 압축 원칙이 깨지므로 기존 job을 합치거나 제품을 뺀다.
+- 추적 이벤트 추가: `gear_alt_<id>`(대안 클릭), `gear_kit_<id>`(키트 클릭). 기존 `gear_buy_<id>` 유지.
+- 상세 페이지(`/shop/item/`)와 홈·프로그램의 shop 링크(`shop/`, `shop/?for=pro`, `#gear`)는 그대로 동작.

@@ -2,6 +2,11 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-24 (Claude Code) — Gear 큐레이션 압축 (사이트 v3.3)
+- 혜성 님 선택 2번째: Gear 큐레이션 압축. 필터·탭·카테고리·전체 그리드를 걷어내고 "Start with three"(두 키트) + "One pick per job"(4 jobs × 대표 1 + 대안 1~2)로 재구성. 제품 9개는 그대로. 규칙에 "Used, or gone" 추가. 자세한 구조는 `docs/playbooks/gear-shop.md` "큐레이션 압축" 절.
+- 데스크톱·폰(코치 세그먼트) 렌더 확인, 상세 페이지 정상, JS 오류 없음. 번들 `dist/9_SITE-v3.3-gear-curation.zip`.
+- 다음 할 일: 남은 포인트 2개(검증 가능한 숫자, 기간·과정·결과형 리뷰 서사) 중 선택. 제품 가격·파트너 링크·원우 님 실제 사진은 여전히 대기.
+
 ## 2026-12-24 (Claude Code) — 단계 시스템 네이밍 적용 (사이트 v3.2)
 - 혜성 님 선택: GDWEB 적용 포인트 중 "단계 시스템 네이밍"부터. 이름 고정: **The 0·21·42 Method**(Gate 0·21·42) + **Push → Cut → Fly**(스피드 6주), **Return-to-Sprint Ladder: Load → Build → Sprint**(재활 가이드). `docs/playbooks/site-structure.md` v3.2 절, PROJECT_CONTEXT 결정 기록, 2027 IP 표에 반영.
 - 사이트: `/programs/` plan 섹션 제목·Gate 타임라인(`.gates`)·페이즈 카드·주차 라벨·What you get·가이드 카드·CTA, 홈 STEP/카드/드릴 타일, about 원칙 02. 데스크톱·폰 렌더 확인, JS 오류 없음. 번들 `dist/8_SITE-v3.2-method-naming.zip`.
