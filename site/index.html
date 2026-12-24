@@ -41,20 +41,42 @@
 </style>
 </head>
 <body data-page="home">
-<header class="top">
+<header class="top" id="top">
   <div class="wrap">
     <a class="brand" href="./"><i></i>Alpha Performance</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Pages">
-      <a href="programs/">Program</a>
-      <a href="shop/">Gear</a>
-      <a href="lab/">Lab</a>
-      <a href="about/">Coach</a>
+      <a href="./programs/">Program</a>
+      <a href="./shop/">Gear</a>
+      <a href="./programs/#guides">Guides</a>
+      <a href="./lab/">Lab</a>
+      <a href="./about/">Coach</a>
       <span class="lang" data-lang-switch></span>
-      <a class="btn" href="programs/">Get the program</a>
+      <a class="btn" href="programs/#pricing">Get the program</a>
     </nav>
+    <div class="top-tools">
+      <a class="icon-btn" data-ig-dm href="#" target="_blank" rel="noopener" aria-label="DM on Instagram" title="DM on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.8-.8L3 21l1.9-4.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+      <button class="menu-btn" data-drawer="menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
   </div>
 </header>
+<aside class="drawer menu" id="menu" aria-hidden="true" aria-label="Menu">
+  <div class="drawer-head"><a class="brand" href="./"><i></i>Alpha Performance</a><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="drawer-body">
+    <nav class="menu-nav" aria-label="Pages">
+      <a href="./programs/">Program</a>
+      <a href="./shop/">Gear</a>
+      <a href="./programs/#guides">Guides</a>
+      <a href="./lab/">Lab</a>
+      <a href="./about/">Coach</a>
+    </nav>
+    <div class="menu-meta">
+      <span class="lang" data-lang-switch></span>
+      <a data-ig href="#" target="_blank" rel="noopener">Instagram</a>
+      <a data-ig-dm href="#" target="_blank" rel="noopener">Send a DM</a>
+    </div>
+  </div>
+  <div class="drawer-foot"><a class="btn" href="programs/#pricing">Get the program</a></div>
+</aside>
 
 <main>
 <section class="hero">
@@ -102,7 +124,7 @@
         <p>24 sessions. Your start, your top speed, your cuts. Video for every drill, a PDF you keep.</p>
         <span class="go">Get faster <span class="arr">→</span></span>
       </a>
-      <a class="tile c4 reveal d1" href="programs/#rehab">
+      <a class="tile c4 reveal d1" href="programs/#guides">
         <div class="bgm grad volt"></div>
         <span class="k">Return-to-sprint guides</span>
         <h3>Come back properly</h3>
@@ -127,8 +149,8 @@
       <!-- Each tile takes a looping clip or a reel thumbnail: <video data-lazy data-src="videos/speed.mp4" muted loop playsinline></video> -->
       <a class="goal" href="programs/"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Speed</b><small>First 10 m, top speed</small></a>
       <a class="goal" href="programs/#plan"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Agility</b><small>Cuts, braking, re-accel</small></a>
-      <a class="goal" href="programs/#rehab"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Hamstring</b><small>Return to sprint</small></a>
-      <a class="goal" href="programs/#rehab"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Knee &amp; ankle</b><small>Landing, stability</small></a>
+      <a class="goal" href="programs/#guides"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Hamstring</b><small>Return to sprint</small></a>
+      <a class="goal" href="programs/#guides"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Knee &amp; ankle</b><small>Landing, stability</small></a>
       <a class="goal" href="shop/?for=pro"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Strength</b><small>Aqua bag, med ball, TRX</small></a>
       <a class="goal" href="lab/"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Weekly plan</b><small>The Lab, $4.99 / mo</small></a>
     </div>
@@ -150,8 +172,8 @@
     <div class="drills reveal d1" aria-label="Drill library preview">
       <!-- Each tile takes a looping demo clip: <video data-lazy data-src="videos/accel.mp4" muted loop playsinline></video> -->
       <a class="drill" href="programs/"><span class="big" aria-hidden="true">Accel</span><b>Acceleration</b><small>Push · Week 1 · first 10 m</small></a>
-      <a class="drill" href="programs/#rehab"><span class="big" aria-hidden="true">Nordic</span><b>Nordic curl</b><small>Hamstring · Ladder rung 2 · Build</small></a>
-      <a class="drill" href="programs/#rehab"><span class="big" aria-hidden="true">CPH</span><b>Copenhagen plank</b><small>Groin · Ladder rung 2 · Build</small></a>
+      <a class="drill" href="programs/#guides"><span class="big" aria-hidden="true">Nordic</span><b>Nordic curl</b><small>Hamstring · Ladder rung 2 · Build</small></a>
+      <a class="drill" href="programs/#guides"><span class="big" aria-hidden="true">CPH</span><b>Copenhagen plank</b><small>Groin · Ladder rung 2 · Build</small></a>
       <a class="drill" href="programs/"><span class="big" aria-hidden="true">Pogo</span><b>Pogo hops</b><small>Ankle stiffness</small></a>
     </div>
   </div>
@@ -197,9 +219,9 @@
     <div class="section-head reveal"><div><span class="idx">04 — PROGRAMS &amp; GUIDES</span><h2>Pick your program</h2></div><a class="btn ghost small" href="programs/">All programs</a></div>
     <div class="pgrid">
       <article class="pcard reveal"><span class="ribbon">Available</span><div class="cover" style="background:radial-gradient(70% 60% at 70% 20%,rgba(230,255,63,.28),transparent 60%),linear-gradient(160deg,#20300F,var(--bg-2))"><span class="doc" aria-hidden="true"></span><span class="k">Speed</span></div><div class="body"><h3>6-Week Speed Program</h3><p>24 sessions. Push → Cut → Fly, gates on day 0, 21 and 42.</p><div class="pr">$20<em>PDF</em></div><a class="btn small" href="programs/#pricing">Get it</a></div></article>
-      <article class="pcard soon reveal d1"><span class="ribbon ghost">Coming soon</span><div class="cover" style="background:radial-gradient(70% 60% at 30% 20%,rgba(255,138,101,.28),transparent 60%),linear-gradient(160deg,#33211B,var(--bg-2))"><span class="doc" aria-hidden="true"></span><span class="k">Return-to-Sprint</span></div><div class="body"><h3>Hamstring</h3><p>Isometrics → Nordic curls → sprint build-ups.</p><div class="pr">$15<em>PDF</em></div><a class="btn small ghost" href="programs/#rehab">Details</a></div></article>
-      <article class="pcard soon reveal d2"><span class="ribbon ghost">Coming soon</span><div class="cover" style="background:radial-gradient(70% 60% at 50% 10%,rgba(94,234,212,.26),transparent 60%),linear-gradient(160deg,#0F2E2A,var(--bg-2))"><span class="doc" aria-hidden="true"></span><span class="k">Return-to-Sprint</span></div><div class="body"><h3>Groin / adductor</h3><p>Ball squeeze → Copenhagen plank → cutting.</p><div class="pr">$15<em>PDF</em></div><a class="btn small ghost" href="programs/#rehab">Details</a></div></article>
-      <article class="pcard soon reveal d3"><span class="ribbon ghost">Coming soon</span><div class="cover" style="background:radial-gradient(70% 60% at 30% 20%,rgba(122,167,255,.28),transparent 60%),linear-gradient(160deg,#172238,var(--bg-2))"><span class="doc" aria-hidden="true"></span><span class="k">Return-to-Sprint</span></div><div class="body"><h3>Ankle</h3><p>Range → single-leg balance → hops and cuts.</p><div class="pr">$15<em>PDF</em></div><a class="btn small ghost" href="programs/#rehab">Details</a></div></article>
+      <article class="pcard soon reveal d1"><span class="ribbon ghost">Coming soon</span><div class="cover" style="background:radial-gradient(70% 60% at 30% 20%,rgba(255,138,101,.28),transparent 60%),linear-gradient(160deg,#33211B,var(--bg-2))"><span class="doc" aria-hidden="true"></span><span class="k">Return-to-Sprint</span></div><div class="body"><h3>Hamstring</h3><p>Isometrics → Nordic curls → sprint build-ups.</p><div class="pr">$15<em>PDF</em></div><a class="btn small ghost" href="programs/#guides">Details</a></div></article>
+      <article class="pcard soon reveal d2"><span class="ribbon ghost">Coming soon</span><div class="cover" style="background:radial-gradient(70% 60% at 50% 10%,rgba(94,234,212,.26),transparent 60%),linear-gradient(160deg,#0F2E2A,var(--bg-2))"><span class="doc" aria-hidden="true"></span><span class="k">Return-to-Sprint</span></div><div class="body"><h3>Groin / adductor</h3><p>Ball squeeze → Copenhagen plank → cutting.</p><div class="pr">$15<em>PDF</em></div><a class="btn small ghost" href="programs/#guides">Details</a></div></article>
+      <article class="pcard soon reveal d3"><span class="ribbon ghost">Coming soon</span><div class="cover" style="background:radial-gradient(70% 60% at 30% 20%,rgba(122,167,255,.28),transparent 60%),linear-gradient(160deg,#172238,var(--bg-2))"><span class="doc" aria-hidden="true"></span><span class="k">Return-to-Sprint</span></div><div class="body"><h3>Ankle</h3><p>Range → single-leg balance → hops and cuts.</p><div class="pr">$15<em>PDF</em></div><a class="btn small ghost" href="programs/#guides">Details</a></div></article>
     </div>
   </div>
 </section>
@@ -218,12 +240,12 @@
   <div class="wrap">
     <div class="bigbrand">Alpha Performance</div>
     <div class="cols">
-      <div><h4>Coach Wonwoo</h4><p>Football speed, strength and return-to-play training. Based in Dortmund, Germany.</p></div>
-      <div><h4>Pages</h4><p><a href="programs/">Program</a></p><p><a href="shop/">Gear</a></p><p><a href="lab/">Lab</a></p><p><a href="about/">Coach</a></p></div>
-      <div><h4>Contact</h4><p><a data-ig href="#" target="_blank" rel="noopener">Instagram</a></p><p><a data-ig-dm href="#" target="_blank" rel="noopener">Send a DM</a></p></div>
+      <div><h4>Coach Wonwoo</h4><p>Football speed, strength and return-to-play training. Dortmund, Germany.</p><span class="lang" data-lang-switch></span></div>
+      <div><h4>Train</h4><p><a href="./programs/">6-Week Speed Program</a></p><p><a href="./programs/#guides">Return-to-Sprint guides</a></p><p><a href="./lab/">The Lab</a></p></div>
+      <div><h4>Pages</h4><p><a href="./shop/">Gear</a></p><p><a href="./about/">Coach</a></p><p><a href="./programs/#faq">FAQ</a></p></div>
+      <div><h4>Contact</h4><p><a data-ig href="#" target="_blank" rel="noopener">Instagram</a></p><p><a data-ig-dm href="#" target="_blank" rel="noopener">Send a DM</a></p><p><a data-mail href="#">Email</a></p></div>
     </div>
-    <span class="lang" data-lang-switch></span>
-    <p style="margin-top:26px;color:var(--mute)">Training education, not medical advice. Digital products delivered instantly; all sales final. Gear links go to a partner store and may earn a commission. © 2026 Alpha Performance</p>
+    <p class="legal">Training education, not medical advice. If you are injured, get assessed by a physio or doctor first. Digital products are delivered instantly; all sales are final. Gear links go to a partner store that handles payment, shipping and returns, and may earn a commission. © 2026 Alpha Performance</p>
   </div>
 </footer>
 

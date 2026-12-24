@@ -30,11 +30,9 @@
   }
   if (C.SUBSCRIBE_URL) document.querySelectorAll('[data-subscribe]').forEach(function (a) { a.href = C.SUBSCRIBE_URL; });
   if (C.PAYHIP_URL && C.PAYHIP_URL.indexOf('REPLACE') === -1) document.querySelectorAll('[data-buy-program]').forEach(function (a) { a.href = C.PAYHIP_URL; });
-  if (C.CONTACT_EMAIL) document.querySelectorAll('[data-mail]').forEach(function (a) { a.href = 'mailto:' + C.CONTACT_EMAIL; a.textContent = C.CONTACT_EMAIL; });
+  if (C.CONTACT_EMAIL) document.querySelectorAll('[data-mail]').forEach(function (a) { a.href = 'mailto:' + C.CONTACT_EMAIL; if (!a.closest('footer')) a.textContent = C.CONTACT_EMAIL; });
 
   // --- mobile nav ---
-  var btn = document.querySelector('.menu-btn'), nav = document.querySelector('.top nav');
-  if (btn && nav) btn.addEventListener('click', function () { var open = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', open); });
 
   // --- scroll reveal ---
   var els = document.querySelectorAll('.reveal');
@@ -216,4 +214,10 @@
 
   UI.init = function (root) { UI.tabs(root); UI.checklists(root); };
   document.addEventListener('DOMContentLoaded', function () { UI.init(document); });
+})();
+(function () {
+  var top = document.getElementById('top') || document.querySelector('.top'); if (!top) return;
+  var last = -1;
+  function onScroll() { var c = scrollY > 40; if (c !== last) { top.classList.toggle('compact', c); last = c; } }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
 })();
