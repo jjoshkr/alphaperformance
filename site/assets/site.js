@@ -111,3 +111,109 @@
     }
   };
 })();
+
+/* ===== v4.0 shared behaviour: tabs, modal, drawer, video modal, checklist memory, toast =====
+   Markup contracts are documented next to each CSS block in site.css and in docs/playbooks/design-system.md. */
+(function () {
+  var UI = window.apUI = {};
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  var scrim;
+  function getScrim() { if (!scrim) { scrim = document.createElement('div'); scrim.className = 'scrim'; document.body.appendChild(scrim); scrim.addEventListener('click', UI.closeDrawers); } return scrim; }
+
+  // Tabs ----------------------------------------------------------------------------------
+  UI.tabs = function (root) {
+    $$('[role="tablist"]', root).forEach(function (list) {
+      if (list.__ap) return; list.__ap = true;
+      var tabs = $$('[role="tab"]', list);
+      function show(tab, focus) {
+        tabs.forEach(function (t) {
+          var on = t === tab, p = document.getElementById(t.getAttribute('aria-controls'));
+          t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; if (p) p.hidden = !on;
+        });
+        if (focus) tab.focus();
+        if (tab.id && history.replaceState) history.replaceState(null, '', '#' + tab.id.replace(/^tab-/, ''));
+      }
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { show(t); });
+        t.addEventListener('keydown', function (e) {
+          var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+          if (j === null) return; e.preventDefault(); show(tabs[(j + tabs.length) % tabs.length], true);
+        });
+      });
+      var want = location.hash && $('#tab-' + location.hash.slice(1), list);
+      show(want || tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0] || tabs[0]);
+    });
+  };
+  UI.openTab = function (id) { var t = document.getElementById('tab-' + id); if (t) { t.click(); t.scrollIntoView({ block: 'nearest' }); } };
+
+  // Modal (native <dialog>) ------------------------------------------------------------------
+  UI.open = function (id) { var d = typeof id === 'string' ? document.getElementById(id) : id; if (!d) return; if (d.showModal) { if (!d.open) d.showModal(); } else d.setAttribute('open', ''); return d; };
+  UI.close = function (d) { if (!d) return; if (d.close) d.close(); else d.removeAttribute('open'); var v = $('video', d); if (v) v.pause(); if (d.dataset.temp) d.remove(); };
+  UI.video = function (src, title, wide) {
+    var d = document.createElement('dialog'); d.className = 'modal video' + (wide ? ' wide' : ''); d.dataset.temp = '1';
+    var yt = /youtu\.?be/.test(src) ? src.replace(/.*(?:v=|youtu\.be\/|shorts\/)([\w-]{6,})[^\s]*/, 'https://www.youtube.com/embed/$1?autoplay=1') : null;
+    var ig = /instagram\.com\/(reel|p)\//.test(src);
+    var body = yt ? '<iframe src="' + yt + '" allow="autoplay; fullscreen" allowfullscreen></iframe>'
+      : ig ? '<div style="padding:40px 24px;text-align:center"><p style="color:var(--text-2)">' + (window.apT ? apT('This clip lives on Instagram.') : 'This clip lives on Instagram.') + '</p><a class="btn" target="_blank" rel="noopener" href="' + src + '">Instagram →</a></div>'
+      : '<video src="' + src + '" controls autoplay playsinline></video>';
+    d.innerHTML = '<div class="modal-head"><h3>' + (title || '') + '</h3><button class="x" data-close aria-label="Close">×</button></div><div class="modal-body">' + body + '</div>';
+    document.body.appendChild(d); UI.open(d); return d;
+  };
+
+  // Drawer --------------------------------------------------------------------------------
+  UI.drawer = function (id, open) {
+    var d = typeof id === 'string' ? document.getElementById(id) : id; if (!d) return;
+    var on = open === undefined ? !d.classList.contains('open') : open;
+    if (on) UI.closeDrawers();
+    d.classList.toggle('open', on); d.setAttribute('aria-hidden', !on);
+    getScrim().classList.toggle('show', on); document.body.classList.toggle('locked', on);
+    $$('[data-drawer="' + d.id + '"]').forEach(function (b) { b.setAttribute('aria-expanded', on); });
+    if (on) { var f = $('[data-close]', d); if (f) f.focus(); }
+    return d;
+  };
+  UI.closeDrawers = function () { $$('.drawer.open').forEach(function (d) { UI.drawer(d, false); }); };
+
+  // Toast ---------------------------------------------------------------------------------
+  var toastEl, toastT;
+  UI.toast = function (html, ms) {
+    if (!toastEl) { toastEl = document.createElement('div'); toastEl.className = 'toast'; toastEl.setAttribute('role', 'status'); document.body.appendChild(toastEl); }
+    toastEl.innerHTML = html; toastEl.style.pointerEvents = 'auto';
+    requestAnimationFrame(function () { toastEl.classList.add('show'); });
+    clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('show'); }, ms || 2600);
+  };
+
+  // Checklist memory ----------------------------------------------------------------------
+  UI.checklists = function (root) {
+    $$('.check[data-check]', root).forEach(function (ul) {
+      if (ul.__ap) return; ul.__ap = true;
+      var key = 'ap:check:' + ul.dataset.check, saved = {};
+      try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {}
+      $$('input[type="checkbox"]', ul).forEach(function (c, i) {
+        var id = c.value || i; c.checked = !!saved[id]; c.closest('li').classList.toggle('done', c.checked);
+        c.addEventListener('change', function () {
+          saved[id] = c.checked; c.closest('li').classList.toggle('done', c.checked);
+          try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {}
+          ul.dispatchEvent(new CustomEvent('ap:check', { bubbles: true, detail: saved }));
+        });
+      });
+    });
+  };
+
+  // Delegated openers / closers -----------------------------------------------------------
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-modal],[data-drawer],[data-video],[data-close],[data-tab]'); if (!t) return;
+    if (t.hasAttribute('data-close')) { e.preventDefault(); var dlg = t.closest('dialog'); if (dlg) UI.close(dlg); else UI.closeDrawers(); return; }
+    if (t.dataset.modal) { e.preventDefault(); UI.open(t.dataset.modal); }
+    else if (t.dataset.drawer) { e.preventDefault(); UI.drawer(t.dataset.drawer); }
+    else if (t.dataset.video) { e.preventDefault(); UI.video(t.dataset.video, t.dataset.title || t.getAttribute('aria-label') || '', t.dataset.wide != null); }
+    else if (t.dataset.tab) { e.preventDefault(); UI.openTab(t.dataset.tab); }
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') UI.closeDrawers(); });
+  // click on a dialog's backdrop closes it
+  document.addEventListener('click', function (e) { if (e.target.tagName === 'DIALOG' && e.target.classList.contains('modal')) UI.close(e.target); });
+  document.addEventListener('close', function (e) { if (e.target.tagName === 'DIALOG' && e.target.dataset.temp) e.target.remove(); }, true);
+
+  UI.init = function (root) { UI.tabs(root); UI.checklists(root); };
+  document.addEventListener('DOMContentLoaded', function () { UI.init(document); });
+})();

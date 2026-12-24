@@ -481,3 +481,96 @@ html[lang="ko"] h1{font-size:clamp(40px,8vw,88px);line-height:1.02}
 .lang button:not(.on):hover{color:var(--ink)}
 footer .lang{margin:14px 0 0}
 .trust div span[data-n],.trust div span[data-followers]{display:block;font:800 28px/1 var(--display);color:var(--text);margin:0;letter-spacing:0;text-transform:none}
+
+/* ===== v4.0 — shared components (tabs, modal, drawer, table, skeleton, checklist, bars, toast, field) =====
+   Every new page or section is built from these plus the v3 pieces above. Inventory: docs/playbooks/design-system.md */
+:root{--ok:#5EEAD4;--warn:#FFC857;--bad:#FF7A7A;--z-nav:60;--z-sticky:70;--z-drawer:80;--z-modal:90;--z-toast:100;--ease:cubic-bezier(.2,.7,.2,1)}
+/* Tabs: <div class="tabbar" role="tablist"><button class="tab" role="tab" aria-selected="true" aria-controls="p1" id="t1">…</button></div><section class="panel" role="tabpanel" id="p1" aria-labelledby="t1">…</section> */
+.tabbar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);margin:0 0 22px;max-width:100%}
+.tabbar::-webkit-scrollbar{display:none}
+.tabbar .tab{border:0;flex:0 0 auto}
+.tabbar .tab[aria-selected="true"]{background:var(--text);color:var(--bg)}
+.panel[hidden]{display:none}
+.panel{animation:fadein .25s var(--ease)}
+@keyframes fadein{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+/* Modal: <dialog class="modal" id="x"><div class="modal-head"><h3>…</h3><button class="x" data-close>×</button></div><div class="modal-body">…</div></dialog>  opener: <button data-modal="x"> */
+.modal{border:1px solid var(--line-2);border-radius:var(--r);background:var(--bg-2);color:var(--text);padding:0;width:min(720px,calc(100vw - 24px));max-height:calc(100vh - 24px);box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.modal::backdrop{background:rgba(5,8,6,.7);backdrop-filter:blur(6px)}
+.modal[open]{animation:pop .22s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;border-bottom:1px solid var(--line)}
+.modal-head h3{font-size:22px}
+.modal-body{padding:20px;overflow:auto;max-height:calc(100vh - 110px);color:var(--text-2);font-size:16px}
+.modal-body p:last-child{margin:0}
+.modal.video .modal-body{padding:0;background:#000}
+.modal.video video,.modal.video iframe{width:100%;aspect-ratio:9/16;max-height:80vh;border:0;display:block;margin:0 auto}
+.modal.video.wide video,.modal.video.wide iframe{aspect-ratio:16/9}
+.x{appearance:none;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);width:40px;height:40px;border-radius:999px;font:400 24px/1 var(--body);cursor:pointer;display:grid;place-items:center}
+.x:hover{background:rgba(255,255,255,.1)}
+/* Drawer (right panel, also the phone menu): <aside class="drawer" id="kit" aria-hidden="true"><div class="drawer-head">…<button class="x" data-close>×</button></div><div class="drawer-body">…</div><div class="drawer-foot">…</div></aside>  opener: <button data-drawer="kit"> */
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,92vw);z-index:var(--z-drawer);background:var(--bg-2);border-left:1px solid var(--line-2);transform:translateX(104%);transition:transform .32s var(--ease);display:flex;flex-direction:column;box-shadow:-30px 0 60px -30px rgba(0,0,0,.8)}
+.drawer.open{transform:none}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-size:22px}
+.drawer-body{padding:16px 20px;overflow:auto;flex:1}
+.drawer-foot{padding:16px 20px;border-top:1px solid var(--line);background:var(--surface)}
+.drawer-foot .btn{width:100%}
+.scrim{position:fixed;inset:0;background:rgba(5,8,6,.6);backdrop-filter:blur(4px);z-index:calc(var(--z-drawer) - 1);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.show{opacity:1;pointer-events:auto}
+body.locked{overflow:hidden}
+/* Row inside a drawer or list: thumb · text · aside */
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .th{width:56px;height:56px;border-radius:12px;background:var(--surface-2);overflow:hidden;display:grid;place-items:center;font:800 12px var(--display);color:var(--mute)}
+.row .th img{width:100%;height:100%;object-fit:cover}
+.row h4{font:700 16px/1.2 var(--body);margin:0 0 2px;text-transform:none;letter-spacing:0}
+.row p{margin:0;font-size:13px;color:var(--mute)}
+.row .pr{font:800 18px var(--display)}
+/* Table: <div class="table-wrap"><table class="table">…  (header column sticky on phones) */
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface)}
+.table{width:100%;border-collapse:collapse;min-width:520px;font-size:15px}
+.table th,.table td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;color:var(--text-2)}
+.table thead th{font:700 13px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);background:var(--surface-2)}
+.table tbody th{font:600 15px var(--body);color:var(--text);background:var(--surface);position:sticky;left:0}
+.table tr:last-child td,.table tr:last-child th{border-bottom:0}
+.table td.num,.table .num{font:800 20px/1 var(--display);color:var(--text)}
+.table td.ok{color:var(--ok)}.table td.bad{color:var(--bad)}
+/* Skeleton: <div class="skel" style="height:120px"></div>  .skel.text (one line) .skel.card */
+.skel{position:relative;overflow:hidden;background:var(--surface-2);border-radius:12px;min-height:14px}
+.skel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent);transform:translateX(-100%);animation:shimmer 1.4s infinite}
+@keyframes shimmer{to{transform:translateX(100%)}}
+.skel.text{height:14px;margin:8px 0;width:80%}.skel.text.short{width:45%}
+.skel.card{aspect-ratio:4/5;border-radius:var(--r)}
+@media (prefers-reduced-motion:reduce){.skel::after,.panel,.modal[open]{animation:none}}
+/* Checklist: <ul class="check" data-check="gate0"><li><label><input type="checkbox"> <span>…</span></label></li></ul>  state kept in localStorage when data-check is set */
+.check{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.check li{margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm)}
+.check label{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;padding:14px 16px;cursor:pointer;color:var(--text-2);font-size:15px}
+.check input{appearance:none;width:22px;height:22px;margin:1px 0 0;border:2px solid var(--line-2);border-radius:7px;display:grid;place-items:center;background:transparent;cursor:pointer}
+.check input:checked{background:var(--volt);border-color:var(--volt)}
+.check input:checked::after{content:"";width:6px;height:11px;border:solid var(--volt-ink);border-width:0 3px 3px 0;transform:translateY(-1px) rotate(45deg)}
+.check input:checked+span{color:var(--text)}
+.check li.done{border-color:rgba(230,255,63,.35)}
+.check small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+/* Bars: two-value comparison for Gate 0 → 42.  <div class="bars"><div class="bar" style="--v:72%"><i></i><b>1.92 s</b><span>Gate 0</span></div><div class="bar on" style="--v:100%">… */
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center;font-size:13px;color:var(--mute)}
+.bar i{display:block;height:12px;border-radius:999px;background:var(--surface-2);position:relative;overflow:hidden;grid-column:1}
+.bar i::after{content:"";position:absolute;inset:0;width:var(--v,0%);background:var(--text-2);border-radius:999px;transition:width .8s var(--ease)}
+.bar.on i::after{background:var(--volt)}
+.bar b{font:800 18px/1 var(--display);color:var(--text);grid-column:2;grid-row:1}
+.bar span{grid-column:1/-1;margin-top:-4px}
+/* Toast: window.apUI.toast('Added to My Kit') */
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);z-index:var(--z-toast);background:var(--text);color:var(--bg);font:600 15px var(--body);padding:12px 18px;border-radius:999px;opacity:0;transition:opacity .25s,transform .25s var(--ease);pointer-events:none;box-shadow:0 20px 40px -20px rgba(0,0,0,.8);display:flex;gap:12px;align-items:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast a{color:var(--bg);font-weight:700}
+/* Field: <label class="field"><span>Email</span><input type="email"></label> */
+.field{display:grid;gap:6px;font:600 13px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.field input,.field select,.field textarea{appearance:none;width:100%;border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--text);border-radius:14px;padding:14px 16px;font:400 16px var(--body);letter-spacing:0;text-transform:none}
+.field input:focus{outline:2px solid var(--volt);outline-offset:0;border-color:transparent}
+/* Note / callout */
+.note{border-left:3px solid var(--volt);padding:12px 16px;background:var(--surface);border-radius:0 var(--r-sm) var(--r-sm) 0;color:var(--text-2);font-size:15px}
+.note b{color:var(--text)}
+/* Counter pill (My Kit count in nav) */
+.pill-n{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--volt);color:var(--volt-ink);font:800 12px/1 var(--display);margin-left:6px}
+.pill-n:empty,.pill-n[data-n="0"]{display:none}

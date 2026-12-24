@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>UI kit | Alpha Performance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/config.js"></script>
+<script src="../assets/i18n.js" data-base="../"></script>
+<style>
+  .sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+  .sw div{border:1px solid var(--line);border-radius:var(--r-sm);padding:12px;font:600 12px/1.4 var(--body);color:var(--text-2)}
+  .sw i{display:block;height:44px;border-radius:10px;margin-bottom:8px;border:1px solid var(--line)}
+  .uikit h2{font-size:clamp(28px,4vw,44px);margin:0 0 6px}
+  .uikit section{padding:36px 0;border-bottom:1px solid var(--line)}
+  .uikit code{font:500 13px ui-monospace,Menlo,monospace;color:var(--volt);background:rgba(230,255,63,.08);padding:2px 6px;border-radius:6px}
+  .demo{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .two{display:grid;gap:20px;grid-template-columns:1fr 1fr}.two>*{min-width:0}@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="uikit">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><i></i>Alpha Performance</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Pages">
+      <a href="../programs/">Program</a>
+      <a href="../shop/">Gear</a>
+      <a href="../lab/">Lab</a>
+      <a href="../about/">Coach</a>
+      <span class="lang" data-lang-switch></span>
+      <a class="btn" href="../programs/">Get the program</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <p class="eyebrow">Internal · not linked</p>
+    <h1 style="font-size:clamp(40px,7vw,88px)">UI kit v4.0</h1>
+    <p class="lede">Every page is assembled from these pieces. If a new section needs something that is not here, add it here first.</p>
+  </section>
+
+  <section>
+    <h2>01 · Tokens</h2>
+    <div class="sw">
+      <div><i style="background:var(--bg)"></i>--bg</div><div><i style="background:var(--bg-2)"></i>--bg-2</div><div><i style="background:var(--surface)"></i>--surface</div><div><i style="background:var(--surface-2)"></i>--surface-2</div>
+      <div><i style="background:var(--volt)"></i>--volt (CTA)</div><div><i style="background:var(--text)"></i>--text</div><div><i style="background:var(--text-2)"></i>--text-2</div><div><i style="background:var(--mute)"></i>--mute</div>
+      <div><i style="background:var(--pro)"></i>--pro</div><div><i style="background:var(--player)"></i>--player</div><div><i style="background:var(--ok)"></i>--ok</div><div><i style="background:var(--warn)"></i>--warn</div><div><i style="background:var(--bad)"></i>--bad</div>
+    </div>
+    <p class="tiny" style="margin-top:12px;color:var(--mute)">Radius <code>--r 22px</code> cards · <code>--r-sm 14px</code> inner · <code>999px</code> pills. Z-index: nav 60 · sticky 70 · drawer 80 · modal 90 · toast 100.</p>
+  </section>
+
+  <section>
+    <h2>02 · Type</h2>
+    <h1>H1 Display</h1>
+    <h2>H2 Section</h2>
+    <h3>H3 Card title</h3>
+    <p class="lede">Lede: Barlow 17–21px, --text-2, max 62ch.</p>
+    <p>Body 17px/1.55. <span class="accent">Accent</span> · <span class="outline" style="font:800 40px var(--display)">OUTLINE</span></p>
+    <p class="eyebrow">Eyebrow 12px tracked</p>
+  </section>
+
+  <section>
+    <h2>03 · Buttons, chips, segment</h2>
+    <div class="demo">
+      <a class="btn" href="#">Primary <span class="arr">→</span></a>
+      <a class="btn ghost" href="#">Ghost</a>
+      <a class="btn dark" href="#">Dark</a>
+      <a class="btn small" href="#">Small</a>
+      <span class="seg"><button aria-pressed="true">I play</button><button>I coach</button></span>
+      <button class="chip" aria-pressed="true">Chip on</button><button class="chip">Chip</button>
+      <span class="pill-n" data-n="3">3</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>04 · Tabs</h2>
+    <div class="tabbar" role="tablist" aria-label="Demo">
+      <button class="tab" role="tab" id="tab-use" aria-controls="p-use" aria-selected="true">How I use it</button>
+      <button class="tab" role="tab" id="tab-choose" aria-controls="p-choose">Choose</button>
+      <button class="tab" role="tab" id="tab-rev" aria-controls="p-rev">Reviews</button>
+      <button class="tab" role="tab" id="tab-det" aria-controls="p-det">Details</button>
+    </div>
+    <section class="panel" role="tabpanel" id="p-use" aria-labelledby="tab-use"><p>Panel one. Arrow keys move between tabs; the URL hash follows (<code>#choose</code> opens the second).</p></section>
+    <section class="panel" role="tabpanel" id="p-choose" aria-labelledby="tab-choose" hidden><p>Panel two.</p></section>
+    <section class="panel" role="tabpanel" id="p-rev" aria-labelledby="tab-rev" hidden><p>Panel three.</p></section>
+    <section class="panel" role="tabpanel" id="p-det" aria-labelledby="tab-det" hidden><p>Panel four.</p></section>
+  </section>
+
+  <section>
+    <h2>05 · Modal, video, drawer, toast</h2>
+    <div class="demo">
+      <button class="btn ghost" data-modal="m-size">Size guide (modal)</button>
+      <button class="btn ghost" data-video="../videos/aqua-bag.mp4" data-title="Aqua bag · anti-rotation lunge">Play clip (video modal)</button>
+      <button class="btn ghost" data-drawer="d-kit" aria-expanded="false">My Kit (drawer) <span class="pill-n" data-n="2">2</span></button>
+      <button class="btn ghost" onclick="apUI.toast('Added to My Kit · <a href=\'#\' data-drawer=\'d-kit\'>Open</a>')">Toast</button>
+    </div>
+    <dialog class="modal" id="m-size">
+      <div class="modal-head"><h3>Which size?</h3><button class="x" data-close aria-label="Close">×</button></div>
+      <div class="modal-body"><p>Grip socks: buy two sizes if you are between. A tight fit is the point.</p><p>Medicine ball: 3 kg under 65 kg body weight, 4–5 kg above.</p></div>
+    </dialog>
+    <aside class="drawer" id="d-kit" aria-hidden="true" aria-label="My Kit">
+      <div class="drawer-head"><h3>My Kit <span class="pill-n" data-n="2">2</span></h3><button class="x" data-close aria-label="Close">×</button></div>
+      <div class="drawer-body">
+        <div class="row"><div class="th">GS</div><div><h4>Grip socks (3 pack)</h4><p>Job 1 · Grip and sweat</p></div><div class="pr">€12</div></div>
+        <div class="row"><div class="th">BD</div><div><h4>Balance ball / disc</h4><p>Job 3 · Landing</p></div><div class="pr">€19</div></div>
+        <p class="note" style="margin-top:16px"><b>Checkout happens at the partner store.</b> Each item opens its own page there; the price is the same for you.</p>
+      </div>
+      <div class="drawer-foot"><a class="btn" href="#">Open 2 partner pages →</a></div>
+    </aside>
+  </section>
+
+  <section>
+    <h2>06 · Table, checklist, bars, skeleton</h2>
+    <div class="two">
+      <div>
+        <div class="table-wrap"><table class="table">
+          <thead><tr><th>Test</th><th>Gate 0</th><th>Gate 21</th><th>Gate 42</th></tr></thead>
+          <tbody>
+            <tr><th>First 3 Steps · 10 m</th><td class="num">1.92 s</td><td class="num">1.86 s</td><td class="num ok">1.78 s</td></tr>
+            <tr><th>30 m</th><td class="num">4.41 s</td><td class="num">4.35 s</td><td class="num ok">4.22 s</td></tr>
+            <tr><th>Single-leg hop</th><td class="num">1.62 m</td><td class="num">1.70 m</td><td class="num ok">1.81 m</td></tr>
+          </tbody>
+        </table></div>
+        <p class="tiny" style="color:var(--mute);margin-top:8px">Demo numbers only. Real tables take values from a consented Case File.</p>
+        <div class="bars" style="margin-top:20px">
+          <div class="bar" style="--v:92%"><i></i><b>1.92 s</b><span>Gate 0 · 10 m</span></div>
+          <div class="bar on" style="--v:100%"><i></i><b>1.78 s</b><span>Gate 42 · 10 m</span></div>
+        </div>
+      </div>
+      <div>
+        <ul class="check" data-check="demo">
+          <li><label><input type="checkbox" value="a"><span>Ran the bodyweight version for two weeks first<small>If not, you do not need this yet.</small></span></label></li>
+          <li><label><input type="checkbox" value="b"><span>Know which week of the program it appears in</span></label></li>
+          <li><label><input type="checkbox" value="c"><span>Checked the alternative in the same job</span></label></li>
+        </ul>
+        <div style="margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div><div class="skel card"></div><div class="skel text"></div><div class="skel text short"></div></div>
+          <div><div class="skel card"></div><div class="skel text"></div><div class="skel text short"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>07 · Field, note, story card</h2>
+    <div class="two">
+      <div style="display:grid;gap:12px">
+        <label class="field"><span>Email</span><input type="email" placeholder="you@club.de"></label>
+        <p class="note"><b>Not medical advice.</b> If you are injured, get assessed by a physio first.</p>
+      </div>
+      <div id="story"></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><div class="bigbrand">Alpha Performance</div><p style="color:var(--mute)">Internal UI kit. Not linked from the site.</p></div></footer>
+<script src="../assets/site.js"></script>
+<script>
+  document.getElementById('story').appendChild(window.apStory.card({name:'Demo',role:'Winger, U19',place:'Dortmund',period:'6 weeks',start:'Started 3 Nov',process:['Kept 21 of 24 sessions','Repeated Push week 2'],result:'10 m: 1.92 → 1.78 s',quote:'First step felt like it finally had something under it.',source:'Demo card, not a real review'}));
+</script>
+</body>
+</html>
