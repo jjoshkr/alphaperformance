@@ -11,6 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <script src="../assets/config.js"></script>
+<script src="../assets/i18n.js" data-base="../"></script>
 <style>
 .shop-hero{min-height:auto;padding:120px 0 40px;align-items:flex-start}
 .shop-hero h1{font-size:clamp(48px,9vw,112px)}
@@ -31,6 +32,7 @@
       <a href="./" aria-current="page">Gear</a>
       <a href="../lab/">Lab</a>
       <a href="../about/">Coach</a>
+      <span class="lang" data-lang-switch></span>
       <a class="btn" href="../programs/">Get the program</a>
     </nav>
   </div>
@@ -120,6 +122,7 @@
       <div><h4>Pages</h4><p><a href="../programs/">Program</a></p><p><a href="./">Gear</a></p><p><a href="../lab/">Lab</a></p><p><a href="../about/">Coach</a></p></div>
       <div><h4>Contact</h4><p><a data-ig href="#" target="_blank" rel="noopener">Instagram</a></p><p><a data-ig-dm href="#" target="_blank" rel="noopener">Send a DM</a></p></div>
     </div>
+    <span class="lang" data-lang-switch></span>
     <p style="margin-top:26px;color:var(--mute)">Product links lead to a partner store that handles payment, shipping and returns. Training content is general education, not medical advice. © 2026 Alpha Performance</p>
   </div>
 </footer>
@@ -141,30 +144,30 @@
   function buyBtn(p, cls){
     var a=document.createElement('a'); a.className='btn '+(cls||'btn-wide small');
     var ok=p.buy_url && p.buy_url.indexOf('REPLACE')===-1;
-    if (ok){ var u=new URL(p.buy_url); if(!u.searchParams.has('utm_source')){u.searchParams.set('utm_source','alphaperformance');u.searchParams.set('utm_medium','shop');u.searchParams.set('utm_campaign',p.id);} a.href=u.toString(); a.target='_blank'; a.rel='noopener sponsored'; a.textContent='Buy at partner store'; }
-    else { a.href='#'; a.textContent='Coming soon'; a.classList.add('ghost'); a.setAttribute('aria-disabled','true'); a.addEventListener('click',function(e){e.preventDefault();}); }
+    if (ok){ var u=new URL(p.buy_url); if(!u.searchParams.has('utm_source')){u.searchParams.set('utm_source','alphaperformance');u.searchParams.set('utm_medium','shop');u.searchParams.set('utm_campaign',p.id);} a.href=u.toString(); a.target='_blank'; a.rel='noopener sponsored'; a.textContent=apT('Buy at partner store'); }
+    else { a.href='#'; a.textContent=apT('Coming soon'); a.classList.add('ghost'); a.setAttribute('aria-disabled','true'); a.addEventListener('click',function(e){e.preventDefault();}); }
     a.addEventListener('click',function(){ window.apTrack('gear_buy_'+p.id); });
     return a;
   }
   function pickCard(p, job){
     var el=document.createElement('article'); el.className='pick reveal in'; el.id=p.id;
     var m=document.createElement('div'); m.className='pmedia '+(p.category||''); m.appendChild(media(p));
-    if (p.program){ var b2=document.createElement('span'); b2.className='badge right'; b2.textContent='In the program'; m.appendChild(b2); }
+    if (p.program){ var b2=document.createElement('span'); b2.className='badge right'; b2.textContent=apT('In the program'); m.appendChild(b2); }
     m.addEventListener('click',function(){ location.href='item/?id='+p.id; });
     var body=document.createElement('div'); body.className='pbody';
-    var lab=document.createElement('span'); lab.className='lab'; lab.textContent='The pick · '+job.title;
+    var lab=document.createElement('span'); lab.className='lab'; lab.textContent=apT('The pick · ')+job.title;
     var h=document.createElement('h3'); var hl=document.createElement('a'); hl.href='item/?id='+p.id; hl.textContent=p.name; hl.style.cssText='color:inherit;text-decoration:none'; h.appendChild(hl);
     var why=document.createElement('p'); why.className='why'; why.textContent=p.why||p.tagline||'';
     var tags=document.createElement('div'); tags.className='tags'; (p.used_in||[]).forEach(function(t){var s=document.createElement('span'); s.textContent=t; tags.appendChild(s);});
-    var price=document.createElement('div'); price.className='price'; price.innerHTML=(p.price||'')+'<small>partner store</small>';
-    var more=document.createElement('a'); more.href='item/?id='+p.id; more.className='tiny'; more.style.cssText='color:var(--volt);text-decoration:none;font-weight:600'; more.textContent='How I use it, how to choose one, reviews →';
+    var price=document.createElement('div'); price.className='price'; price.innerHTML=(p.price||'')+'<small>'+apT('partner store')+'</small>';
+    var more=document.createElement('a'); more.href='item/?id='+p.id; more.className='tiny'; more.style.cssText='color:var(--volt);text-decoration:none;font-weight:600'; more.textContent=apT('How I use it, how to choose one, reviews →');
     body.append(lab,h,why,tags,price,more,buyBtn(p)); el.append(m,body); return el;
   }
   function altRow(p){
     var a=document.createElement('a'); a.className='alt'; a.href='item/?id='+p.id; a.id=p.id;
     var th=document.createElement('div'); th.className='th'; if(p.image){ var im=document.createElement('img'); im.src=p.image; im.alt=''; im.loading='lazy'; th.appendChild(im); }
     var mid=document.createElement('div'); var h=document.createElement('h4'); h.textContent=p.name; var t=document.createElement('p'); t.textContent=p.tagline||''; mid.append(h,t);
-    var pr=document.createElement('div'); pr.className='pr'; pr.innerHTML=(p.price||'')+'<small>details →</small>';
+    var pr=document.createElement('div'); pr.className='pr'; pr.innerHTML=(p.price||'')+'<small>'+apT('details →')+'</small>';
     a.append(th,mid,pr); a.addEventListener('click',function(){ window.apTrack('gear_alt_'+p.id); }); return a;
   }
   function renderJobs(){
@@ -174,13 +177,13 @@
       var p=byId(j.pick); if(!p) return;
       var sec=document.createElement('section'); sec.className='job'; sec.id='job-'+j.id;
       var head=document.createElement('div'); head.className='job-head reveal in';
-      head.innerHTML='<span class="kick">Job '+(i+1)+' of '+jobs.length+' · '+(j.segment==='pro'?'Coach / Pro':'Player')+'</span>';
+      head.innerHTML='<span class="kick">'+apT('Job {i} of {n}',{i:i+1,n:jobs.length})+' · '+(j.segment==='pro'?apT('Coach / Pro'):apT('Player'))+'</span>';
       var h3=document.createElement('h3'); h3.textContent=j.title; var w=document.createElement('p'); w.textContent=j.when; head.append(h3,w);
       var grid=document.createElement('div'); grid.className='jobgrid';
       grid.appendChild(pickCard(p,j));
       var alts=document.createElement('div'); alts.className='alts';
       var al=(j.also||[]).map(byId).filter(Boolean);
-      if (al.length){ var lab=document.createElement('span'); lab.className='lab'; lab.textContent=al.length>1?'Also in the bag':'The alternative'; alts.appendChild(lab); al.forEach(function(q){ alts.appendChild(altRow(q)); }); }
+      if (al.length){ var lab=document.createElement('span'); lab.className='lab'; lab.textContent=al.length>1?apT('Also in the bag'):apT('The alternative'); alts.appendChild(lab); al.forEach(function(q){ alts.appendChild(altRow(q)); }); }
       grid.appendChild(alts); sec.append(head,grid); box.appendChild(sec);
     });
   }
@@ -196,19 +199,19 @@
   function kitTotal(k){
     var sum=0, cur='';
     for (var i=0;i<k.items.length;i++){ var pr=byId(k.items[i]); var m=pr&&/^([€$£])\s?(\d+(?:[.,]\d+)?)/.exec(pr.price||''); if(!m) return ''; cur=m[1]; sum+=parseFloat(m[2].replace(',','.')); }
-    return ' About '+cur+Math.ceil(sum)+' for all '+k.items.length+'.';
+    return ' '+apT('About {cur}{sum} for all {n}.',{cur:cur,sum:Math.ceil(sum),n:k.items.length});
   }
   function renderKits(){
     var box=document.getElementById('kits'); box.innerHTML='';
     data.kits.forEach(function(k,i){
       var el=document.createElement('a'); el.href='#gear'; el.className='tile'; el.innerHTML='<div class="bgm grad '+(k.segment==='pro'?'blue':'volt')+'"></div>';
-      var kk=document.createElement('span'); kk.className='k'; kk.textContent=(k.segment==='pro'?'Coach / Pro':'Player'); el.appendChild(kk);
+      var kk=document.createElement('span'); kk.className='k'; kk.textContent=(k.segment==='pro'?apT('Coach / Pro'):apT('Player')); el.appendChild(kk);
       var h=document.createElement('h3'); h.textContent=k.title; el.appendChild(h);
       var p=document.createElement('p'); p.textContent=k.blurb+kitTotal(k); el.appendChild(p);
       var items=document.createElement('div'); items.className='items'; items.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px';
       k.items.forEach(function(id){ var pr=byId(id); if(pr){ var s=document.createElement('span'); s.style.cssText='font:800 13px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line-2);border-radius:10px;padding:10px 12px;background:rgba(10,15,12,.5)'; s.textContent=pr.name; items.appendChild(s);} });
       el.appendChild(items);
-      var go=document.createElement('span'); go.className='go'; go.innerHTML='See these '+k.items.length+' <span class="arr">→</span>'; el.appendChild(go);
+      var go=document.createElement('span'); go.className='go'; go.innerHTML=apT('See these {n} →',{n:k.items.length}).replace('→','<span class="arr">→</span>'); el.appendChild(go);
       el.addEventListener('click',function(){ window.apSegment.set(k.segment); window.apTrack('gear_kit_'+k.id); });
       box.appendChild(el);
     });
@@ -216,8 +219,8 @@
   document.addEventListener('ap:segment',function(e){ state.seg=e.detail; if(data) renderJobs(); });
   var disc=document.getElementById('disclosure');
   if (disc && C.PARTNER_NAME && C.PARTNER_NAME!=='PARTNER NAME') disc.textContent='Links go to '+C.PARTNER_NAME+'. If you buy through them I may earn a commission; the price is the same for you.';
-  fetch('../assets/products.json').then(function(r){return r.json();}).then(function(d){ data=d; counts(); renderKits(); renderJobs(); })
-    .catch(function(){ document.getElementById('empty').hidden=false; document.getElementById('empty').textContent='Could not load the gear list.'; });
+  fetch('../assets/products.json').then(function(r){return r.json();}).then(function(d){ data=window.apI18n?window.apI18n.data(d):d; counts(); renderKits(); renderJobs(); })
+    .catch(function(){ document.getElementById('empty').hidden=false; document.getElementById('empty').textContent=apT('Could not load the gear list.'); });
 })();
 </script>
 </body>

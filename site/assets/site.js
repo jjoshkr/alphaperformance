@@ -1,5 +1,6 @@
 /* Shared behaviour: nav, scroll reveal, analytics, segment memory, config-driven links. */
 (function () {
+  if (window.apI18n) window.apI18n.apply(document);
   var C = window.AP || {};
   var params = new URLSearchParams(location.search);
 
@@ -25,7 +26,7 @@
   if (C.INSTAGRAM) {
     document.querySelectorAll('[data-ig]').forEach(function (a) { a.href = 'https://www.instagram.com/' + C.INSTAGRAM + '/'; });
     document.querySelectorAll('[data-ig-dm]').forEach(function (a) { a.href = 'https://ig.me/m/' + C.INSTAGRAM; });
-    if (C.FOLLOWERS) document.querySelectorAll('[data-followers]').forEach(function (n) { n.textContent = C.FOLLOWERS; if (C.FOLLOWERS_CHECKED) n.title = 'Instagram followers, checked ' + C.FOLLOWERS_CHECKED; });
+    if (C.FOLLOWERS) document.querySelectorAll('[data-followers]').forEach(function (n) { n.textContent = C.FOLLOWERS; if (C.FOLLOWERS_CHECKED) n.title = (window.apT?window.apT('Instagram followers, checked '):'Instagram followers, checked ') + C.FOLLOWERS_CHECKED; });
   }
   if (C.SUBSCRIBE_URL) document.querySelectorAll('[data-subscribe]').forEach(function (a) { a.href = C.SUBSCRIBE_URL; });
   if (C.PAYHIP_URL && C.PAYHIP_URL.indexOf('REPLACE') === -1) document.querySelectorAll('[data-buy-program]').forEach(function (a) { a.href = C.PAYHIP_URL; });
@@ -82,29 +83,30 @@
 (function(){
   function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function dm(){ var C=window.AP||{}; return 'https://ig.me/m/'+(C.INSTAGRAM||''); }
+  var T = function (k, v) { return window.apT ? window.apT(k, v) : k; };
   window.apStory = {
     card: function (r) {
       var el=document.createElement('article'); el.className='story';
       var who='<div class="who"><b>'+esc(r.name||'')+'</b>'+(r.role?'<span>'+esc(r.role)+'</span>':'')+(r.place?'<span>'+esc(r.place)+'</span>':'')+'</div>';
       var proc=Array.isArray(r.process)?'<ul>'+r.process.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':'<p>'+esc(r.process||'')+'</p>';
       var ppr='<div class="ppr">'
-        +'<div><h4>How long</h4><p class="num">'+esc(r.period||'')+'</p>'+(r.start?'<p style="margin-top:6px">'+esc(r.start)+'</p>':'')+'</div>'
-        +'<div><h4>What they did</h4>'+proc+'</div>'
-        +'<div><h4>What changed</h4><p class="num">'+esc(r.result||'')+'</p></div></div>';
+        +'<div><h4>'+T('How long')+'</h4><p class="num">'+esc(r.period||'')+'</p>'+(r.start?'<p style="margin-top:6px">'+esc(r.start)+'</p>':'')+'</div>'
+        +'<div><h4>'+T('What they did')+'</h4>'+proc+'</div>'
+        +'<div><h4>'+T('What changed')+'</h4><p class="num">'+esc(r.result||'')+'</p></div></div>';
       var q=r.quote?'<q>'+esc(r.quote)+'</q>':'';
-      var src='<div class="src">'+esc(r.source||'Shared with permission')+'</div>';
+      var src='<div class="src">'+esc(r.source||T('Shared with permission'))+'</div>';
       el.innerHTML=who+ppr+q+src; return el;
     },
     empty: function (kind) {
       var el=document.createElement('div'); el.className='story-empty';
-      var what = kind==='program' ? 'Case Files' : 'reviews';
+      var none = kind==='program' ? T('No Case Files yet.') : T('No reviews yet.');
       var ask = kind==='program'
-        ? ['How long did you run it, and your Gate 0 numbers (10 m, 30 m, hop)?','What did the six weeks actually look like: sessions kept, skipped, repeated?','Your Gate 42 numbers, and the one thing you noticed on the pitch.']
-        : ['How long have you used it, and in which drills?','What did you actually do with it, week to week?','What changed: a number, a pain level, a habit?'];
-      el.innerHTML='<p style="margin:0"><b style="color:var(--text)">No '+what+' yet.</b> I only post real ones, and all of them read the same way: how long, what you did, what changed. No stars, no before/after photos.</p>'
-        +'<div class="fmt"><div><h4>How long</h4><p>Weeks, dates, how often.</p></div><div><h4>What they did</h4><p>Sessions kept, skipped, repeated. The honest version.</p></div><div><h4>What changed</h4><p>A number where there is one. A sentence where there is not.</p></div></div>'
-        +'<div><p style="margin:0 0 6px;font-weight:600;color:var(--text)">Send yours: answer these three in a DM</p><ol>'+ask.map(function(a){return '<li>'+esc(a)+'</li>';}).join('')+'</ol></div>'
-        +'<div class="ask"><a class="btn small" href="'+dm()+'" target="_blank" rel="noopener">DM my three answers</a><span style="font-size:13px;color:var(--mute)">Posted with your first name and city, only after you say yes.</span></div>';
+        ? [T('How long did you run it, and your Gate 0 numbers (10 m, 30 m, hop)?'),T('What did the six weeks actually look like: sessions kept, skipped, repeated?'),T('Your Gate 42 numbers, and the one thing you noticed on the pitch.')]
+        : [T('How long have you used it, and in which drills?'),T('What did you actually do with it, week to week?'),T('What changed: a number, a pain level, a habit?')];
+      el.innerHTML='<p style="margin:0"><b style="color:var(--text)">'+none+'</b>'+T(' I only post real ones, and all of them read the same way: how long, what you did, what changed. No stars, no before/after photos.')+'</p>'
+        +'<div class="fmt"><div><h4>'+T('How long')+'</h4><p>'+T('Weeks, dates, how often.')+'</p></div><div><h4>'+T('What they did')+'</h4><p>'+T('Sessions kept, skipped, repeated. The honest version.')+'</p></div><div><h4>'+T('What changed')+'</h4><p>'+T('A number where there is one. A sentence where there is not.')+'</p></div></div>'
+        +'<div><p style="margin:0 0 6px;font-weight:600;color:var(--text)">'+T('Send yours: answer these three in a DM')+'</p><ol>'+ask.map(function(a){return '<li>'+esc(a)+'</li>';}).join('')+'</ol></div>'
+        +'<div class="ask"><a class="btn small" href="'+dm()+'" target="_blank" rel="noopener">'+T('DM my three answers')+'</a><span style="font-size:13px;color:var(--mute)">'+T('Posted with your first name and city, only after you say yes.')+'</span></div>';
       return el;
     }
   };

@@ -11,6 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css">
 <script src="../../assets/config.js"></script>
+<script src="../../assets/i18n.js" data-base="../../"></script>
 <style>
 .item-hero{min-height:auto;padding:110px 0 48px;align-items:flex-start}
 .item{display:grid;gap:28px;grid-template-columns:1fr 1fr;align-items:start}
@@ -57,6 +58,7 @@
       <a href="../" aria-current="page">Gear</a>
       <a href="../../lab/">Lab</a>
       <a href="../../about/">Coach</a>
+      <span class="lang" data-lang-switch></span>
       <a class="btn" href="../../programs/">Get the program</a>
     </nav>
   </div>
@@ -124,6 +126,7 @@
       <div><h4>Pages</h4><p><a href="../../programs/">Program</a></p><p><a href="../">Gear</a></p><p><a href="../../lab/">Lab</a></p><p><a href="../../about/">Coach</a></p></div>
       <div><h4>Contact</h4><p><a data-ig href="#" target="_blank" rel="noopener">Instagram</a></p><p><a data-ig-dm href="#" target="_blank" rel="noopener">Send a DM</a></p></div>
     </div>
+    <span class="lang" data-lang-switch></span>
     <p style="margin-top:26px;color:var(--mute)">Product links lead to a partner store that handles payment, shipping and returns; I may earn a commission. Training content is general education, not medical advice. © 2026 Alpha Performance</p>
   </div>
 </footer>
@@ -150,24 +153,24 @@
     var b=el('div','pbody','<h3>'+p.name+'</h3><p class="tiny">'+(p.tagline||'')+'</p><div class="price">'+(p.price||'')+'</div>');
     a.append(m,b); return a;
   }
-  fetch('../../assets/products.json').then(function(r){return r.json();}).then(function(d){
+  fetch('../../assets/products.json').then(function(r){return r.json();}).then(function(d){ d=window.apI18n?window.apI18n.data(d):d;
     var p = d.products.find(function(x){return x.id===id;}) || d.products[0];
     document.title = p.name+' | Alpha Performance';
-    text('crumb-cat', CAT[p.category]||'Gear'); text('seg-label', (p.segment==='pro'?'Coach / Pro kit':'Player essentials')+' · '+(CAT[p.category]||''));
+    text('crumb-cat', apT(CAT[p.category]||'Gear')); text('seg-label', (p.segment==='pro'?apT('Coach / Pro kit'):apT('Player essentials'))+' · '+apT(CAT[p.category]||''));
     text('name', p.name); text('tagline', p.tagline); text('coachnote', p.coach_note); text('why', p.why);
-    document.getElementById('price').innerHTML = (p.price||'$—')+'<small>partner store price</small>';
-    var used=document.getElementById('used'); (p.used_in||[]).forEach(function(t){ used.appendChild(el('span',null,t)); }); if(p.program) used.appendChild(el('span',null,'Used in the 6-week program'));
+    document.getElementById('price').innerHTML = (p.price||'$—')+'<small>'+apT('partner store price')+'</small>';
+    var used=document.getElementById('used'); (p.used_in||[]).forEach(function(t){ used.appendChild(el('span',null,t)); }); if(p.program) used.appendChild(el('span',null,apT('Used in the 6-week program')));
     var how=document.getElementById('how'); (p.how||[]).forEach(function(s,i){ how.appendChild(el('li',null,'<b class="n">0'+(i+1)+'</b><span>'+s+'</span>')); });
     var ch=document.getElementById('choose'); (p.choose||[]).forEach(function(s){ ch.appendChild(el('li',null,'<span class="tick">✓</span><span>'+s+'</span>')); });
     // media
     var mm=document.getElementById('main-media'); mm.className='pmedia '+(p.category||'');
     if (p.image){ mm.innerHTML='<img src="'+fix(p.image)+'" alt="'+p.name+'">'; } else { document.getElementById('type-fallback').innerHTML=SHORT[p.id]||p.name; }
-    if (p.image_credit){ var cr=document.getElementById('credit'); cr.hidden=false; cr.innerHTML='Placeholder photo: '+p.image_credit+(p.image_credit_url?' · <a href="'+p.image_credit_url+'" target="_blank" rel="noopener" style="color:var(--mute)">source</a>':''); }
+    if (p.image_credit){ var cr=document.getElementById('credit'); cr.hidden=false; cr.innerHTML=apT('Placeholder photo: ')+p.image_credit+(p.image_credit_url?' · <a href="'+p.image_credit_url+'" target="_blank" rel="noopener" style="color:var(--mute)">source</a>':''); }
     if (p.video && /\.(mp4|webm|mov)(\?|$)/i.test(p.video)){ mm.innerHTML='<video autoplay muted loop playsinline src="'+fix(p.video)+'"'+(p.image?' poster="'+fix(p.image)+'"':'')+'></video>'; }
     // buy
     var u=buyUrl(p), buy=document.getElementById('buy'), sb=document.getElementById('sticky-buy');
-    [buy,sb].forEach(function(b){ if(u){ b.href=u; b.target='_blank'; b.rel='noopener sponsored'; } else { b.textContent='Coming soon'; b.classList.add('ghost'); b.href='#'; b.addEventListener('click',function(e){e.preventDefault();}); } b.addEventListener('click',function(){ window.apTrack('gear_buy_'+p.id); }); });
-    if(!u) document.getElementById('buy-note').textContent='Partner link not live yet. DM me and I will tell you where I buy mine.';
+    [buy,sb].forEach(function(b){ if(u){ b.href=u; b.target='_blank'; b.rel='noopener sponsored'; } else { b.textContent=apT('Coming soon'); b.classList.add('ghost'); b.href='#'; b.addEventListener('click',function(e){e.preventDefault();}); } b.addEventListener('click',function(){ window.apTrack('gear_buy_'+p.id); }); });
+    if(!u) document.getElementById('buy-note').textContent=apT('Partner link not live yet. DM me and I will tell you where I buy mine.');
     text('sticky-name', p.name); document.getElementById('sticky-name').appendChild(el('small',null,p.price||'partner store'));
     // reviews (real only, story format)
     var rv=document.getElementById('reviews');
@@ -175,7 +178,7 @@
     else { rv.appendChild(window.apStory.empty('gear')); }
     // details
     var sp=document.getElementById('spec');
-    [['Category',CAT[p.category]||''],['For',p.segment==='pro'?'Coaches, pros, return-to-play work':'Players training on their own'],['Used in',(p.used_in||[]).join(', ')],['Program',p.program?'Yes, optional drills in the 6-week program':'Not needed for the program'],['Sold by','Partner store (payment, shipping, returns)']].forEach(function(r){ sp.appendChild(el('dt',null,r[0])); sp.appendChild(el('dd',null,r[1])); });
+    [['Category',CAT[p.category]||''],['For',p.segment==='pro'?'Coaches, pros, return-to-play work':'Players training on their own'],['Used in',(p.used_in||[]).join(', ')],['Program',p.program?'Yes, optional drills in the 6-week program':'Not needed for the program'],['Sold by','Partner store (payment, shipping, returns)']].forEach(function(r){ sp.appendChild(el('dt',null,apT(r[0]))); sp.appendChild(el('dd',null,apT(r[1]))); });
     // related: same kit first, then same category
     var kit=(d.kits.find(function(k){return k.items.indexOf(p.id)!==-1;})||{items:[]}).items.filter(function(i){return i!==p.id;});
     var rel=d.products.filter(function(x){return x.id!==p.id && (kit.indexOf(x.id)!==-1 || x.category===p.category);}).slice(0,4);
@@ -186,7 +189,7 @@
     // sticky
     var sticky=document.getElementById('sticky');
     if('IntersectionObserver' in window) new IntersectionObserver(function(e){ sticky.classList.toggle('show', !e[0].isIntersecting); }).observe(buy);
-  }).catch(function(){ text('name','Could not load this item'); });
+  }).catch(function(){ text('name',apT('Could not load this item')); });
 })();
 </script>
 </body>

@@ -62,3 +62,11 @@ GDWEB 벤치마크(연세오케이정형외과 "6단계 OK CHANGE 시스템", �
 | **Return-to-Sprint Ladder** | 재활 가이드 공통 프레임. Load → Build → Sprint, 단계 사이 pass/fail gate | `/programs/#rehab` 리드 문장 + 3개 카드, 홈 재활 타일·STEP 02·드릴 타일(“Ladder rung 2 · Build”), about 원칙 02 |
 
 규칙: 새 콘텐츠·PDF·릴스 캡션에서도 같은 이름을 쓴다. "Phase 1/2/3"만 단독으로 쓰지 말고 Push/Cut/Fly 또는 Load/Build/Sprint를 붙인다. CSS는 `site.css` 맨 아래 "v3.2" 블록(`.gates`, `.gate`, `.ladder`, `.phase .sub`).
+
+## 언어 (v4.0, 2026-12-24)
+- EN + KO. 이후 DE·ES·JA·ZH는 같은 방식으로 사전 파일만 추가.
+- 구조: 페이지 HTML은 영어 원문 하나. `assets/i18n.js`가 `?lang=` → 저장된 선택(localStorage `ap:lang`) → 브라우저 언어 순으로 언어를 고르고, `assets/i18n/<lang>.js` 사전을 불러 텍스트·`alt`·`title`·meta·`<title>`을 바꾼다. `products.json`·`stories.json`의 문자열도 같은 사전으로 바뀐다(`apI18n.data()`).
+- 사전 편집: `site/assets/i18n/ko.strings.json`(영어 원문 → 한국어). 고친 뒤 `python3 tools/i18n/build.py`로 `.js` 생성, `--check ko`로 누락 확인.
+- 전환 버튼: 내비와 푸터의 `[data-lang-switch]`(EN / KO). 선택은 저장되고 새로고침.
+- 규칙: 브랜드 용어는 번역하지 않는다 — Alpha Performance, Lab, The 0·21·42 Method, Gate 0/21/42, Push → Cut → Fly, Return-to-Sprint Ladder(Load → Build → Sprint), Case Files, First 3 Steps Test. 가격은 $ 그대로.
+- 한계: 검색엔진은 영어 원문만 본다. 한국어 SEO가 필요해지면 빌드 스크립트로 `/ko/` 정적 복사본을 만든다(사전은 그대로 재사용).
