@@ -1,0 +1,26 @@
+{
+ "_note": "홈 '최근 소식' 스트립. 실제로 사이트/채널에 일어난 일만, 날짜는 실제 날짜. 최신 3개가 보인다. tag: guide|gear|site|lab|reel.",
+ "items": [
+  {
+   "date": "2026-12-24",
+   "tag": "guide",
+   "title": "Free: Gate 0 Test Sheet",
+   "text": "The three tests from the program with a sheet that keeps your day 0, 21 and 42 numbers on your phone.",
+   "href": "guides/gate0/"
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "guide",
+   "title": "Guides library is up",
+   "text": "The 6-week program and the three Return-to-Sprint guides, each with a free sample chapter and the tests inside.",
+   "href": "guides/"
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "gear",
+   "title": "Find my pick and My Kit",
+   "text": "Three questions on the gear page give you one pick, and My Kit keeps a list of what you want to buy.",
+   "href": "shop/#find"
+  }
+ ]
+}

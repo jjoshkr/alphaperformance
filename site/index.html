@@ -143,6 +143,13 @@
   </div>
 </section>
 
+<section class="tight" style="padding-top:0" id="latest">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-bottom:18px"><div><span class="idx">LATEST</span><h2 style="font-size:clamp(28px,4vw,48px)">New this month</h2></div><p class="lede" style="max-width:40ch;font-size:15px">What changed on the site and in the channel. Real dates, nothing scheduled in advance.</p></div>
+    <div class="latest reveal" id="latest-list"><div class="skel card" style="height:110px"></div><div class="skel card" style="height:110px"></div><div class="skel card" style="height:110px"></div></div>
+  </div>
+</section>
+
 <section class="tight" style="padding-top:0">
   <div class="wrap">
     <div class="section-head reveal" style="margin-bottom:18px"><div><span class="idx">TRAIN BY GOAL</span><h2 style="font-size:clamp(28px,4vw,48px)">What do you need?</h2></div></div>
@@ -150,8 +157,8 @@
       <!-- Each tile takes a looping clip or a reel thumbnail: <video data-lazy data-src="videos/speed.mp4" muted loop playsinline></video> -->
       <a class="goal" href="programs/"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Speed</b><small>First 10 m, top speed</small></a>
       <a class="goal" href="programs/#plan"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Agility</b><small>Cuts, braking, re-accel</small></a>
-      <a class="goal" href="programs/#guides"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Hamstring</b><small>Return to sprint</small></a>
-      <a class="goal" href="programs/#guides"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Knee &amp; ankle</b><small>Landing, stability</small></a>
+      <a class="goal" href="guides/item/?id=rts-hamstring"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Hamstring</b><small>Return to sprint</small></a>
+      <a class="goal" href="guides/item/?id=rts-ankle"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Knee &amp; ankle</b><small>Landing, stability</small></a>
       <a class="goal" href="shop/?for=pro"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Strength</b><small>Aqua bag, med ball, TRX</small></a>
       <a class="goal" href="lab/"><span class="sheen" aria-hidden="true"></span><span class="play" aria-hidden="true"></span><b>Weekly plan</b><small>The Lab, $4.99 / mo</small></a>
     </div>
@@ -268,6 +275,19 @@
   document.addEventListener('ap:segment', function(e){ apply(e.detail); });
   var sticky=document.getElementById('sticky'), hero=document.querySelector('.hero');
   if ('IntersectionObserver' in window && sticky && hero) new IntersectionObserver(function(e){ sticky.classList.toggle('show', !e[0].isIntersecting); }).observe(hero);
+})();
+</script>
+<script>
+(function(){
+  var T=window.apT, box=document.getElementById('latest-list'); if(!box) return;
+  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  var TAG={guide:T('Guide'),gear:T('Gear'),site:T('Site'),lab:T('Lab'),reel:T('Reel')};
+  fetch('assets/latest.json').then(function(r){return r.json();}).then(function(d){ d=window.apI18n?window.apI18n.data(d):d;
+    var items=(d.items||[]).slice().sort(function(a,b){return b.date<a.date?-1:1;}).slice(0,3); box.innerHTML='';
+    if(!items.length){ box.closest('section').hidden=true; return; }
+    items.forEach(function(it){ var dt=new Date(it.date+'T00:00:00'); var lang=(window.apI18n&&window.apI18n.lang)||'en'; var ds=isNaN(dt)?it.date:dt.toLocaleDateString(lang==='ko'?'ko-KR':'en-GB',{month:'short',day:'numeric'});
+      box.insertAdjacentHTML('beforeend','<a href="'+esc(it.href)+'"><time datetime="'+esc(it.date)+'">'+esc(ds)+'</time><div><b>'+esc(it.title)+'</b><small>'+esc(it.text)+'</small><br><span class="tag">'+esc(TAG[it.tag]||it.tag)+'</span></div></a>'); });
+  }).catch(function(){ box.closest('section').hidden=true; });
 })();
 </script>
 </body>

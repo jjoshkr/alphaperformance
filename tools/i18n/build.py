@@ -33,12 +33,12 @@ def strings():
     def walk(o):
         if isinstance(o, dict):
             for k, v in o.items():
-                if k.startswith('_') or k in ('id', 'image', 'video', 'buy_url', 'image_credit_url', 'coach_note_en', 'cover', 'kind', 'status', 'buy', 'page', 'page', 'pick', 'also', 'items', 'segment', 'category', 'price', 'icon'): continue
+                if k.startswith('_') or k in ('id', 'image', 'video', 'buy_url', 'image_credit_url', 'coach_note_en', 'cover', 'date', 'tag', 'href', 'kind', 'status', 'buy', 'page', 'page', 'pick', 'also', 'items', 'segment', 'category', 'price', 'icon'): continue
                 walk(v)
         elif isinstance(o, list):
             for x in o: walk(x)
         elif isinstance(o, str) and re.search('[A-Za-z]{3}', o): out.add(o)
-    for jf in ('products.json', 'guides.json'):
+    for jf in ('products.json', 'guides.json', 'latest.json'):
         d = json.load(open(os.path.join(ROOT, 'assets', jf), encoding='utf-8'))
         walk({k: v for k, v in d.items() if not k.startswith('_')})
     return out

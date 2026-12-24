@@ -82,7 +82,20 @@
   function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function dm(){ var C=window.AP||{}; return 'https://ig.me/m/'+(C.INSTAGRAM||''); }
   var T = function (k, v) { return window.apT ? window.apT(k, v) : k; };
-  window.apStory = {
+  var apStory = window.apStory = {
+    /* Optional gate chart. r.gates = {"0":{t10,t30,hl,hr}, "21":{...}, "42":{...}} (seconds / metres, numbers only).
+       Lower is better for t10/t30, higher for hops. Renders nothing unless at least two gates have the same test. */
+    chart: function (r) {
+      var g=r.gates; if(!g) return '';
+      var TESTS=[['t10',T('First 3 Steps · 10 m'),'s',true],['t30','30 m','s',true],['hl',T('Hop · left'),'m',false],['hr',T('Hop · right'),'m',false]];
+      var keys=Object.keys(g).sort(function(a,b){return a-b;}), out='';
+      TESTS.forEach(function(t){
+        var vals=keys.map(function(k){ var v=g[k]&&g[k][t[0]]; return typeof v==='number'?v:null; }); if(vals.filter(function(v){return v!=null;}).length<2) return;
+        var nums=vals.filter(function(v){return v!=null;}), best=t[3]?Math.min.apply(null,nums):Math.max.apply(null,nums), max=Math.max.apply(null,nums);
+        out+='<div><h4>'+esc(t[1])+'</h4><div class="bars">'+keys.map(function(k,i){ var v=vals[i]; if(v==null) return ''; var pct=t[3]?best/v*100:v/max*100; return '<div class="bar'+(v===best&&i>0?' on':'')+'" style="--v:'+pct.toFixed(0)+'%"><i></i><b>'+v.toFixed(2)+' '+t[2]+'</b><span>Gate '+esc(k)+'</span></div>'; }).join('')+'</div></div>';
+      });
+      return out?'<div class="gates">'+out+'</div>':'';
+    },
     card: function (r) {
       var el=document.createElement('article'); el.className='story';
       var who='<div class="who"><b>'+esc(r.name||'')+'</b>'+(r.role?'<span>'+esc(r.role)+'</span>':'')+(r.place?'<span>'+esc(r.place)+'</span>':'')+'</div>';
@@ -93,7 +106,7 @@
         +'<div><h4>'+T('What changed')+'</h4><p class="num">'+esc(r.result||'')+'</p></div></div>';
       var q=r.quote?'<q>'+esc(r.quote)+'</q>':'';
       var src='<div class="src">'+esc(r.source||T('Shared with permission'))+'</div>';
-      el.innerHTML=who+ppr+q+src; return el;
+      el.innerHTML=who+ppr+apStory.chart(r)+q+src; return el;
     },
     empty: function (kind) {
       var el=document.createElement('div'); el.className='story-empty';

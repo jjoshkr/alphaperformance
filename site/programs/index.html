@@ -243,7 +243,7 @@
 <section class="band" id="cases">
   <div class="wrap">
     <div class="section-head reveal"><div><span class="idx">07 — CASE FILES</span><h2>Gate 0 to Gate 42,<br>as it happened</h2></div><p class="lede" style="max-width:44ch">Not testimonials. Each Case File is one player's six weeks in three parts: how long, what they did, what changed, with the numbers from both gates.</p></div>
-    <div class="cases" id="caselist"></div>
+    <div class="cases" id="caselist"><div class="skel card" style="height:160px"></div></div>
   </div>
 </section>
 
@@ -315,7 +315,7 @@
     new IntersectionObserver(function(e,o){ if(e[0].isIntersecting){ window.apTrack('view_pricing'); o.disconnect(); } },{threshold:.4}).observe(price);
   }
 })();
-  fetch('../assets/stories.json').then(function(r){return r.json();}).then(function(d){ var box=document.getElementById('caselist'); var list=(d.stories||[]).filter(function(x){return x.type==='program'&&x.consent;}); if(list.length){ list.forEach(function(x){ box.appendChild(window.apStory.card(x)); }); } else { box.appendChild(window.apStory.empty('program')); } }).catch(function(){ document.getElementById('caselist').appendChild(window.apStory.empty('program')); });
+  fetch('../assets/stories.json').then(function(r){return r.json();}).then(function(d){ var box=document.getElementById('caselist'); box.innerHTML=''; var list=(d.stories||[]).filter(function(x){return x.type==='program'&&x.consent;}); if(list.length){ list.forEach(function(x){ box.appendChild(window.apStory.card(x)); }); } else { box.appendChild(window.apStory.empty('program')); } }).catch(function(){ document.getElementById('caselist').appendChild(window.apStory.empty('program')); });
 </script>
 </body>
 </html>

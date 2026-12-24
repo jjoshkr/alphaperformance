@@ -1,5 +1,5 @@
 {
- "_note": "후기·케이스 파일. 실제 사례만, 본인 동의(consent:true) 있는 것만 넣는다. 형식은 기간·과정·결과 3단: period(얼마나), process(무엇을 했나, 2~4줄), result(무엇이 바뀌었나, 가능하면 수치). 별점·Before/After 사진 없음. type: program(6주 스피드) | rehab(Return-to-Sprint Ladder) | gear(제품, product에 id). source: 'DM, with permission' 같은 출처. 비어 있으면 페이지는 형식 안내 + 보내는 방법을 보여준다. _example은 렌더되지 않는 작성 예시다.",
+ "_note": "후기·케이스 파일. 실제 사례만, 본인 동의(consent:true) 있는 것만 넣는다. 형식은 기간·과정·결과 3단: period(얼마나), process(무엇을 했나, 2~4줄), result(무엇이 바뀌었나, 가능하면 수치). 별점·Before/After 사진 없음. type: program(6주 스피드) | rehab(Return-to-Sprint Ladder) | gear(제품, product에 id). source: 'DM, with permission' 같은 출처. 비어 있으면 페이지는 형식 안내 + 보내는 방법을 보여준다. _example은 렌더되지 않는 작성 예시다. gates(선택): {\"0\":{t10,t30,hl,hr},\"21\":…,\"42\":…} 숫자만(초/미터) 넣으면 카드에 게이트 비교 막대가 그려진다. 공개 동의한 수치만.",
  "_example": {
   "id": "example",
   "type": "program",
@@ -17,7 +17,21 @@
   "result": "Gate 42: 10 m 1.84 s · 30 m 4.32 s · hop L/R 1.78/1.81 m. Hop difference went from 5% to 2%.",
   "quote": "The numbers made me keep going when it felt like nothing changed.",
   "source": "DM, with permission",
-  "consent": true
+  "consent": true,
+  "gates": {
+   "0": {
+    "t10": 1.96,
+    "t30": 4.51,
+    "hl": 1.62,
+    "hr": 1.7
+   },
+   "42": {
+    "t10": 1.84,
+    "t30": 4.32,
+    "hl": 1.78,
+    "hr": 1.81
+   }
+  }
  },
  "stories": []
 }
