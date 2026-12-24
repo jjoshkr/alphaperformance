@@ -2,6 +2,12 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-24 (Claude Code) — 리뷰 서사 형식 (사이트 v3.4)
+- 혜성 님 선택 3번째: 리뷰 서사 형식. 별점·Before/After 대신 **기간 · 과정 · 결과** 3단 카드(`window.apStory`, `site.js`). 제품 상세 Reviews와 프로그램 페이지 새 섹션 "07 — CASE FILES"(`#cases`, `site/assets/stories.json`)가 같은 렌더러를 씀. 실제 사례만, `consent: true`만 표시. 비어 있으면 형식 안내 + DM 질문 3개 + 버튼.
+- 수집 방법·DM 템플릿(EN/DE/ES)·추가 방법·법적 메모: `docs/playbooks/reviews.md`.
+- 렌더 확인(데스크톱·폰, 빈 상태와 채운 상태), JS 오류 없음. 번들 `dist/10_SITE-v3.4-story-format.zip`.
+- 다음 할 일: 마지막 포인트 "검증 가능한 숫자"(사이트의 숫자를 전부 검증 가능한 것으로만 남기기) 또는 원우 님께 첫 Case File 후보(코칭 중인 선수, 동의) 요청.
+
 ## 2026-12-24 (Claude Code) — Gear 큐레이션 압축 (사이트 v3.3)
 - 혜성 님 선택 2번째: Gear 큐레이션 압축. 필터·탭·카테고리·전체 그리드를 걷어내고 "Start with three"(두 키트) + "One pick per job"(4 jobs × 대표 1 + 대안 1~2)로 재구성. 제품 9개는 그대로. 규칙에 "Used, or gone" 추가. 자세한 구조는 `docs/playbooks/gear-shop.md` "큐레이션 압축" 절.
 - 데스크톱·폰(코치 세그먼트) 렌더 확인, 상세 페이지 정상, JS 오류 없음. 번들 `dist/9_SITE-v3.3-gear-curation.zip`.

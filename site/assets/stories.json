@@ -1,0 +1,23 @@
+{
+ "_note": "후기·케이스 파일. 실제 사례만, 본인 동의(consent:true) 있는 것만 넣는다. 형식은 기간·과정·결과 3단: period(얼마나), process(무엇을 했나, 2~4줄), result(무엇이 바뀌었나, 가능하면 수치). 별점·Before/After 사진 없음. type: program(6주 스피드) | rehab(Return-to-Sprint Ladder) | gear(제품, product에 id). source: 'DM, with permission' 같은 출처. 비어 있으면 페이지는 형식 안내 + 보내는 방법을 보여준다. _example은 렌더되지 않는 작성 예시다.",
+ "_example": {
+  "id": "example",
+  "type": "program",
+  "product": "speed-program",
+  "name": "First name only",
+  "place": "City",
+  "role": "U-17 winger",
+  "period": "6 weeks · Oct 6 – Nov 16",
+  "start": "Gate 0: 10 m 1.96 s · 30 m 4.51 s · hop L/R 1.62/1.70 m",
+  "process": [
+   "Push weeks: wall drills felt silly, falling starts clicked in week 2",
+   "Missed 2 sessions in week 3 (exams), repeated Push week as the gate said",
+   "Cut weeks: first time braking before turning instead of sliding"
+  ],
+  "result": "Gate 42: 10 m 1.84 s · 30 m 4.32 s · hop L/R 1.78/1.81 m. Hop difference went from 5% to 2%.",
+  "quote": "The numbers made me keep going when it felt like nothing changed.",
+  "source": "DM, with permission",
+  "consent": true
+ },
+ "stories": []
+}

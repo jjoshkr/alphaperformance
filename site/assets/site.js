@@ -76,3 +76,35 @@
     vids.forEach(function (v) { vo.observe(v); });
   }
 })();
+
+// Story format (period · process · result). Real stories only; empty state explains the format.
+(function(){
+  function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function dm(){ var C=window.AP||{}; return 'https://ig.me/m/'+(C.INSTAGRAM||''); }
+  window.apStory = {
+    card: function (r) {
+      var el=document.createElement('article'); el.className='story';
+      var who='<div class="who"><b>'+esc(r.name||'')+'</b>'+(r.role?'<span>'+esc(r.role)+'</span>':'')+(r.place?'<span>'+esc(r.place)+'</span>':'')+'</div>';
+      var proc=Array.isArray(r.process)?'<ul>'+r.process.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':'<p>'+esc(r.process||'')+'</p>';
+      var ppr='<div class="ppr">'
+        +'<div><h4>How long</h4><p class="num">'+esc(r.period||'')+'</p>'+(r.start?'<p style="margin-top:6px">'+esc(r.start)+'</p>':'')+'</div>'
+        +'<div><h4>What they did</h4>'+proc+'</div>'
+        +'<div><h4>What changed</h4><p class="num">'+esc(r.result||'')+'</p></div></div>';
+      var q=r.quote?'<q>'+esc(r.quote)+'</q>':'';
+      var src='<div class="src">'+esc(r.source||'Shared with permission')+'</div>';
+      el.innerHTML=who+ppr+q+src; return el;
+    },
+    empty: function (kind) {
+      var el=document.createElement('div'); el.className='story-empty';
+      var what = kind==='program' ? 'Case Files' : 'reviews';
+      var ask = kind==='program'
+        ? ['How long did you run it, and your Gate 0 numbers (10 m, 30 m, hop)?','What did the six weeks actually look like: sessions kept, skipped, repeated?','Your Gate 42 numbers, and the one thing you noticed on the pitch.']
+        : ['How long have you used it, and in which drills?','What did you actually do with it, week to week?','What changed: a number, a pain level, a habit?'];
+      el.innerHTML='<p style="margin:0"><b style="color:var(--text)">No '+what+' yet.</b> I only post real ones, and all of them read the same way: how long, what you did, what changed. No stars, no before/after photos.</p>'
+        +'<div class="fmt"><div><h4>How long</h4><p>Weeks, dates, how often.</p></div><div><h4>What they did</h4><p>Sessions kept, skipped, repeated. The honest version.</p></div><div><h4>What changed</h4><p>A number where there is one. A sentence where there is not.</p></div></div>'
+        +'<div><p style="margin:0 0 6px;font-weight:600;color:var(--text)">Send yours: answer these three in a DM</p><ol>'+ask.map(function(a){return '<li>'+esc(a)+'</li>';}).join('')+'</ol></div>'
+        +'<div class="ask"><a class="btn small" href="'+dm()+'" target="_blank" rel="noopener">DM my three answers</a><span style="font-size:13px;color:var(--mute)">Posted with your first name and city, only after you say yes.</span></div>';
+      return el;
+    }
+  };
+})();
