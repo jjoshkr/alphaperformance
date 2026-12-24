@@ -163,7 +163,7 @@
   UI.drawer = function (id, open) {
     var d = typeof id === 'string' ? document.getElementById(id) : id; if (!d) return;
     var on = open === undefined ? !d.classList.contains('open') : open;
-    if (on) UI.closeDrawers();
+    if (on) { UI.closeDrawers(); var tt = document.querySelector('.toast.show'); if (tt) tt.classList.remove('show'); }
     d.classList.toggle('open', on); d.setAttribute('aria-hidden', !on);
     getScrim().classList.toggle('show', on); document.body.classList.toggle('locked', on);
     $$('[data-drawer="' + d.id + '"]').forEach(function (b) { b.setAttribute('aria-expanded', on); });
@@ -207,7 +207,7 @@
     else if (t.dataset.video) { e.preventDefault(); UI.video(t.dataset.video, t.dataset.title || t.getAttribute('aria-label') || '', t.dataset.wide != null); }
     else if (t.dataset.tab) { e.preventDefault(); UI.openTab(t.dataset.tab); }
   });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') UI.closeDrawers(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) UI.closeDrawers(); });
   // click on a dialog's backdrop closes it
   document.addEventListener('click', function (e) { if (e.target.tagName === 'DIALOG' && e.target.classList.contains('modal')) UI.close(e.target); });
   document.addEventListener('close', function (e) { if (e.target.tagName === 'DIALOG' && e.target.dataset.temp) e.target.remove(); }, true);
@@ -237,4 +237,81 @@
     clear: function () { ids = []; save(); }
   };
   document.addEventListener('DOMContentLoaded', paint);
+})();
+
+/* ===== v4.4 Gear flow: Ask-the-coach modal, My Kit drawer (mounted on every page) ===== */
+(function () {
+  var T = function (k, v) { return window.apT ? window.apT(k, v) : k; };
+  var base = (function () { var s = document.querySelector('script[src$="i18n.js"]'); return (s && s.getAttribute('data-base')) || './'; })();
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function dm() { var C = window.AP || {}; return C.INSTAGRAM ? 'https://ig.me/m/' + String(C.INSTAGRAM).replace(/^@/, '') : '#'; }
+  var productsP = null;
+  function products() { return productsP || (productsP = fetch(base + 'assets/products.json').then(function (r) { return r.json(); }).then(function (d) { return window.apI18n ? window.apI18n.data(d) : d; })); }
+  function buyUrl(p) { if (!p.buy_url || p.buy_url.indexOf('REPLACE') !== -1) return null; var u = new URL(p.buy_url); if (!u.searchParams.has('utm_source')) { u.searchParams.set('utm_source', 'alphaperformance'); u.searchParams.set('utm_medium', 'kit'); u.searchParams.set('utm_campaign', p.id); } return u.toString(); }
+  function fix(u) { return (u || '').replace(/^\.\.\//, base); }
+
+  // Ask the coach: apUI.ask({about, text}) -> temp dialog with a copyable DM template
+  window.apUI = window.apUI || {};
+  window.apUI.ask = function (o) {
+    o = o || {};
+    var seg = window.apSegment ? window.apSegment.get() : 'player';
+    var txt = o.text || T('Hi Coach, about the {name}: I am a {who}. What I want to fix: ___ . Where I am stuck: ___ .', { name: o.about || T('gear'), who: seg === 'pro' ? T('coach') : T('player') });
+    var d = document.createElement('dialog'); d.className = 'modal'; d.dataset.temp = '1';
+    d.innerHTML = '<div class="modal-head"><h3>' + T('Ask the coach') + '</h3><button class="x" data-close aria-label="' + T('Close') + '">×</button></div>'
+      + '<div class="modal-body"><p>' + T('Copy the message, open the DM and paste it. Fill the blanks; the more specific, the better the answer.') + '</p>'
+      + '<textarea class="ask-text" rows="6" spellcheck="false">' + esc(txt) + '</textarea>'
+      + '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn small" type="button" data-copy>' + T('Copy message') + '</button><a class="btn ghost small" href="' + dm() + '" target="_blank" rel="noopener">' + T('Open Instagram DM') + '</a></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('[data-copy]').addEventListener('click', function () { var ta = d.querySelector('textarea'); ta.select(); try { navigator.clipboard.writeText(ta.value); } catch (e) { document.execCommand('copy'); } this.textContent = T('Copied'); window.apTrack('ask_copy_' + (o.id || 'kit')); });
+    window.apUI.open(d); return d;
+  };
+  document.addEventListener('click', function (e) { var t = e.target.closest('[data-ask]'); if (t) { e.preventDefault(); window.apUI.ask({ about: t.dataset.ask, id: t.dataset.askId }); } });
+
+  // My Kit drawer
+  var KD = window.apKitDrawer = {};
+  function mount() {
+    if (document.getElementById('kit')) return;
+    var a = document.createElement('aside'); a.className = 'drawer'; a.id = 'kit'; a.setAttribute('aria-hidden', 'true'); a.setAttribute('aria-label', 'My Kit');
+    a.innerHTML = '<div class="drawer-head"><h3>My Kit <span class="pill-n" data-kit-count>0</span></h3><button class="x" data-close aria-label="' + T('Close') + '">×</button></div>'
+      + '<div class="drawer-body" id="kit-body"></div><div class="drawer-foot" id="kit-foot"></div>';
+    document.body.appendChild(a);
+    render();
+  }
+  function render() {
+    var body = document.getElementById('kit-body'), foot = document.getElementById('kit-foot'); if (!body) return;
+    var ids = window.apKit ? window.apKit.list() : [];
+    if (!ids.length) {
+      body.innerHTML = '<p class="note" style="margin:0"><b>' + T('Nothing in your kit yet.') + '</b> ' + T('Tap “Add to My Kit” on any piece of gear. The list stays on this device; checkout happens at the partner store, one item at a time.') + '</p>';
+      foot.innerHTML = '<a class="btn" href="' + base + 'shop/">' + T('See the gear') + '</a>'; return;
+    }
+    body.innerHTML = '<div class="skel text"></div><div class="skel text short"></div>';
+    products().then(function (d) {
+      var list = ids.map(function (id) { return d.products.find(function (p) { return p.id === id; }); }).filter(Boolean);
+      var cur = null, sum = 0, allNum = true;
+      body.innerHTML = '';
+      list.forEach(function (p) {
+        var job = (d.jobs || []).find(function (j) { return j.pick === p.id || (j.also || []).indexOf(p.id) !== -1; });
+        var m = /^([€$£])\s?(\d+(?:[.,]\d+)?)/.exec(p.price || ''); if (m) { cur = m[1]; sum += parseFloat(m[2].replace(',', '.')); } else allNum = false;
+        var u = buyUrl(p);
+        var row = document.createElement('div'); row.className = 'row';
+        row.innerHTML = '<a class="th" href="' + base + 'shop/item/?id=' + p.id + '">' + (p.image ? '<img src="' + fix(p.image) + '" alt="">' : esc(p.name).slice(0, 2)) + '</a>'
+          + '<div><h4><a href="' + base + 'shop/item/?id=' + p.id + '" style="color:inherit;text-decoration:none">' + esc(p.name) + '</a></h4><p>' + (job ? esc(job.title) : esc(p.tagline || '')) + '</p>'
+          + '<p style="margin-top:6px;display:flex;gap:12px">' + (u ? '<a href="' + u + '" target="_blank" rel="noopener sponsored" style="color:var(--volt)">' + T('Buy at partner store') + ' →</a>' : '<span>' + T('Coming soon') + '</span>') + '<button type="button" class="linkish" data-remove="' + p.id + '">' + T('Remove') + '</button></p></div>'
+          + '<div class="pr">' + esc(p.price || '') + '</div>';
+        body.appendChild(row);
+      });
+      if (allNum && list.length > 1) { var tot = document.createElement('p'); tot.className = 'kit-total'; tot.innerHTML = '<span>' + T('About {cur}{sum} for all {n}.', { cur: cur, sum: Math.ceil(sum), n: list.length }).trim() + '</span>'; body.appendChild(tot); }
+      var note = document.createElement('p'); note.className = 'note'; note.style.marginTop = '16px';
+      note.innerHTML = '<b>' + T('Checkout happens at the partner store.') + '</b> ' + T('Each item opens its own page there; the price is the same for you.');
+      body.appendChild(note);
+      var txt = T('Hi Coach, this is my kit: {list}. I am a {who}. Anything I should swap or skip?', { list: list.map(function (p) { return p.name; }).join(', '), who: (window.apSegment && window.apSegment.get() === 'pro') ? T('coach') : T('player') });
+      foot.innerHTML = '<button class="btn" type="button" id="kit-ask">' + T('Ask the coach about this kit') + '</button><button class="linkish" type="button" id="kit-clear" style="margin:10px auto 0;display:block">' + T('Clear list') + '</button>';
+      document.getElementById('kit-ask').addEventListener('click', function () { window.apUI.ask({ text: txt, id: 'kit' }); });
+      document.getElementById('kit-clear').addEventListener('click', function () { window.apKit.clear(); });
+      body.querySelectorAll('[data-remove]').forEach(function (b) { b.addEventListener('click', function () { window.apKit.remove(b.dataset.remove); }); });
+    });
+  }
+  KD.render = render;
+  document.addEventListener('ap:kit', render);
+  document.addEventListener('DOMContentLoaded', mount);
 })();

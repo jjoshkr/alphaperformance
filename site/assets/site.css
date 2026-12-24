@@ -594,3 +594,26 @@ body.locked{overflow:hidden}
 footer .cols{grid-template-columns:2fr 1fr 1fr 1fr}
 footer .legal{margin-top:26px;color:var(--mute);font-size:13px;max-width:90ch}
 @media (max-width:760px){footer .cols{grid-template-columns:1fr 1fr}footer .cols>div:first-child{grid-column:1/-1}}
+/* v4.4 gear flow */
+.linkish{appearance:none;border:0;background:none;padding:0;color:var(--mute);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline}
+.linkish:hover{color:var(--text)}
+.kit-total{display:flex;justify-content:flex-end;font:800 18px var(--display);color:var(--text);padding:12px 0 0;margin:0}
+.ask-text{width:100%;border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--text);border-radius:14px;padding:14px 16px;font:400 15px/1.5 var(--body);resize:vertical}
+.icon-btn.kit{display:grid}
+.finder{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,3vw,28px);display:grid;gap:18px}
+.finder .q{display:grid;gap:10px}
+.finder .q>b{font:600 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.finder .opts{display:flex;gap:8px;flex-wrap:wrap}
+.finder .opts button{border:1px solid var(--line-2);background:transparent;color:var(--text-2);border-radius:999px;padding:11px 16px;font:600 15px var(--body);cursor:pointer}
+.finder .opts button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.finder .result{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;border-top:1px solid var(--line);padding-top:18px}
+.finder .result .pmedia{aspect-ratio:1;border-radius:var(--r-sm);overflow:hidden}
+.finder .result .pmedia .type{font-size:22px}
+.finder .result h3{font-size:clamp(22px,2.4vw,28px);text-transform:none;letter-spacing:-.01em}
+.finder .result p{margin:4px 0 0;color:var(--text-2);font-size:15px}
+.finder .result .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.finder .result .none{color:var(--text-2)}
+@media (max-width:560px){.finder .result{grid-template-columns:84px 1fr}}
+.pick .pbody .acts{display:flex;gap:8px;flex-wrap:wrap}
+.pick .pbody .acts .btn{flex:1 1 auto}
+.pick .pbody .acts .btn.ghost.small[aria-pressed="true"]{border-color:var(--volt);color:var(--volt)}

@@ -37,6 +37,7 @@
     </nav>
     <div class="top-tools">
       <a class="icon-btn" data-ig-dm href="#" target="_blank" rel="noopener" aria-label="DM on Instagram" title="DM on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.8-.8L3 21l1.9-4.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+      <button class="icon-btn kit" type="button" data-drawer="kit" aria-expanded="false" aria-controls="kit" aria-label="My Kit" title="My Kit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span class="pill-n" data-kit-count>0</span></button>
       <button class="menu-btn" data-drawer="menu" aria-expanded="false" aria-controls="menu">Menu</button>
     </div>
   </div>
@@ -85,6 +86,19 @@
     <div>0<span>Required for the program</span></div>
   </div>
 </div>
+
+
+<section class="tight" id="find">
+  <div class="wrap">
+    <div class="finder reveal" id="finder">
+      <div class="section-head" style="margin:0"><div><span class="idx">FIND MY PICK</span><h2 style="font-size:clamp(28px,4vw,44px)">Three questions, one piece</h2></div><p class="lede" style="max-width:40ch;font-size:16px">Answer three taps and I tell you the one thing worth buying first, or that you need nothing yet.</p></div>
+      <div class="q"><b>1 · I am</b><div class="opts" data-q="who"><button type="button" data-v="player">A player</button><button type="button" data-v="pro">A coach / going pro</button></div></div>
+      <div class="q"><b>2 · I want to fix</b><div class="opts" data-q="goal"><button type="button" data-v="start">My first 3 steps</button><button type="button" data-v="cut">Cuts and landings</button><button type="button" data-v="back">Coming back from injury</button><button type="button" data-v="load">Strength without a gym</button></div></div>
+      <div class="q"><b>3 · I train</b><div class="opts" data-q="place"><button type="button" data-v="pitch">On a pitch or in a park</button><button type="button" data-v="home">At home</button></div></div>
+      <div class="result" id="finder-result" hidden></div>
+    </div>
+  </div>
+</section>
 
 <section class="band">
   <div class="wrap">
@@ -171,6 +185,32 @@
     a.addEventListener('click',function(){ window.apTrack('gear_buy_'+p.id); });
     return a;
   }
+  function kitBtn(p){
+    var b=document.createElement('button'); b.type='button'; b.className='btn ghost small';
+    function paint(){ var on=window.apKit.has(p.id); b.setAttribute('aria-pressed',on); b.textContent=on?apT('In My Kit'):'+ '+apT('My Kit'); }
+    paint(); b.addEventListener('click',function(){ var on=window.apKit.toggle(p.id); paint(); window.apTrack((on?'kit_add_':'kit_remove_')+p.id); if(on) window.apUI.toast(apT('Added to My Kit')+' · <a href="#" data-drawer="kit">'+apT('Open')+' ('+window.apKit.count()+')</a>'); });
+    document.addEventListener('ap:kit', paint); return b;
+  }
+  // Find my pick: (who, goal, place) -> product id; null = you need nothing yet
+  var FIND={ player:{ start:{pitch:'grip-socks',home:null}, cut:{pitch:'balance-ball',home:'balance-ball'}, back:{pitch:'balance-ball',home:'yoga-mat'}, load:{pitch:'trx',home:'trx'} },
+             pro:{ start:{pitch:'medicine-ball',home:null}, cut:{pitch:'aqua-bag',home:'balance-ball'}, back:{pitch:'trx',home:'yoga-mat'}, load:{pitch:'aqua-bag',home:'trx'} } };
+  var ans={who:window.apSegment.get()};
+  function renderFinder(){
+    var box=document.getElementById('finder-result'); if(!box) return;
+    document.querySelectorAll('#finder .opts').forEach(function(o){ o.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', ans[o.dataset.q]===b.dataset.v); }); });
+    if(!(ans.who&&ans.goal&&ans.place)||!data){ box.hidden=true; return; }
+    var id=FIND[ans.who][ans.goal][ans.place]; box.hidden=false; box.innerHTML='';
+    window.apTrack('finder_'+ans.who+'_'+ans.goal+'_'+ans.place);
+    if(!id){ box.innerHTML='<div></div><div class="none"><h3>'+apT('You need nothing yet.')+'</h3><p>'+apT('The first three steps are technique and strength you already own. Run the program for two weeks; if your feet slide in the boot on cuts, come back for grip socks.')+'</p><div class="acts"><a class="btn small" href="../programs/#pricing">'+apT('Get the 6-week program · $20')+'</a></div></div>'; return; }
+    var p=byId(id); if(!p){ box.hidden=true; return; }
+    var job=data.jobs.find(function(j){return j.pick===p.id||(j.also||[]).indexOf(p.id)!==-1;});
+    var m=document.createElement('div'); m.className='pmedia '+(p.category||''); m.appendChild(media(p));
+    var t=document.createElement('div'); t.innerHTML='<span class="lab" style="font:600 11px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--volt)">'+(job?apT('Job {n} · ',{n:data.jobs.indexOf(job)+1})+job.title:'')+'</span><h3 style="margin-top:6px">'+p.name+'</h3><p>'+(p.why||p.tagline||'')+'</p>';
+    var acts=document.createElement('div'); acts.className='acts'; var more=document.createElement('a'); more.className='btn small'; more.href='item/?id='+p.id; more.textContent=apT('How I use it')+' →'; acts.append(more, kitBtn(p)); t.appendChild(acts);
+    box.append(m,t);
+  }
+  document.addEventListener('click',function(e){ var b=e.target.closest('#finder .opts button'); if(!b) return; var q=b.parentElement.dataset.q; ans[q]=b.dataset.v; if(q==='who') window.apSegment.set(b.dataset.v); renderFinder(); });
+  document.addEventListener('ap:segment',function(e){ ans.who=e.detail; renderFinder(); });
   function pickCard(p, job){
     var el=document.createElement('article'); el.className='pick reveal in'; el.id=p.id;
     var m=document.createElement('div'); m.className='pmedia '+(p.category||''); m.appendChild(media(p));
@@ -183,7 +223,7 @@
     var tags=document.createElement('div'); tags.className='tags'; (p.used_in||[]).forEach(function(t){var s=document.createElement('span'); s.textContent=t; tags.appendChild(s);});
     var price=document.createElement('div'); price.className='price'; price.innerHTML=(p.price||'')+'<small>'+apT('partner store')+'</small>';
     var more=document.createElement('a'); more.href='item/?id='+p.id; more.className='tiny'; more.style.cssText='color:var(--volt);text-decoration:none;font-weight:600'; more.textContent=apT('How I use it, how to choose one, reviews →');
-    body.append(lab,h,why,tags,price,more,buyBtn(p)); el.append(m,body); return el;
+    var acts=document.createElement('div'); acts.className='acts'; acts.append(buyBtn(p), kitBtn(p)); body.append(lab,h,why,tags,price,more,acts); el.append(m,body); return el;
   }
   function altRow(p){
     var a=document.createElement('a'); a.className='alt'; a.href='item/?id='+p.id; a.id=p.id;
@@ -241,7 +281,7 @@
   document.addEventListener('ap:segment',function(e){ state.seg=e.detail; if(data) renderJobs(); });
   var disc=document.getElementById('disclosure');
   if (disc && C.PARTNER_NAME && C.PARTNER_NAME!=='PARTNER NAME') disc.textContent='Links go to '+C.PARTNER_NAME+'. If you buy through them I may earn a commission; the price is the same for you.';
-  fetch('../assets/products.json').then(function(r){return r.json();}).then(function(d){ data=window.apI18n?window.apI18n.data(d):d; counts(); renderKits(); renderJobs(); })
+  fetch('../assets/products.json').then(function(r){return r.json();}).then(function(d){ data=window.apI18n?window.apI18n.data(d):d; counts(); renderKits(); renderJobs(); renderFinder(); })
     .catch(function(){ document.getElementById('empty').hidden=false; document.getElementById('empty').textContent=apT('Could not load the gear list.'); });
 })();
 </script>

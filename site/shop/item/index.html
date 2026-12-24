@@ -77,7 +77,6 @@
 .askbox{margin-top:18px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;border:1px dashed var(--line-2);border-radius:var(--r-sm);padding:16px 18px}
 .askbox b{color:var(--text)}.askbox p{margin:4px 0 0;font-size:14px;color:var(--text-2)}
 @media (max-width:520px){.askbox{grid-template-columns:1fr}}
-.ask-text{width:100%;border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--text);border-radius:14px;padding:14px 16px;font:400 15px/1.5 var(--body);resize:vertical}
 .pmedia .play-overlay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;display:flex;align-items:center;gap:10px;background:rgba(10,15,12,.75);backdrop-filter:blur(8px);border:1px solid var(--line-2);color:var(--text);border-radius:999px;padding:12px 18px 12px 14px;font:700 13px var(--display);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 .pmedia .play-overlay i{width:34px;height:34px;border-radius:50%;background:var(--volt);display:grid;place-items:center}
 .pmedia .play-overlay i::after{content:"";border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent var(--volt-ink);margin-left:3px}
@@ -98,6 +97,7 @@
     </nav>
     <div class="top-tools">
       <a class="icon-btn" data-ig-dm href="#" target="_blank" rel="noopener" aria-label="DM on Instagram" title="DM on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.8-.8L3 21l1.9-4.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+      <button class="icon-btn kit" type="button" data-drawer="kit" aria-expanded="false" aria-controls="kit" aria-label="My Kit" title="My Kit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span class="pill-n" data-kit-count>0</span></button>
       <button class="menu-btn" data-drawer="menu" aria-expanded="false" aria-controls="menu">Menu</button>
     </div>
   </div>
@@ -198,7 +198,7 @@
         <div class="usedin" id="usedin"></div>
         <div class="askbox">
           <div><b>Not sure it is for you?</b><p>Send me the drill you are stuck on, or what you want to fix. I answer every DM myself.</p></div>
-          <button class="btn ghost small" type="button" data-modal="ask">Ask the coach</button>
+          <button class="btn ghost small" type="button" id="ask-btn">Ask the coach</button>
         </div>
       </div>
     </div>
@@ -222,17 +222,6 @@
 </section>
 </main>
 
-<dialog class="modal" id="ask">
-  <div class="modal-head"><h3>Ask the coach</h3><button class="x" data-close aria-label="Close">×</button></div>
-  <div class="modal-body">
-    <p>Copy the message, open the DM and paste it. Fill the blanks; the more specific, the better the answer.</p>
-    <textarea class="ask-text" id="ask-text" rows="6" spellcheck="false"></textarea>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
-      <button class="btn small" type="button" id="ask-copy">Copy message</button>
-      <a class="btn ghost small" data-ig-dm href="#" target="_blank" rel="noopener">Open Instagram DM</a>
-    </div>
-  </div>
-</dialog>
 
 <footer>
   <div class="wrap">
@@ -330,10 +319,7 @@
     var rel=d.products.filter(function(x){return x.id!==p.id && (kitItems.indexOf(x.id)!==-1 || x.category===p.category);}).slice(0,4);
     if(rel.length<4) d.products.filter(function(x){return x.id!==p.id && rel.indexOf(x)===-1;}).slice(0,4-rel.length).forEach(function(x){rel.push(x);});
     var rg=document.getElementById('related'); rel.forEach(function(x){ rg.appendChild(card(x)); });
-    // ask the coach template
-    var seg = window.apSegment ? window.apSegment.get() : 'player';
-    var ta=document.getElementById('ask-text'); ta.value = T('Hi Coach, about the {name}: I am a {who}. What I want to fix: ___ . Where I am stuck: ___ .',{name:p.name, who: seg==='pro'?T('coach'):T('player')});
-    document.getElementById('ask-copy').addEventListener('click',function(){ ta.select(); try{ navigator.clipboard.writeText(ta.value); }catch(e){ document.execCommand('copy'); } this.textContent=T('Copied'); window.apTrack('ask_copy_'+p.id); });
+    document.getElementById('ask-btn').addEventListener('click',function(){ window.apUI.ask({about:p.name,id:p.id}); });
     // 9. faq
     var fq=document.getElementById('faq'); (d.faq_gear||[]).forEach(function(q){ fq.appendChild(el('details',null,'<summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p>')); });
     // live counters: only when a realtime backend is configured (see docs/playbooks/gear-shop.md)
