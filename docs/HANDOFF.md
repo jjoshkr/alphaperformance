@@ -2,6 +2,20 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-24 (Claude Code) — 사이트 v4 (EN/KO + 디자인 시스템 + Gear 상세·플로우 + Guides + 마감)
+- 혜성 님 결정: 언어는 **EN + 한국어** 먼저, 이후 DE·ES·JA·ZH 확장. 제안한 순서(`docs/playbooks/site-v4-plan.md`) ①~⑥ 전부 구현, 커밋 v4.0~v4.6, 브랜치 `claude/practical-cray-ezhcif`.
+- **v4.0 언어 레이어**: `assets/i18n.js`(헤더에서 `?lang=` > localStorage > 브라우저 언어 판정, `assets/i18n/ko.js` 사전으로 텍스트·속성·메타·JSON 데이터 치환) + EN/KO 스위치(헤더·메뉴·푸터). 사전 원본 `assets/i18n/ko.strings.json`(965개) → `python3 tools/i18n/build.py`로 `ko.js` 생성, `--check ko`로 누락 확인(현재 누락 15 = 저작권 표기·'Title'·viewport 등 의도적). 브랜드 용어(Alpha Performance, Lab, 0·21·42 Method, Push → Cut → Fly, Load → Build → Sprint, Case Files, First 3 Steps Test)와 $ 가격은 번역하지 않음. 한계: 검색엔진은 영어만 봄(나중에 `/ko/` 프리렌더).
+- **v4.1 디자인 시스템**: 탭·모달(영상 포함)·드로어·표·체크리스트(로컬 저장)·막대·토스트·스켈레톤·필드·노트 공용 컴포넌트(`site.css` v4 블록, `window.apUI`), 내부 UI 키트 `/ui/`(noindex). 문서 `docs/playbooks/design-system.md`.
+- **v4.2 헤더/푸터**: `tools/site/chrome.py`로 전 페이지 생성(메뉴 Program / Gear / Guides / Lab / Coach, 언어 스위치, DM·My Kit 아이콘, 모바일 Menu 드로어, 축소 헤더, 푸터 4열). 헤더/푸터 바꿀 땐 이 스크립트 수정 후 실행.
+- **v4.3 Gear 상세 v2**: `/shop/item/?id=` 9개 섹션(경로·Job 태그·갤러리/클립·구매박스+My Kit·코치 노트·탭 How I use it/Choose/Reviews/Details·구매 전 체크리스트·Used in·Pairs with·FAQ). `products.json`에 `coach_note_en`, `before[]`, `faq_gear` 추가.
+- **v4.4 Gear 플로우**: 숍 "Find my pick" 3문항(`#find`), **My Kit**(장바구니 대신, localStorage `ap:kit`, 모든 페이지 드로어, 합계는 가격이 전부 있을 때만), "Ask the coach" DM 템플릿 모달.
+- **v4.5 Guides(PDF)**: `/guides/` 라이브러리, `/guides/item/?id=` 상세(available이면 Payhip 구매, soon이면 DM 알림 신청; 탭 안에 든 것/무료 샘플/테스트/FAQ), 무료 `/guides/gate0/` Gate 0 테스트 시트(기록은 폰에만 저장, 인쇄, 코치에게 DM), 구매 후 `/start/`(noindex, 첫 주 체크리스트). 데이터 `assets/guides.json`(가격 $20·$15만, 번들 가격은 세 번째 가이드 뒤에). **Payhip 상품 설정에서 결제 후 리디렉션을 `/start/`로 지정해야 함.**
+- **v4.6 마감**: Case File 카드에 게이트 비교 막대(`stories.json`의 `gates` 숫자만 있으면 자동), 홈 "New this month" 스트립(`assets/latest.json`, 실제 날짜만), JSON 로딩 스켈레톤.
+- 검증: 10페이지 EN/KO, 데스크톱 1366·폰 390, JS 오류 0, 가로 스크롤 없음, 상호작용(탭·모달·드로어·체크리스트·My Kit·파인더·기록표) Playwright로 확인. 미리보기 아티팩트 업데이트(https://claude.ai/artifact/SDJkiPWX6msRvD5FYbTKop), 번들 `dist/12_SITE-v4.6-en-ko-guides.zip`(이전 v3.x 번들은 v3 다크 리디자인만 남기고 정리).
+- 새 문자열을 추가하면: 영어로 쓰고 → `ko.strings.json`에 한국어 추가 → `python3 tools/i18n/build.py` → `--check ko`가 15(의도적 누락)인지 확인. 새 언어 추가: `ko.strings.json`을 복사해 `de.strings.json`처럼 만들고 `i18n.js`의 `langs`에 코드 추가, build.py 실행.
+- 원우 님 확인 필요(그대로): PDF 사양·네이밍 일치, U-20 동의, 첫 Case File(가능하면 gates 수치), 실제 용품 사진·릴스 링크·가격, 정확한 팔로워 수, 코치 사진(`site/img/coach.jpg`), **가이드 상세의 "안에 든 것"·샘플 챕터·테스트 표 문구는 구성 예시이므로 실제 PDF와 맞추기**.
+- 다음 할 일: ① 원우 님 자료 수신 → guides.json·products.json·stories.json 채우기 ② 도메인 구매 → Netlify 연결 → Payhip 리디렉션 `/start/` ③ 3번째 언어(독일어) 사전 작성 ④ `/ko/` 프리렌더(SEO) 검토 ⑤ 라이브 카운터 백엔드(키 필요).
+
 ## 2026-12-24 (Claude Code) — 검증 가능한 숫자 (사이트 v3.5)
 - 혜성 님 선택 4번째(마지막): 사이트 숫자 전수 점검 → `docs/playbooks/numbers.md` 대장. 팔로워 "21K+" 3곳을 `config.js` FOLLOWERS/FOLLOWERS_CHECKED 한 곳으로, 숍 "9 pieces · 4 jobs"는 JSON에서 자동 계산, 키트 합계는 가격이 전부 있을 때만 표시. 제거: "Under $60 total", 랩 표의 "$15–49"(→ $15–20), "30–60 pages".
 - 원우 님 확인 필요: PDF가 24세션·6주·day 0/21/42 테스트·테스트 3종과 일치하는지. U-20 선수 문구 동의.
