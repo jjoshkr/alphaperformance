@@ -6,6 +6,7 @@
 - 혜성 님 선택 4번째(마지막): 사이트 숫자 전수 점검 → `docs/playbooks/numbers.md` 대장. 팔로워 "21K+" 3곳을 `config.js` FOLLOWERS/FOLLOWERS_CHECKED 한 곳으로, 숍 "9 pieces · 4 jobs"는 JSON에서 자동 계산, 키트 합계는 가격이 전부 있을 때만 표시. 제거: "Under $60 total", 랩 표의 "$15–49"(→ $15–20), "30–60 pages".
 - 원우 님 확인 필요: PDF가 24세션·6주·day 0/21/42 테스트·테스트 3종과 일치하는지. U-20 선수 문구 동의.
 - 번들 `dist/11_SITE-v3.5-numbers.zip`. GDWEB 적용 포인트 5개 모두 반영 완료(네이밍 → Gear 압축 → 리뷰 형식 → 숫자).
+- 원우 님께 보낼 확인 요청 초안: `docs/content/2026-12-24_wonwoo-check-request.md` (6개 항목, 급한 순서 1→2→3).
 - 다음 할 일: 원우 님 자료(PDF 확인, 실제 사진, 가격·파트너 링크, 첫 Case File 동의) 수신 → 도메인 구매·Netlify 연결 → 네이버 벤치마크(API 키/캡처 대기).
 
 ## 2026-12-24 (Claude Code) — 리뷰 서사 형식 (사이트 v3.4)
