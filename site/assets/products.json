@@ -1,5 +1,5 @@
 {
- "_note": "제품 목록. segment: player(축구 좋아하는 20~30대) | pro(코치·선수·전문가 지망). buy_url에 파트너 링크(제휴 코드 포함). video: ../videos/x.mp4 또는 인스타 릴스/유튜브 URL. image: ../img/x.jpg. REPLACE가 남아 있으면 버튼은 'Coming soon'. | why/how/choose: 상세 페이지 본문. reviews: 실제 후기만(허락 받은 DM·댓글), 형식은 {name, place, period, process:[..], result, quote, source}. 별점 없음. sold: 파트너 판매 수는 알 수 없으므로 null 유지. | jobs: 용품 페이지의 \"One pick per job\" 구조. job당 pick 1개 + also 1~2개. 새 제품은 반드시 어느 job에 넣을지 정한 뒤 추가(없으면 페이지에 안 보임).",
+ "_note": "제품 목록. segment: player(축구 좋아하는 20~30대) | pro(코치·선수·전문가 지망). buy_url에 파트너 링크(제휴 코드 포함). video: ../videos/x.mp4 또는 인스타 릴스/유튜브 URL. image: ../img/x.jpg. REPLACE가 남아 있으면 버튼은 'Coming soon'. | why/how/choose: 상세 페이지 본문. reviews: 실제 후기만(허락 받은 DM·댓글), 형식은 {name, place, period, process:[..], result, quote, source}. 별점 없음. sold: 파트너 판매 수는 알 수 없으므로 null 유지. | jobs: 용품 페이지의 \"One pick per job\" 구조. job당 pick 1개 + also 1~2개. 새 제품은 반드시 어느 job에 넣을지 정한 뒤 추가(없으면 페이지에 안 보임). | 숫자 규칙: 가격이 전부 채워지기 전에는 키트 합계 같은 금액 표현을 쓰지 않는다(페이지가 자동 계산). 팔로워 수는 config.js FOLLOWERS 한 곳.",
  "categories": [
   {
    "id": "all",
@@ -336,7 +336,7 @@
     "yoga-mat",
     "balance-ball"
    ],
-   "blurb": "Everything the 6-week program's optional drills use. Under $60 total."
+   "blurb": "Everything the 6-week program's optional drills use."
   },
   {
    "id": "pro-kit",

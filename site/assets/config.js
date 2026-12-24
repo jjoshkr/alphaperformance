@@ -6,5 +6,6 @@ window.AP = {
   PARTNER_NAME: "PARTNER NAME",   // shown in the gear disclosure line once the partner is confirmed
   HOTJAR_ID: null,                // number only, same ID on every page
   CONTACT_EMAIL: "",              // e.g. hello@alpha-performance.com
+  FOLLOWERS: "21K+", FOLLOWERS_CHECKED: "2026-12-24",   // Instagram follower count as shown on the profile, rounded DOWN. Update both when you re-check.
   LIVE_URL: "", LIVE_KEY: ""      // Supabase project URL + anon key: turns on "watching now / viewed this week / bought" counters. Empty = hidden.
 };

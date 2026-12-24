@@ -40,8 +40,8 @@
 <section class="hero shop-hero">
   <div class="media" aria-hidden="true"><div class="mesh"></div><div class="lines"></div></div>
   <div class="wrap">
-    <p class="eyebrow">Gear · 9 pieces, 4 jobs</p>
-    <h1>Nine pieces.<br><span class="outline">Nothing else.</span></h1>
+    <p class="eyebrow">Gear · <span data-n="pieces">9</span> pieces, <span data-n="jobs">4</span> jobs</p>
+    <h1><span data-n="pieces-word">Nine</span> pieces.<br><span class="outline">Nothing else.</span></h1>
     <p class="lede">Everything here is in my own bag for the sessions you see on my reels. One pick per job, a second option only where players keep asking for one. Nothing on this page is required for the program.</p>
     <div class="row">
       <div class="seg" role="group" aria-label="I am a">
@@ -55,8 +55,8 @@
 
 <div class="wrap">
   <div class="trust reveal">
-    <div>9<span>Pieces in the bag</span></div>
-    <div>4<span>Jobs they cover</span></div>
+    <div><span data-n="pieces">9</span><span>Pieces in the bag</span></div>
+    <div><span data-n="jobs">4</span><span>Jobs they cover</span></div>
     <div>1<span>Pick per job</span></div>
     <div>0<span>Required for the program</span></div>
   </div>
@@ -71,7 +71,7 @@
 
 <section id="gear">
   <div class="wrap">
-    <div class="section-head reveal"><div><span class="idx">ONE PICK PER JOB</span><h2>Four jobs,<br>one pick each</h2></div><p class="lede" style="max-width:44ch">Each job has the piece I reach for first and, where it earns its place, one alternative. Tap a pick for how I use it, how to choose one and reviews.</p></div>
+    <div class="section-head reveal"><div><span class="idx">ONE PICK PER JOB</span><h2><span data-n="jobs-word">Four</span> jobs,<br>one pick each</h2></div><p class="lede" style="max-width:44ch">Each job has the piece I reach for first and, where it earns its place, one alternative. Tap a pick for how I use it, how to choose one and reviews.</p></div>
     <div id="jobs"></div>
     <div class="empty" id="empty" hidden>Could not load the gear list.</div>
   </div>
@@ -184,13 +184,27 @@
       grid.appendChild(alts); sec.append(head,grid); box.appendChild(sec);
     });
   }
+  var WORDS=['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve'];
+  function counts(){
+    var np=data.products.length, nj=data.jobs.length;
+    document.querySelectorAll('[data-n="pieces"]').forEach(function(n){ n.textContent=np; });
+    document.querySelectorAll('[data-n="jobs"]').forEach(function(n){ n.textContent=nj; });
+    document.querySelectorAll('[data-n="pieces-word"]').forEach(function(n){ n.textContent=WORDS[np]||np; });
+    document.querySelectorAll('[data-n="jobs-word"]').forEach(function(n){ n.textContent=WORDS[nj]||nj; });
+  }
+  // Kit total only when every price is a real number; otherwise say nothing about price.
+  function kitTotal(k){
+    var sum=0, cur='';
+    for (var i=0;i<k.items.length;i++){ var pr=byId(k.items[i]); var m=pr&&/^([€$£])\s?(\d+(?:[.,]\d+)?)/.exec(pr.price||''); if(!m) return ''; cur=m[1]; sum+=parseFloat(m[2].replace(',','.')); }
+    return ' About '+cur+Math.ceil(sum)+' for all '+k.items.length+'.';
+  }
   function renderKits(){
     var box=document.getElementById('kits'); box.innerHTML='';
     data.kits.forEach(function(k,i){
       var el=document.createElement('a'); el.href='#gear'; el.className='tile'; el.innerHTML='<div class="bgm grad '+(k.segment==='pro'?'blue':'volt')+'"></div>';
       var kk=document.createElement('span'); kk.className='k'; kk.textContent=(k.segment==='pro'?'Coach / Pro':'Player'); el.appendChild(kk);
       var h=document.createElement('h3'); h.textContent=k.title; el.appendChild(h);
-      var p=document.createElement('p'); p.textContent=k.blurb; el.appendChild(p);
+      var p=document.createElement('p'); p.textContent=k.blurb+kitTotal(k); el.appendChild(p);
       var items=document.createElement('div'); items.className='items'; items.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px';
       k.items.forEach(function(id){ var pr=byId(id); if(pr){ var s=document.createElement('span'); s.style.cssText='font:800 13px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line-2);border-radius:10px;padding:10px 12px;background:rgba(10,15,12,.5)'; s.textContent=pr.name; items.appendChild(s);} });
       el.appendChild(items);
@@ -202,7 +216,7 @@
   document.addEventListener('ap:segment',function(e){ state.seg=e.detail; if(data) renderJobs(); });
   var disc=document.getElementById('disclosure');
   if (disc && C.PARTNER_NAME && C.PARTNER_NAME!=='PARTNER NAME') disc.textContent='Links go to '+C.PARTNER_NAME+'. If you buy through them I may earn a commission; the price is the same for you.';
-  fetch('../assets/products.json').then(function(r){return r.json();}).then(function(d){ data=d; renderKits(); renderJobs(); })
+  fetch('../assets/products.json').then(function(r){return r.json();}).then(function(d){ data=d; counts(); renderKits(); renderJobs(); })
     .catch(function(){ document.getElementById('empty').hidden=false; document.getElementById('empty').textContent='Could not load the gear list.'; });
 })();
 </script>

@@ -81,6 +81,7 @@
 | 2026-12-24 | 프로그램 단계 시스템 네이밍 고정: 스피드 프로그램 = **The 0·21·42 Method**(Gate 0 Baseline · Gate 21 Mid-check · Gate 42 Retest, 페이즈 **Push → Cut → Fly**), 재활 가이드 = **Return-to-Sprint Ladder**(Load → Build → Sprint, 단계 사이 pass/fail gate). 대표 테스트명 First 3 Steps Test. 사이트 전면 반영. 근거: GDWEB 벤치마크(연세오케이 "6단계 시스템", 티케이 "수술→재활→복귀") | 채팅·코드 |
 | 2026-12-24 | Gear 페이지 큐레이션 압축: 카테고리·BEST 탭·필터·전체 그리드 제거, "Start with three" 키트 + "One pick per job"(4 jobs, 대표 1 + 대안 1~2) 구조로. 제품 9개 유지, job은 5개 이하 원칙. 근거: GDWEB 벤치마크 더 기어샵 | 채팅·코드 |
 | 2026-12-24 | 후기·케이스 형식 고정: 별점·Before/After 대신 **기간 · 과정 · 결과** 3단 서사 + 이름·도시·출처. 실제 사례와 본인 동의만 게시, 비어 있으면 형식 안내+DM 질문 3개. 프로그램 페이지 "Case Files" 섹션과 제품 리뷰가 같은 렌더러를 씀. 근거: GDWEB 벤치마크 웰킨 | 채팅·코드 |
+| 2026-12-24 | 숫자 규칙: 사이트의 숫자는 상품 사양·config 설정값·데이터 계산·동의 받은 사례 중 하나에서만 나온다. 팔로워 수는 `config.js` 한 곳(내림, 확인 날짜), 숍 수치는 JSON에서 자동 계산, "Under $60"·"$15–49"·"30–60 pages" 같은 미검증 수치 제거. 대장: `docs/playbooks/numbers.md` | 채팅·코드 |
 | 2026-10-10 | 자체 도메인은 첫 판매 후 구매, 그전까지 링크트리 무료 경유 (버튼 1개) | 채팅 |
 | 2026-10-10 | "$99 → $20, 80% OFF" 상시 할인 표기 제거 | 채팅 |
 | 2026-10-16 | 판매 페이지를 영어 단일 페이지로 새로 제작 (코치 경력, 6주 일정, FAQ, Hotjar 이벤트) | Claude Code |
@@ -94,6 +95,7 @@
 | 2026-10-30 | 독일 3부 인턴십 미팅 준비 가이드 작성 (`docs/playbooks/germany-internship-prep.md`); Hospitanz 중 인스타 게시 0, 구단 허락 범위 내에서만 경력 문구 사용 | 채팅 |
 
 ## 확인 필요
-- U-20 선수 관련 문구: 선수·보호자 동의
+- U-20 선수 관련 문구: 선수·보호자 동의 (못 받으면 "a youth international"로 완화, `docs/playbooks/numbers.md`)
+- PDF 사양 확인: 24세션·6주, day 0/21/42 테스트 페이지, 테스트 3종(10 m·30 m·외발 홉)이 사이트 문구와 같은지 (원우 님)
 - 원우 님 사진 (`site/coach.jpg`)
 - Hotjar Site ID (`site/index.html` 상단 AP_CONFIG)

@@ -25,6 +25,7 @@
   if (C.INSTAGRAM) {
     document.querySelectorAll('[data-ig]').forEach(function (a) { a.href = 'https://www.instagram.com/' + C.INSTAGRAM + '/'; });
     document.querySelectorAll('[data-ig-dm]').forEach(function (a) { a.href = 'https://ig.me/m/' + C.INSTAGRAM; });
+    if (C.FOLLOWERS) document.querySelectorAll('[data-followers]').forEach(function (n) { n.textContent = C.FOLLOWERS; if (C.FOLLOWERS_CHECKED) n.title = 'Instagram followers, checked ' + C.FOLLOWERS_CHECKED; });
   }
   if (C.SUBSCRIBE_URL) document.querySelectorAll('[data-subscribe]').forEach(function (a) { a.href = C.SUBSCRIBE_URL; });
   if (C.PAYHIP_URL && C.PAYHIP_URL.indexOf('REPLACE') === -1) document.querySelectorAll('[data-buy-program]').forEach(function (a) { a.href = C.PAYHIP_URL; });
