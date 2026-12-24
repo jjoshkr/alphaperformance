@@ -70,3 +70,12 @@ GDWEB 벤치마크(연세오케이정형외과 "6단계 OK CHANGE 시스템", �
 - 전환 버튼: 내비와 푸터의 `[data-lang-switch]`(EN / KO). 선택은 저장되고 새로고침.
 - 규칙: 브랜드 용어는 번역하지 않는다 — Alpha Performance, Lab, The 0·21·42 Method, Gate 0/21/42, Push → Cut → Fly, Return-to-Sprint Ladder(Load → Build → Sprint), Case Files, First 3 Steps Test. 가격은 $ 그대로.
 - 한계: 검색엔진은 영어 원문만 본다. 한국어 SEO가 필요해지면 빌드 스크립트로 `/ko/` 정적 복사본을 만든다(사전은 그대로 재사용).
+
+
+## 가이드(PDF) 페이지 (site v4.5)
+- `/guides/` 라이브러리: 히어로 → 신뢰 스트립 → 가이드 카드 4장(`assets/guides.json`) → 무료 Gate 0 시트 콜아웃 → Program/Guide/Lab 비교표 → FAQ → CTA.
+- `/guides/item/?id=` 상세 템플릿: 커버 · 제목 · 팩트 · 구매박스(available이면 Payhip, soon이면 "출시 예정 · 알림 받기" → DM 템플릿) · 대상 · 탭(안에 든 것 / 무료 샘플 / 테스트 / FAQ) · Case Files(stories.json, type=가이드 id) · 쓰는 용품(products.json) · CTA.
+- `/guides/gate0/` 무료 Gate 0 테스트 시트: 3개 테스트 방법, 기록표(localStorage `ap:gate0`, 입력 즉시 저장, Gate 0 대비 증감 색상, `.bars` 비교), 인쇄(@media print), "코치에게 수치 DM" 템플릿.
+- `/start/` 구매 후 페이지(noindex): PDF 저장 → 월요일 Gate 0 체크리스트(`data-check="start"`) → 6주 구조 → 도움(DM/Lab/용품). **Payhip 상품 설정에서 결제 후 리디렉션 URL을 `https://<도메인>/start/`로 지정**해야 작동.
+- 데이터 규칙: `guides.json`의 가격은 `$20`(프로그램)·`$15`(가이드)만. 번들 가격은 세 번째 가이드가 나올 때까지 적지 않음. inside/sample/tests 문구는 원우 확인 전까지 구성 예시(`docs/content/2026-12-24_wonwoo-check-request.md`).
+- 네비 `Guides` → `/guides/` (이전 `programs/#guides`). 홈·프로그램 페이지의 가이드 카드 버튼은 `guides/item/?id=…`로 연결.

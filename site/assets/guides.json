@@ -1,0 +1,439 @@
+{
+ "_note": "PDF 가이드 카탈로그. status: available | soon. buy_url은 Payhip 체크아웃(없으면 config PAYHIP_URL, 그것도 없으면 Coming soon). inside/sample/tests 문구는 원우 확인 전까지 '구성 예시'로 취급(docs/content/2026-12-24_wonwoo-check-request.md). 가격·수치는 numbers.md 규칙.",
+ "guides": [
+  {
+   "id": "speed-6w",
+   "kind": "program",
+   "title": "6-Week Speed Program",
+   "short": "24 sessions. Push → Cut → Fly, gates on day 0, 21 and 42.",
+   "price": "$20",
+   "status": "available",
+   "buy": "config",
+   "page": "../programs/",
+   "cover": "speed",
+   "k": "Speed",
+   "for": [
+    "Footballers who lose the race to the ball",
+    "Youth academy to adult amateur",
+    "Cleared for full-speed running"
+   ],
+   "facts": [
+    [
+     "24",
+     "Sessions"
+    ],
+    [
+     "6",
+     "Weeks"
+    ],
+    [
+     "3",
+     "Test gates"
+    ],
+    [
+     "0",
+     "Equipment"
+    ]
+   ],
+   "inside": [
+    [
+     "Start here",
+     "How to read a session card, where to train, what to film"
+    ],
+    [
+     "Gate 0",
+     "First 3 Steps Test (10 m), 30 m, single-leg hop: protocol and record sheet"
+    ],
+    [
+     "Push · Weeks 1–2",
+     "Acceleration posture, wall drills, falling starts, pogo series; Nordic and Copenhagen introduced light"
+    ],
+    [
+     "Gate 21",
+     "Same three tests. Pass = Cut; miss = one more Push week"
+    ],
+    [
+     "Cut · Weeks 3–4",
+     "Deceleration, 45° and 90° cuts, lateral shuffles, single-leg strength and rotation"
+    ],
+    [
+     "Fly · Weeks 5–6",
+     "Flying 20s, speed endurance, landing control, game-speed coordination"
+    ],
+    [
+     "Gate 42",
+     "Retest and compare; what to do next"
+    ],
+    [
+     "Video library",
+     "One link per drill, filmed on the pitch"
+    ]
+   ],
+   "sample": {
+    "title": "How to read a session card",
+    "body": [
+     "Every session fits on one card: the goal of the day in one line, four to six drills, and the single coaching cue that matters for each one.",
+     "Sets, reps and rest are written as numbers, not ranges. Speed work is full effort and full rest; if you cut the rest, you are training something else.",
+     "Each drill has a link. Tap it, watch the clip once at full speed and once slow, then film your first set and compare."
+    ],
+    "list": [
+     "Warm-up: 8 minutes, the same every day so it stops costing attention",
+     "Main block: the day's drills in order, with rest written out",
+     "Injury-proofing: Nordic, Copenhagen or ankle work, light in Push, heavier in Cut",
+     "Cool-down and the one note you write about today"
+    ]
+   },
+   "tests": [
+    [
+     "First 3 Steps Test",
+     "10 m from a standing start, timed on the first movement",
+     "Gate 0 · 21 · 42"
+    ],
+    [
+     "30 m",
+     "Standing start, best of two",
+     "Gate 0 · 21 · 42"
+    ],
+    [
+     "Single-leg hop",
+     "Distance, each leg, stick the landing",
+     "Gate 0 · 21 · 42"
+    ]
+   ],
+   "faq": [
+    [
+     "Do I need a gym?",
+     "No. Every session runs on a pitch, a park or any open space."
+    ],
+    [
+     "How long is a session?",
+     "Short and focused. Speed work needs full effort and full rest, not volume."
+    ],
+    [
+     "Can I get a refund?",
+     "No. It is an instant download you keep, so every sale is final. If the file does not open, DM me and I will send it again."
+    ]
+   ]
+  },
+  {
+   "id": "rts-hamstring",
+   "kind": "guide",
+   "title": "Return-to-Sprint · Hamstring",
+   "short": "Isometrics → Nordic curls → sprint build-ups. Ladder: Load → Build → Sprint.",
+   "price": "$15",
+   "status": "soon",
+   "cover": "ham",
+   "k": "Return-to-Sprint · Hamstring",
+   "for": [
+    "Cleared by a physio to start running again",
+    "Strained once and scared of the second time",
+    "Coaches bringing a player back"
+   ],
+   "facts": [
+    [
+     "3",
+     "Ladder rungs"
+    ],
+    [
+     "3",
+     "Pass/fail gates"
+    ],
+    [
+     "0",
+     "Equipment"
+    ]
+   ],
+   "inside": [
+    [
+     "Mechanism",
+     "How a hamstring tears at sprint speed, and which part"
+    ],
+    [
+     "Load",
+     "Isometrics and controlled range: the first rung and its gate"
+    ],
+    [
+     "Build",
+     "Nordic curl progression, single-leg strength, the Build gate"
+    ],
+    [
+     "Sprint",
+     "Build-ups from 60% to full, the Sprint gate, when you are back"
+    ],
+    [
+     "Keep it",
+     "The two drills that stay in every week after you return"
+    ]
+   ],
+   "sample": {
+    "title": "Rung 1 · Load",
+    "body": [
+     "The first rung is not about running. It is about teaching the hamstring to produce force at long length without fear.",
+     "You stay on Load until you pass its gate, however long that takes. The calendar does not decide; the test does."
+    ],
+    "list": [
+     "Long-lever isometric holds, both legs, every other day",
+     "Range work that stays below the point you flinch",
+     "The gate: a hold and a range you can repeat pain-free, written in the guide"
+    ]
+   },
+   "tests": [
+    [
+     "Load gate",
+     "Pain-free isometric hold and range, repeatable",
+     "Before Build"
+    ],
+    [
+     "Build gate",
+     "Nordic control and single-leg strength symmetry",
+     "Before Sprint"
+    ],
+    [
+     "Sprint gate",
+     "Build-ups to full speed, repeated, no reaction next day",
+     "Back to team"
+    ]
+   ],
+   "faq": [
+    [
+     "I am still in pain. Can I start?",
+     "No. See a physio first. The guide is for the way back, once you are cleared."
+    ],
+    [
+     "How long does it take?",
+     "As long as the gates take. Most players sit on one rung longer than they expect; that is the point."
+    ]
+   ]
+  },
+  {
+   "id": "rts-groin",
+   "kind": "guide",
+   "title": "Return-to-Sprint · Groin",
+   "short": "Ball squeeze → Copenhagen plank → cutting under control. Ladder: Load → Build → Sprint.",
+   "price": "$15",
+   "status": "soon",
+   "cover": "groin",
+   "k": "Return-to-Sprint · Groin",
+   "for": [
+    "Adductor strain, cleared to train",
+    "Pain on cuts and long passes",
+    "Coaches with a player half-fit for weeks"
+   ],
+   "facts": [
+    [
+     "3",
+     "Ladder rungs"
+    ],
+    [
+     "3",
+     "Pass/fail gates"
+    ],
+    [
+     "1",
+     "Ball"
+    ]
+   ],
+   "inside": [
+    [
+     "Mechanism",
+     "Why the adductor fails on the plant foot of a cut"
+    ],
+    [
+     "Load",
+     "Ball squeezes and isometrics: the first gate"
+    ],
+    [
+     "Build",
+     "Copenhagen plank progression, lateral strength, the Build gate"
+    ],
+    [
+     "Sprint",
+     "Cutting under control, then at speed, the Sprint gate"
+    ],
+    [
+     "Keep it",
+     "Copenhagen stays, every week"
+    ]
+   ],
+   "sample": {
+    "title": "Rung 1 · Load",
+    "body": [
+     "Groin pain lingers because players return to cutting before the adductor can hold a plant foot. Load fixes the holding first.",
+     "A ball between the knees is the only equipment: squeeze, hold, breathe, repeat."
+    ],
+    "list": [
+     "Ball squeeze holds at three knee angles",
+     "Short-lever Copenhagen, knee on the bench, before the long lever",
+     "The gate: a squeeze you can hold without a flinch, written in the guide"
+    ]
+   },
+   "tests": [
+    [
+     "Load gate",
+     "Pain-free squeeze holds at three angles",
+     "Before Build"
+    ],
+    [
+     "Build gate",
+     "Long-lever Copenhagen hold, both sides",
+     "Before Sprint"
+    ],
+    [
+     "Sprint gate",
+     "45° and 90° cuts at speed, no reaction next day",
+     "Back to team"
+    ]
+   ],
+   "faq": [
+    [
+     "Is this for osteitis pubis too?",
+     "Ask your physio. The guide is written for adductor strains; your physio decides if the ladder fits your case."
+    ]
+   ]
+  },
+  {
+   "id": "rts-ankle",
+   "kind": "guide",
+   "title": "Return-to-Sprint · Ankle",
+   "short": "Range → single-leg balance → hops and cuts. Ladder: Load → Build → Sprint.",
+   "price": "$15",
+   "status": "soon",
+   "cover": "ankle",
+   "k": "Return-to-Sprint · Ankle",
+   "for": [
+    "Sprained once, worried about the next one",
+    "Back playing but the ankle feels loose",
+    "Coaches who tape and hope"
+   ],
+   "facts": [
+    [
+     "3",
+     "Ladder rungs"
+    ],
+    [
+     "3",
+     "Pass/fail gates"
+    ],
+    [
+     "1",
+     "Optional disc"
+    ]
+   ],
+   "inside": [
+    [
+     "Mechanism",
+     "How a lateral sprain happens on landing, and why it repeats"
+    ],
+    [
+     "Load",
+     "Range and the foot learning to catch itself: the first gate"
+    ],
+    [
+     "Build",
+     "Single-leg balance, eyes open then closed, disc optional; the Build gate"
+    ],
+    [
+     "Sprint",
+     "Hops, landings, cuts at speed, the Sprint gate"
+    ],
+    [
+     "Keep it",
+     "The one balance drill that stays in your warm-up"
+    ]
+   ],
+   "sample": {
+    "title": "Rung 2 · Build",
+    "body": [
+     "What stops a re-sprain is not tape. It is the foot catching itself before the ankle rolls, and that is a reflex you can train.",
+     "Build is single-leg balance made harder every week: eyes closed, then a ball toss, then an unstable disc if you have one."
+    ],
+    "list": [
+     "Single-leg stands, timed, both legs",
+     "Hop and stick: land, hold, count",
+     "The gate: a balance time and a landing you can repeat, written in the guide"
+    ]
+   },
+   "tests": [
+    [
+     "Load gate",
+     "Full range, pain-free, both ankles compared",
+     "Before Build"
+    ],
+    [
+     "Build gate",
+     "Single-leg balance time, eyes closed; stuck landing",
+     "Before Sprint"
+    ],
+    [
+     "Sprint gate",
+     "Hops and cuts at speed, no swelling next day",
+     "Back to team"
+    ]
+   ],
+   "faq": [
+    [
+     "Do I need the balance disc?",
+     "No. The floor is rung one and two. The disc makes Build harder when the floor gets easy."
+    ]
+   ]
+  }
+ ],
+ "compare": {
+  "head": [
+   "",
+   "Program",
+   "Return-to-Sprint guide",
+   "Lab"
+  ],
+  "rows": [
+   [
+    "What",
+    "24 speed sessions, 6 weeks",
+    "One injury, one ladder: Load → Build → Sprint",
+    "Weekly session card, deep-dive, Q&A"
+   ],
+   [
+    "Length",
+    "6 weeks",
+    "As long as the gates take",
+    "Ongoing"
+   ],
+   [
+    "Keep it?",
+    "Forever, free updates",
+    "Forever, free updates",
+    "While subscribed"
+   ],
+   [
+    "Price",
+    "$20 once",
+    "$15 once",
+    "$4.99 / month, 30% off every guide"
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "How do I get the file after paying?",
+   "Right after payment, Payhip shows your download link and emails it to you. Save the PDF to your phone; every drill has a video link inside it."
+  ],
+  [
+   "Can I get a refund?",
+   "No. Guides are instant downloads you keep, so every sale is final. If a file does not open or a link is dead, DM me and I will fix it the same day."
+  ],
+  [
+   "Which one first?",
+   "If you are healthy: the program. If you are coming back from one of the three injuries: that guide, once a physio has cleared you. The Lab is for the weeks in between."
+  ],
+  [
+   "Do coaches use them?",
+   "Yes. The tests and levels are already built; run them with your squad and bring clips to the Lab form check."
+  ]
+ ],
+ "free": {
+  "id": "gate0",
+  "title": "Gate 0 Test Sheet",
+  "short": "The three tests from the program, how to run them, and a sheet to keep your day 0, 21 and 42 numbers.",
+  "price": "Free"
+ }
+}

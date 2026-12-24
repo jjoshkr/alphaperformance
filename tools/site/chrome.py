@@ -12,8 +12,12 @@ PAGES = {  # path: (base prefix, current nav key, header CTA href)
     'lab/index.html': ('../', 'lab', '../programs/#pricing'),
     'about/index.html': ('../', 'coach', '../programs/#pricing'),
     'ui/index.html': ('../', 'ui', '../programs/#pricing'),
+    'guides/index.html': ('../', 'guides', '../programs/#pricing'),
+    'guides/item/index.html': ('../../', 'guides', '../../programs/#pricing'),
+    'guides/gate0/index.html': ('../../', 'guides', '../../programs/#pricing'),
+    'start/index.html': ('../', 'start', '../programs/#pricing'),
 }
-NAV = [('program', 'programs/', 'Program'), ('gear', 'shop/', 'Gear'), ('guides', 'programs/#guides', 'Guides'), ('lab', 'lab/', 'Lab'), ('coach', 'about/', 'Coach')]
+NAV = [('program', 'programs/', 'Program'), ('gear', 'shop/', 'Gear'), ('guides', 'guides/', 'Guides'), ('lab', 'lab/', 'Lab'), ('coach', 'about/', 'Coach')]
 
 def links(base, cur, cls=''):
     out = []
@@ -59,7 +63,7 @@ def footer(base):
     <div class="bigbrand">Alpha Performance</div>
     <div class="cols">
       <div><h4>Coach Wonwoo</h4><p>Football speed, strength and return-to-play training. Dortmund, Germany.</p><span class="lang" data-lang-switch></span></div>
-      <div><h4>Train</h4><p><a href="%(b)sprograms/">6-Week Speed Program</a></p><p><a href="%(b)sprograms/#guides">Return-to-Sprint guides</a></p><p><a href="%(b)slab/">The Lab</a></p></div>
+      <div><h4>Train</h4><p><a href="%(b)sprograms/">6-Week Speed Program</a></p><p><a href="%(b)sguides/">Return-to-Sprint guides</a></p><p><a href="%(b)sguides/gate0/">Gate 0 Test Sheet (free)</a></p><p><a href="%(b)slab/">The Lab</a></p></div>
       <div><h4>Pages</h4><p><a href="%(b)sshop/">Gear</a></p><p><a href="%(b)sabout/">Coach</a></p><p><a href="%(b)sprograms/#faq">FAQ</a></p></div>
       <div><h4>Contact</h4><p><a data-ig href="#" target="_blank" rel="noopener">Instagram</a></p><p><a data-ig-dm href="#" target="_blank" rel="noopener">Send a DM</a></p><p><a data-mail href="#">Email</a></p></div>
     </div>
@@ -72,6 +76,6 @@ if __name__ == '__main__':
         f = os.path.join(ROOT, p)
         if not os.path.exists(f): continue
         s = open(f, encoding='utf-8').read()
-        s2 = re.sub(r'<header class="top"[^>]*>.*?</header>(\s*<aside class="drawer menu".*?</aside>)?', lambda m: header(base, cur, cta), s, count=1, flags=re.S)
+        s2 = re.sub(r'<header class="top"[^>]*>(?:.*?</header>)?(\s*<aside class="drawer menu".*?</aside>)?', lambda m: header(base, cur, cta), s, count=1, flags=re.S)
         s2 = re.sub(r'<footer>.*?</footer>', lambda m: footer(base), s2, count=1, flags=re.S)
         if s2 != s: open(f, 'w', encoding='utf-8').write(s2); print('updated', p)
