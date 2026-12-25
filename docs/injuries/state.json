@@ -31011,6 +31011,260 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:crystalpalacevsarsenalinjurynews2outsakalatest": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "coyle:unknown": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "title": "Jakirović's Hull City face Liverpool with captain Coyle out and McBurnie sidelined"
+  },
+  "title:jakirovishullcityfaceliverpoolwithcaptaincoyleoutandmcburniesidelined": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": "Coyle",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mateta:muscle_general": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "title": "Italian media: Mateta out for weeks with muscle injury, Juventus may drop pursuit"
+  },
+  "title:italianmediamatetaoutforweekswithmuscleinjuryjuventusmaydroppursuit": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": "Mateta",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milaneyeoutoffavorchelseadefenderafterkeyplayersuffersseriousinjury": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sportbarcelonaloaneediegokochenfallsoutoffavouratlyngbycastingdoubton1": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalacenewsfrankonarsenaltitleandinjuries": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": "Title",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "garc:unknown": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "title": "\"His nose is broken\": Hansi Flick delivers Joan García injury update ahead of Barcelona derby"
+  },
+  "title:hisnoseisbrokenhansiflickdeliversjoangarcainjuryupdateaheadofbarcelona": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": "Joan Garc",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:wesleyfofanaonacmilansjanuaryradaraftergilainjury": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": "Gila",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:badnewsforfarkeleedssuffermajorinjurydoubtaheadofastonvilla": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:coventryvschelseainjurynews2latecallsandaban": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cmertreplacesinjuredismajliandanswerstorinoscallialwaystrytobeready": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:douedominatesnunomendesmissesoutpsgsmostrobustduelwinnershalfwaythroug": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:slotwevegotsomeinjuryissuesfromtheinternationalbreak": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bildrbleipzigwomencaptainsandrastarkeinlinefornewdealdespiteachillesin": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "achilles",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pochettinosearlymanutdinjuryworryassupercoacheplwatchlistgrows": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mainoo:unknown": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "title": "Watch: Amorim's injury update on Mainoo, Amad and more"
+  },
+  "title:watchamorimsinjuryupdateonmainooamadandmore": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": "Mainoo",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hugeblowtocrystalpalacessurvivalhopesthomasfrankconfirmsinformstrikerj": {
+   "first_seen": "2026-12-25T18:28:18.725804+00:00",
+   "facts": {
+    "player": "Jean-Philippe Mateta",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
