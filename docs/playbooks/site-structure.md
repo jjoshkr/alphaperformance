@@ -81,7 +81,10 @@ GDWEB 벤치마크(연세오케이정형외과 "6단계 OK CHANGE 시스템", �
 - 네비 `Guides` → `/guides/` (이전 `programs/#guides`). 홈·프로그램 페이지의 가이드 카드 버튼은 `guides/item/?id=…`로 연결.
 
 
-## 독일어 추가 (site v4.7)
+## 언어 추가 절차 (v4.7 독일어 → v5.0 중국어까지 같은 방식)
 - 사전 `site/assets/i18n/de.strings.json` → `python3 tools/i18n/build.py` → `de.js`. 스위치는 EN · KO · DE 3버튼(`i18n.js`의 `LANGS`).
 - 번역 원칙(`tools/i18n/GLOSSARY-de.md`): 코치가 선수 한 명에게 말하는 톤, **du**(비격식). 브랜드 용어·Gate·Load/Build/Sprint·Case Files·My Kit·$ 가격은 그대로. 햄스트링은 "Hamstring", 서혜부 "Leiste", 발목 "Sprunggelenk".
 - 새 언어 추가 절차: ① `ko.strings.json`을 복사해 `<lang>.strings.json`을 만들고 값만 번역 ② `i18n.js` `LANGS`에 `['<lang>','이름']` 추가 ③ `build.py` 실행 후 `--check <lang>`이 15(의도적 누락)인지 확인 ④ 필요하면 `site.css`에 `html[lang="<lang>"]` 글꼴·제목 크기 보정 ⑤ `node decheck.js <shots> <lang>`로 10페이지 렌더(JS 오류 0, 가로 스크롤 없음, 영어 잔여 없음).
+
+- 현재 언어: EN(원문) · KO · DE · ES · JA · ZH. 사전 크기 ~984개. 브리프: `tools/i18n/GLOSSARY-{de,es,ja,zh}.md`.
+- 헤더 언어 버튼이 6개라 축소 헤더 전환점은 1080px(`site.css` `.top nav{display:none}` 미디어 쿼리와 `.icon-btn` 노출이 같은 값).

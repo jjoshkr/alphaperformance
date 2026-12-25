@@ -2,6 +2,14 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-25 (Claude Code) — 중국어(간체) 추가, 6개 언어 완성 (사이트 v5.0)
+- 혜성 님 지시 "중국어 추가 시작". 사전 `site/assets/i18n/zh.strings.json`(984개), 스위치 EN · KO · DE · ES · JA · ZH. 원칙 `tools/i18n/GLOSSARY-zh.md`(你 톤, 간체, 브랜드 용어·Gate·Load/Build/Sprint·$ 가격 그대로, 腘绳肌/腹股沟/脚踝, 用途=job, 할인은 "减 30%"로 통일).
+- 레이아웃: 언어 버튼이 6개가 되면서 1000px 안팎 데스크톱에서 헤더가 넘쳐, 축소 헤더(메뉴 버튼) 전환점을 980 → **1080px**로 올림(DM 아이콘 노출도 같이). 주차 라벨은 JA·ZH 모두 "Push · 第 1" 형식.
+- 검증: 10페이지 × ZH 렌더 JS 오류 0(about coach.jpg 404 제외), 가로 스크롤 없음, 영어 잔여 없음, 다른 5개 언어 회귀 없음(각 9페이지 오류 0 + about 404), Gear 플로우 테스트 통과. 아티팩트 업데이트, 번들 `dist/16_SITE-v5.0-six-languages.zip`.
+- 중국어 검수 포인트: "Resilience" → "抗伤能力", "Knee compression band" → "膝盖加压带", "Flying 20s" → "行进间 20 m 冲刺", "DM \"REHAB\"" → "私信 \"REHAB\"".
+- **언어 작업 상태**: 2026-12-24 결정(EN+KO → DE·ES·JA·ZH) 전부 반영. 모든 언어는 영어 원문 → 사전 치환이므로, 영어 문구를 바꾸면 6개 사전 키도 같이 바꿔야 함(`python3 tools/i18n/build.py --check <lang>`이 15 이상이면 누락). 검색엔진은 여전히 영어만 봄 → 다음 단계 후보: 언어별 정적 프리렌더(`/ko/`, `/de/` …).
+- 다음 할 일: ① 원우 님 자료 수신(PDF 일치, 사진, Case File, 가격·링크) ② 도메인 구매 → Netlify → Payhip 리디렉션 `/start/` ③ 언어별 프리렌더(SEO) ④ 라이브 카운터 백엔드(키 필요).
+
 ## 2026-12-25 (Claude Code) — 일본어 추가 (사이트 v4.9)
 - 혜성 님 지시 "일본어 추가 시작". 사전 `site/assets/i18n/ja.strings.json`(984개), 스위치 EN · KO · DE · ES · JA. 원칙 `tools/i18n/GLOSSARY-ja.md`(です/ます体, 브랜드 용어·Gate·Load/Build/Sprint·$ 가격 그대로, ハムストリング/鼠径部/足首, 용도=job, 숫자 단어는 반각 숫자).
 - CSS: `html[lang="ja"]` 일본어 글꼴(Hiragino/Noto Sans JP) + 제목 줄 간격·크기 보정, 360px 폰에서 헤더 메뉴 버튼이 두 줄로 꺾이던 것 수정(모든 언어 적용).
