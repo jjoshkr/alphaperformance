@@ -79,3 +79,9 @@ GDWEB 벤치마크(연세오케이정형외과 "6단계 OK CHANGE 시스템", �
 - `/start/` 구매 후 페이지(noindex): PDF 저장 → 월요일 Gate 0 체크리스트(`data-check="start"`) → 6주 구조 → 도움(DM/Lab/용품). **Payhip 상품 설정에서 결제 후 리디렉션 URL을 `https://<도메인>/start/`로 지정**해야 작동.
 - 데이터 규칙: `guides.json`의 가격은 `$20`(프로그램)·`$15`(가이드)만. 번들 가격은 세 번째 가이드가 나올 때까지 적지 않음. inside/sample/tests 문구는 원우 확인 전까지 구성 예시(`docs/content/2026-12-24_wonwoo-check-request.md`).
 - 네비 `Guides` → `/guides/` (이전 `programs/#guides`). 홈·프로그램 페이지의 가이드 카드 버튼은 `guides/item/?id=…`로 연결.
+
+
+## 독일어 추가 (site v4.7)
+- 사전 `site/assets/i18n/de.strings.json` → `python3 tools/i18n/build.py` → `de.js`. 스위치는 EN · KO · DE 3버튼(`i18n.js`의 `LANGS`).
+- 번역 원칙(`tools/i18n/GLOSSARY-de.md`): 코치가 선수 한 명에게 말하는 톤, **du**(비격식). 브랜드 용어·Gate·Load/Build/Sprint·Case Files·My Kit·$ 가격은 그대로. 햄스트링은 "Hamstring", 서혜부 "Leiste", 발목 "Sprunggelenk".
+- 새 언어 추가 절차: ① `ko.strings.json`을 복사해 `<lang>.strings.json`을 만들고 값만 번역 ② `i18n.js` `LANGS`에 `['<lang>','이름']` 추가 ③ `build.py` 실행 후 `--check <lang>`이 15(의도적 누락)인지 확인 ④ 필요하면 `site.css`에 `html[lang="<lang>"]` 글꼴·제목 크기 보정 ⑤ `node decheck.js <shots> <lang>`로 10페이지 렌더(JS 오류 0, 가로 스크롤 없음, 영어 잔여 없음).

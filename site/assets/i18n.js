@@ -4,7 +4,7 @@
    Order of preference: ?lang=xx  >  saved choice (localStorage ap:lang)  >  browser language  >  en.
    Exposes window.apI18n { lang, langs, t(key, vars), data(obj), set(lang), apply(root) } and window.apT = apI18n.t. */
 (function () {
-  var LANGS = [['en', 'English'], ['ko', '한국어']];           // add ['de','Deutsch'] etc. when a dictionary exists
+  var LANGS = [['en', 'English'], ['ko', '한국어'], ['de', 'Deutsch']];   // add ['es','Español'] etc. when assets/i18n/<lang>.js exists
   var me = document.currentScript, base = (me && me.getAttribute('data-base')) || './';
   var q = /[?&]lang=([a-z]{2})/.exec(location.search), saved = null;
   try { saved = localStorage.getItem('ap:lang'); } catch (e) {}
@@ -55,7 +55,7 @@
   }
   function textNode(n, d) {
     var raw = n.nodeValue, key = raw.replace(/\s+/g, ' ').trim();
-    if (key && d[key]) n.nodeValue = raw.replace(key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), function () { return d[key]; }) === raw ? d[key] : raw.replace(/\S[\s\S]*\S|\S/, d[key]);
+    if (key && d[key]) n.nodeValue = raw.replace(/\S[\s\S]*\S|\S/, function () { return d[key]; });   // keep the surrounding whitespace
   }
   function data(obj) {                                            // translate every string inside a JSON object (products, stories)
     var d = dict(); if (!d) return obj;

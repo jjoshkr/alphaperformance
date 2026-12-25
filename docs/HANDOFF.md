@@ -2,6 +2,14 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-25 (Claude Code) — 독일어 추가 (사이트 v4.7)
+- 혜성 님 지시 "독일어 추가 시작". 사전 `site/assets/i18n/de.strings.json`(974개) 작성 → `de.js` 빌드, 스위치 EN · KO · DE. 번역 원칙은 `tools/i18n/GLOSSARY-de.md`(du 톤, 브랜드 용어·Gate·Load/Build/Sprint·$ 가격 그대로, Hamstring/Leiste/Sprunggelenk, Balance-Pad, Trainingskarte, 30 % 띄어쓰기).
+- 같이 고친 버그 2개: ① 인라인 링크 앞뒤 공백이 번역 후 사라지던 문제(`i18n.js` textNode, KO에도 있었음) ② 사라진 토스트가 투명한 채로 탭을 가로채던 문제(`site.js` toast pointer-events).
+- Gear 상세의 코치 노트는 KO는 `coach_note`, 그 외 언어는 `coach_note_en`을 사전으로 번역(독일어 9개 추가).
+- 검증: 10페이지 × EN/KO/DE 렌더, JS 오류 0(about의 coach.jpg 404 제외), 가로 스크롤 없음, 영어 잔여 없음(브랜드 용어 오탐만), Gear 플로우·가이드 상호작용 테스트 통과. 아티팩트 업데이트, 번들 `dist/13_SITE-v4.7-de.zip`.
+- 독일어 검수 필요(원우 님 독일 거주): 특히 `I coach / go pro` → "Coach / ambitioniert", 히어로 플립 단어 "3 Schritte|Cuts|Landungen|Comebacks", "Patellaband", "Vom NLZ bis zum Amateurbereich". 사전에서 값만 고치고 `python3 tools/i18n/build.py`.
+- 다음 할 일: 스페인어(`es.strings.json`, 같은 절차 `docs/playbooks/site-structure.md` "독일어 추가" 절) → 일본어 → 중국어. 그 전에 원우 님 자료(PDF 일치·사진·Case File)와 도메인·Payhip 리디렉션은 그대로 대기.
+
 ## 2026-12-24 (Claude Code) — 사이트 v4 (EN/KO + 디자인 시스템 + Gear 상세·플로우 + Guides + 마감)
 - 혜성 님 결정: 언어는 **EN + 한국어** 먼저, 이후 DE·ES·JA·ZH 확장. 제안한 순서(`docs/playbooks/site-v4-plan.md`) ①~⑥ 전부 구현, 커밋 v4.0~v4.6, 브랜치 `claude/practical-cray-ezhcif`.
 - **v4.0 언어 레이어**: `assets/i18n.js`(헤더에서 `?lang=` > localStorage > 브라우저 언어 판정, `assets/i18n/ko.js` 사전으로 텍스트·속성·메타·JSON 데이터 치환) + EN/KO 스위치(헤더·메뉴·푸터). 사전 원본 `assets/i18n/ko.strings.json`(965개) → `python3 tools/i18n/build.py`로 `ko.js` 생성, `--check ko`로 누락 확인(현재 누락 15 = 저작권 표기·'Title'·viewport 등 의도적). 브랜드 용어(Alpha Performance, Lab, 0·21·42 Method, Push → Cut → Fly, Load → Build → Sprint, Case Files, First 3 Steps Test)와 $ 가격은 번역하지 않음. 한계: 검색엔진은 영어만 봄(나중에 `/ko/` 프리렌더).

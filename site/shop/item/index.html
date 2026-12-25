@@ -272,7 +272,7 @@
     var jl=document.getElementById('jobtag-link'); jl.textContent = job ? T('Job {n} · ',{n:jobIdx})+job.title+(job.pick===p.id?'':' · '+T('The alternative').toLowerCase()) : T(CAT[p.category]||'Gear'); jl.href=cj.href;
     if (p.program) document.getElementById('prog-badge').hidden=false;
     text('name', p.name); text('tagline', p.tagline); text('why', p.why);
-    text('coachnote', lang==='ko' ? (p.coach_note||p.coach_note_en) : (p.coach_note_en||p.coach_note));
+    text('coachnote', lang==='ko' ? (p.coach_note||p.coach_note_en) : apT(p.coach_note_en||p.coach_note));
     // 2. gallery
     var mm=document.getElementById('main-media'); mm.className='pmedia '+(p.category||''); mm.innerHTML='';
     var imgs=(p.images&&p.images.length?p.images:(p.image?[p.image]:[]));

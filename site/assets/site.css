@@ -467,13 +467,15 @@ footer .bigbrand{font:800 clamp(40px,8vw,96px)/.9 var(--display);text-transform:
 div.story-empty ol{display:grid;gap:4px;margin:0;padding:0 0 0 18px;list-style:decimal}
 div.story-empty ol li{background:transparent;border:0;border-radius:0;display:list-item;padding:0;font-size:14px;color:inherit;grid-template-columns:none;gap:0}
 
-/* ===== i18n (EN/KO) ===== */
+/* ===== i18n (EN/KO/DE) ===== */
 html.i18n-wait body{visibility:hidden}
 html[lang="ko"] body{font-family:"Barlow","Pretendard Variable","Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all}
 html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] .num,html[lang="ko"] .btn,html[lang="ko"] .kick,html[lang="ko"] .bigbrand{font-family:"Barlow Condensed","Pretendard Variable","Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;letter-spacing:0}
 html[lang="ko"] h1{font-size:clamp(40px,8vw,88px);line-height:1.02}
 .lang{display:inline-flex;gap:2px;margin-left:6px;padding:2px;border:1px solid rgba(255,255,255,.14);border-radius:999px}
-.lang button{appearance:none;border:0;background:transparent;color:var(--mute);font:600 11px/1 "Barlow",sans-serif;letter-spacing:.06em;padding:6px 8px;border-radius:999px;cursor:pointer}
+.lang button{appearance:none;border:0;background:transparent;color:var(--mute);font:600 11px/1 "Barlow",sans-serif;letter-spacing:.06em;padding:6px 7px;border-radius:999px;cursor:pointer}
+html[lang="de"] h1{font-size:clamp(38px,7.4vw,84px);letter-spacing:-.01em}
+html[lang="de"] .btn{letter-spacing:.04em}
 .lang button.on{background:var(--volt);color:#0A0F0C;cursor:default}
 .lang button:not(.on):hover{color:var(--ink)}
 footer .lang{margin:14px 0 0}

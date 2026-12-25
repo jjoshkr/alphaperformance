@@ -176,7 +176,7 @@
   UI.drawer = function (id, open) {
     var d = typeof id === 'string' ? document.getElementById(id) : id; if (!d) return;
     var on = open === undefined ? !d.classList.contains('open') : open;
-    if (on) { UI.closeDrawers(); var tt = document.querySelector('.toast.show'); if (tt) tt.classList.remove('show'); }
+    if (on) { UI.closeDrawers(); var tt = document.querySelector('.toast.show'); if (tt) { tt.classList.remove('show'); tt.style.pointerEvents = ''; } }
     d.classList.toggle('open', on); d.setAttribute('aria-hidden', !on);
     getScrim().classList.toggle('show', on); document.body.classList.toggle('locked', on);
     $$('[data-drawer="' + d.id + '"]').forEach(function (b) { b.setAttribute('aria-expanded', on); });
@@ -191,7 +191,7 @@
     if (!toastEl) { toastEl = document.createElement('div'); toastEl.className = 'toast'; toastEl.setAttribute('role', 'status'); document.body.appendChild(toastEl); }
     toastEl.innerHTML = html; toastEl.style.pointerEvents = 'auto';
     requestAnimationFrame(function () { toastEl.classList.add('show'); });
-    clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('show'); }, ms || 2600);
+    clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('show'); toastEl.style.pointerEvents = ''; }, ms || 2600);   // hidden toast must not swallow taps
   };
 
   // Checklist memory ----------------------------------------------------------------------
