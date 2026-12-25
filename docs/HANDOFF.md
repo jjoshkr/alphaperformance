@@ -2,6 +2,13 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-25 (Claude Code) — 일본어 추가 (사이트 v4.9)
+- 혜성 님 지시 "일본어 추가 시작". 사전 `site/assets/i18n/ja.strings.json`(984개), 스위치 EN · KO · DE · ES · JA. 원칙 `tools/i18n/GLOSSARY-ja.md`(です/ます体, 브랜드 용어·Gate·Load/Build/Sprint·$ 가격 그대로, ハムストリング/鼠径部/足首, 용도=job, 숫자 단어는 반각 숫자).
+- CSS: `html[lang="ja"]` 일본어 글꼴(Hiragino/Noto Sans JP) + 제목 줄 간격·크기 보정, 360px 폰에서 헤더 메뉴 버튼이 두 줄로 꺾이던 것 수정(모든 언어 적용).
+- 검증: 10페이지 × JA 렌더 JS 오류 0(about coach.jpg 404 제외), 가로 스크롤 없음, 영어 잔여 없음, 5버튼 스위치 360px OK, Gear 플로우 테스트 통과. 아티팩트 업데이트, 번들 `dist/15_SITE-v4.9-ja.zip`.
+- 일본어 검수 포인트: 주차 라벨 "Push · Week 1"은 영어 유지(일본어로 자연스러운 배치가 안 됨), "Resilience" → "ケガ予防", "I coach / go pro" → "コーチ / プロを目指す", 히어로 "勝つのは 最初の3歩". 선수 이름은 가타카나(ドゥエ·ケイン·ラヤ).
+- 다음 할 일: 중국어(간체, `zh`)가 마지막. 그다음 `/ko/` 등 언어별 프리렌더(SEO) 검토. 원우 님 자료·도메인·Payhip 리디렉션 대기는 그대로.
+
 ## 2026-12-25 (Claude Code) — 스페인어 추가 (사이트 v4.8)
 - 혜성 님 지시 "스페인어 추가 시작". 사전 `site/assets/i18n/es.strings.json`(974개), 스위치 EN · KO · DE · ES. 원칙 `tools/i18n/GLOSSARY-es.md`(tú 톤, 스페인·중남미 중립 표현, 브랜드 용어·Gate·Load/Build/Sprint·$ 가격 그대로, isquiotibiales/ingle/tobillo, colchoneta, ficha de sesión, Gear의 job은 "Tarea").
 - 검증: 10페이지 × ES 렌더 JS 오류 0(about coach.jpg 404 제외), 가로 스크롤 없음, 영어 잔여 없음(브랜드 용어 오탐 3건), 4버튼 스위치가 360px에서도 한 줄. Gear 플로우 테스트 통과. 아티팩트 업데이트, 번들 `dist/14_SITE-v4.8-es.zip`.
