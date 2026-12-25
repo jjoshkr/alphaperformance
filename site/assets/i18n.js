@@ -4,7 +4,7 @@
    Order of preference: ?lang=xx  >  saved choice (localStorage ap:lang)  >  browser language  >  en.
    Exposes window.apI18n { lang, langs, t(key, vars), data(obj), set(lang), apply(root) } and window.apT = apI18n.t. */
 (function () {
-  var LANGS = [['en', 'English'], ['ko', '한국어'], ['de', 'Deutsch']];   // add ['es','Español'] etc. when assets/i18n/<lang>.js exists
+  var LANGS = [['en', 'English'], ['ko', '한국어'], ['de', 'Deutsch'], ['es', 'Español']];   // add ['ja','日本語'] etc. when assets/i18n/<lang>.js exists
   var me = document.currentScript, base = (me && me.getAttribute('data-base')) || './';
   var q = /[?&]lang=([a-z]{2})/.exec(location.search), saved = null;
   try { saved = localStorage.getItem('ap:lang'); } catch (e) {}

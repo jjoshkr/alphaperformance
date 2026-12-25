@@ -2,6 +2,12 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-25 (Claude Code) — 스페인어 추가 (사이트 v4.8)
+- 혜성 님 지시 "스페인어 추가 시작". 사전 `site/assets/i18n/es.strings.json`(974개), 스위치 EN · KO · DE · ES. 원칙 `tools/i18n/GLOSSARY-es.md`(tú 톤, 스페인·중남미 중립 표현, 브랜드 용어·Gate·Load/Build/Sprint·$ 가격 그대로, isquiotibiales/ingle/tobillo, colchoneta, ficha de sesión, Gear의 job은 "Tarea").
+- 검증: 10페이지 × ES 렌더 JS 오류 0(about coach.jpg 404 제외), 가로 스크롤 없음, 영어 잔여 없음(브랜드 용어 오탐 3건), 4버튼 스위치가 360px에서도 한 줄. Gear 플로우 테스트 통과. 아티팩트 업데이트, 번들 `dist/14_SITE-v4.8-es.zip`.
+- 스페인어 검수 포인트(스페인어권 지인 있으면): "I coach / go pro" → "Coach / quiero ser pro", "Resilience" → "Resistencia a lesiones", 히어로 플립 "3 pasos|cambio|caída|vuelta", "a medio gas"(스페인식 구어).
+- 다음 할 일: 일본어 → 중국어(같은 절차). 원우 님 자료·도메인·Payhip 리디렉션 대기는 그대로.
+
 ## 2026-12-25 (Claude Code) — 독일어 추가 (사이트 v4.7)
 - 혜성 님 지시 "독일어 추가 시작". 사전 `site/assets/i18n/de.strings.json`(974개) 작성 → `de.js` 빌드, 스위치 EN · KO · DE. 번역 원칙은 `tools/i18n/GLOSSARY-de.md`(du 톤, 브랜드 용어·Gate·Load/Build/Sprint·$ 가격 그대로, Hamstring/Leiste/Sprunggelenk, Balance-Pad, Trainingskarte, 30 % 띄어쓰기).
 - 같이 고친 버그 2개: ① 인라인 링크 앞뒤 공백이 번역 후 사라지던 문제(`i18n.js` textNode, KO에도 있었음) ② 사라진 토스트가 투명한 채로 탭을 가로채던 문제(`site.js` toast pointer-events).
