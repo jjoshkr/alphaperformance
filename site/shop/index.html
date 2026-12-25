@@ -254,8 +254,8 @@
     var np=data.products.length, nj=data.jobs.length;
     document.querySelectorAll('[data-n="pieces"]').forEach(function(n){ n.textContent=np; });
     document.querySelectorAll('[data-n="jobs"]').forEach(function(n){ n.textContent=nj; });
-    document.querySelectorAll('[data-n="pieces-word"]').forEach(function(n){ n.textContent=WORDS[np]||np; });
-    document.querySelectorAll('[data-n="jobs-word"]').forEach(function(n){ n.textContent=WORDS[nj]||nj; });
+    document.querySelectorAll('[data-n="pieces-word"]').forEach(function(n){ n.textContent=apT(WORDS[np]||String(np)); });
+    document.querySelectorAll('[data-n="jobs-word"]').forEach(function(n){ n.textContent=apT(WORDS[nj]||String(nj)); });
   }
   // Kit total only when every price is a real number; otherwise say nothing about price.
   function kitTotal(k){
