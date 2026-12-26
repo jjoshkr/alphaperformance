@@ -31335,6 +31335,150 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:rachadfettalstrugglesatrealmadridcastillaafterinjuries": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pochssecretweaponinjuredmanutdaceyoroliftslidonhardcarringtondrillsand": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:beneventovspisafloroflorescallsittestofmaturityasberuattomissesout": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:willhecomebackstrongerinjurymazetrapsmoroccangematrealmadrid": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:thesunderlandandevertonteamandinjurynewswithsevenruledoutandthreedoubt": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mbappe:quad": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "title": "Mbappe suffers thigh injury before Atletico derby"
+  },
+  "title:mbappesuffersthighinjurybeforeatleticoderby": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": "Mbappe",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:marescadeliversbiginjuryupdateonpalmer": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": "Palmer",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:recordmilansigninggonaloramosmisses12bigchancesinserieascoringjust3goa": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lewisfergusoninjuryknockagainstcomowhenisheback": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ahmedtoubalehavrehassurgeryforappendicitisfourweeksout": {
+   "first_seen": "2026-12-26T09:30:55.862411+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 4,
+    "duration_phrase": "four weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
