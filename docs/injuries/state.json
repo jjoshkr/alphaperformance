@@ -31479,6 +31479,238 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:sportlamineyamalmakessecondcareerleapatbarcelonawith31goalcontribution": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manchesterunitedsufferdoubleinjuryblowasmauriciopochettinorulestwostar": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:jeanphilippematetatomisscrystalpalacesarsenalmeetingwithhamstringinjur": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": "Jean-Philippe Mateta",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mauriciopochettinoconfirmsdoublemanutdinjuryblowwithsixstarsruledout": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadriddefendersjanuaryexitruledoutfollowinginjurysetbackromano": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:keymanutdpairruledoutofmustwinnottinghamforestclashthroughinjury": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mauriciopochettinoissuesmanchesterunitedinjurylatestinfourmanupdate": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "fourstar:unknown": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "title": "Mauricio Pochettino Issues Four-Star Man Utd Injury Update vs Nottingham Forest"
+  },
+  "title:mauriciopochettinoissuesfourstarmanutdinjuryupdatevsnottinghamforest": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": "Four-Star",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:wolvesdealtfreshinjuryblowaskeydefenderladislavkrejcimissesswanseacity": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sportbarcelonaatlticcentrebackhafizgaribarecoversfrominjuryavailablefo": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalaceforwardjeanphilippematetaruledoutofclashagainstarsenal": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": "Jean-Philippe Mateta",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:14seriouskneeinjuriesinfivemonthsseveninjust51dayswhatishappeninginlal": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": 21.5,
+    "duration_phrase": "five months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "toljan:unknown": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "title": "Levante without a right-back: Nacho suspended, Toljan injured"
+  },
+  "title:levantewithoutarightbacknachosuspendedtoljaninjured": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": "Toljan",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:levantefacerightbackshortageforvalenciaderbywithnachoprezsuspendedandj": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": "Jeremy Toljan",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:frenchclubbackedoutofamoveforrealmadriddefenderduetoinjuryreport": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:comochasezirkzeeaskeaninjuryforcesjanuarymoveperronesetforrenewalto203": {
+   "first_seen": "2026-12-26T17:28:11.331977+00:00",
+   "facts": {
+    "player": "Kean",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
