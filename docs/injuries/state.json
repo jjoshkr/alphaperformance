@@ -31823,6 +31823,80 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:bayernmunicheyemarcusrashfordasharrykaneinjuryleavesattackshort": {
+   "first_seen": "2026-12-27T04:49:16.776009+00:00",
+   "facts": {
+    "player": "Harry Kane",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:istheinjurytimeoutlawflawed": {
+   "first_seen": "2026-12-27T04:49:16.776009+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "thiaw:unknown": {
+   "first_seen": "2026-12-27T04:49:16.776009+00:00",
+   "title": "Jaissle gives update on Thiaw’s injury – and insists Newcastle are on the right track despite Man City defeat"
+  },
+  "title:jaisslegivesupdateonthiawsinjuryandinsistsnewcastleareontherighttrackd": {
+   "first_seen": "2026-12-27T04:49:16.776009+00:00",
+   "facts": {
+    "player": "Thiaw",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:iraolaexplainswirtzsbenchingandprovidesvandijkinjuryupdate": {
+   "first_seen": "2026-12-27T04:49:16.776009+00:00",
+   "facts": {
+    "player": "Van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:andoniiraolaoffersvirgilvandijkinjuryupdatewithliverpoolprocessongoing": {
+   "first_seen": "2026-12-27T04:49:16.776009+00:00",
+   "facts": {
+    "player": "Virgil van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
