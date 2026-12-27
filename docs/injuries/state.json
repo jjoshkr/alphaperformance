@@ -32045,6 +32045,258 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:joopedrohitshattrickbutsuccumbstoinjuryagainaschelseabeatcoventry": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romainjurynewswesleyandpellegriniinpartialtrainingasrecoverycontinues": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joaopedroinjurynewslatestupdateonchelseasuperstarwhocameoffafterscorin": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joaopedroamongworldsbestsaysalonsobutisstrikerinjuredagain": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 8.6,
+    "duration_phrase": "two months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:eplxabialonsorevealsjoaopedroinjuryworryafterhattrickagainstcoventry": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:xabialonsorevealsnewjoaopedroinjuryissueafterchelseahattrick": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:intermidfielderstankovieyedbybolognaafterfergusoninjury": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": "Ferguson",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:premierleaguejoaopedrogoesfromjoyofhattricktopainofinjuryinchelseaswin": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:xabialonsoreactionchelseamanageronwinatcoventrycityjoaopedroinjury": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chelseahitbyfreshinjuryscareasjoopedrolimpsoffafterhattrick": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": "Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joaopedroscoresahattrickthengoesoffinjuredforchelsea": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:whymatheuscunhamissesmanutdvsnottinghamforesttoday": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chelseastarjoaopedroforcedoffinjuredjustmomentsafterhattrick": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:premierleague386millionthrownoutthewindowtheastronomicalinjurybillreve": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lquipeexpertdisagreeswithmilansigninganewdefenderaftermariogilasseriou": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonainjuryroundupfrenkiedejonglamineyamaljoangarciaandmore": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:camardamisses15gamesaftershouldersurgeryscoresfirstmilangoalin2026": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "shoulder",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:laurentblancronaldowaslikeanalienatbarcelonahisinjuryagainstlaziowasaw": {
+   "first_seen": "2026-12-27T19:28:30.988014+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
