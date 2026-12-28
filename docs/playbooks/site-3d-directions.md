@@ -2,7 +2,7 @@
 
 혜성 님 질문 "Supahero·Webzibition·GDWEB·Refero 레퍼런스로 3D 사이트를 무료로 만들 수 있나" → 답: 가능(Three.js·GSAP·Lenis 전부 무료, Netlify 무료). 유일한 비용 지점은 사실적인 제품 3D 모델(.glb)이 필요할 때뿐. 레퍼런스 4사이트는 이 환경에서 차단 → 캡처·화면 녹화로 받는다. 레퍼런스 전에 시안 방향 2개를 먼저 만들어 보여 줌.
 
-미리보기 아티팩트: (HANDOFF 참고) · 소스 `tools/site/3d/` (common.js, a.js, b.js, style.css, a/b/index.html). 빌드: `npm i three@0.170.0 esbuild@0.24.0` 후 `npx esbuild a.js --bundle --minify --format=iife --outfile=hero.js` (번들 약 475 KB).
+미리보기 아티팩트: https://claude.ai/artifact/Q347SZLoVNAiTjUgCXDy97 (slug ba8b980e-6701-4065-aea0-3b69adf34a96, 버전 1798455065-2f3a) · 소스 `tools/site/3d/` (common.js, a.js, b.js, style.css, a/b/index.html). 빌드: `npm i three@0.170.0 esbuild@0.24.0` 후 `npx esbuild a.js --bundle --minify --format=iife --outfile=hero.js` (번들 약 475 KB).
 
 | | 시안 A · Track & Gates | 시안 B · The Ball Opens |
 |---|---|---|

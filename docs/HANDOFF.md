@@ -2,6 +2,10 @@
 
 최신 항목을 맨 위에 추가합니다.
 
+## 2026-12-28 (Claude Code) — 3D 히어로 시안 2개
+- 혜성 님 질문(Supahero·Webzibition·GDWEB·Refero 3D 레퍼런스로 무료 제작 가능?) → 가능. 레퍼런스 사이트는 차단이라 캡처·녹화 필요. 레퍼런스 전에 시안 방향 2개를 Three.js로 제작: **A Track & Gates**(트랙 달려 Gate 0·21·42 통과), **B The Ball Opens**(공이 조각으로 열리며 숫자). 비교표 `docs/playbooks/site-3d-directions.md`, 소스 `tools/site/3d/`, 미리보기 https://claude.ai/artifact/Q347SZLoVNAiTjUgCXDy97
+- 모델 파일·유료 도구 0. 저사양·데이터 절약은 정지 배경. 다음: 혜성 님이 A/B 선택(또는 레퍼런스 캡처 전달) → 홈 히어로에 이식 + 모바일 성능 측정.
+
 ## 2026-12-28 (Claude Code) — 사업자등록 착수: 주소 확정, 홈택스 입력값, 승낙서 양식
 - 혜성 님 결정(같은 날 수정): 사업장 주소 = **부산 비상주 사무실**. 처음엔 부모님 집이었으나 집·상가 모두 부모님이 임차인이라 전대 동의가 필요해 비상주로 변경. 승낙서 양식은 보관만.
 - 작성: `docs/playbooks/hometax-application.md`(홈택스 화면 순서 입력값: 상호 알파퍼포먼스, 업종 4개, 개업일=신청일, 타인 소유 무상, 간이과세, 첨부서류, 제출 후 순서), `docs/playbooks/forms/무상사용승낙서.docx`(빈칸 양식), `docs/playbooks/business-setup.md`에 주소 선택지·전입신고·업종코드 표 추가.
