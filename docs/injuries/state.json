@@ -32511,6 +32511,306 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "after:knee_other": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "title": "Chelsea Learn Joao Pedro Scan Results After Knee Injury In Coventry Win"
+  },
+  "title:chelsealearnjoaopedroscanresultsafterkneeinjuryincoventrywin": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "After",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolinjurylatestvirgilvandijkbradleybarcolaandmore": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:evertonownersatheartofcrisisbutmoyesmustalsotakeblame": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Boxing Day",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "carnesecchi:unknown": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "title": "Giacomo Raspadori fit, Marco Carnesecchi doubtful for Udinese"
+  },
+  "title:giacomoraspadorifitmarcocarnesecchidoubtfulforudinese": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Carnesecchi",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hattrickstandingovationinjuryscarechelseasfamiliarpedroworryresurfaces": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mount:unknown": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "title": "Should players be sent off for feigning injury?"
+  },
+  "title:shouldplayersbesentoffforfeigninginjury": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Mount",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:edermilitaomovetomanutdblockedaftermadridinjuryblow": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bedinghamsmonsterknockspurssouthafricatobigleadoverengland": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:federicodimarcoinjuryinterfacejanuarysetback": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Federico Dimarco",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:flickrefusestoriskbarcelonastartoavoidasetback": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:tottenhamvsbrightoninjurynews3bigfitnessupdates": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hullcityfacingmajorshortageforleedsclashamidinjuryandsuspensionissues": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "dubravka:unknown": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "title": "Martin Dubravka Injury: Ruled out against Brighton"
+  },
+  "title:martindubravkainjuryruledoutagainstbrighton": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Martin Dubravka",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ademolalookmanfeverdoubtfulforrayovallecano": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:artetagivesupdateonriceinjury": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Rice",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:federicodimarcooutforatleasttwoweekswithinter": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Federico Dimarco",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 2,
+    "duration_phrase": "two weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:interconfirmdimarcoinjuryasdefenderruledoutoflazioshowdown": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Dimarco",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:dilorenzotheonlynapoliinjurywitharealshotatparma": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "musah:unknown": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "title": "Salim Musah ruled out until February as Werder Bremen confirm injury setback"
+  },
+  "title:salimmusahruledoutuntilfebruaryaswerderbremenconfirminjurysetback": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Salim Musah",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bolognatargetintermidfielderstankovicafterfergusoninjury": {
+   "first_seen": "2026-12-28T22:06:28.857581+00:00",
+   "facts": {
+    "player": "Ferguson",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
