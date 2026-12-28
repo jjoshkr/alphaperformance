@@ -110,5 +110,19 @@
  {
   "week": "2026-W52",
   "pattern": "anatomy_explainer"
+ },
+ {
+  "week": "2026-W53",
+  "pattern": "stop_doing",
+  "player_key": null,
+  "titles": [
+   "이달의 부상: 햄스트링",
+   "S&C · Stop doing X (흔한 실수 교정)",
+   "Rehab · 재활 단계 사다리 (Level 1→5)"
+  ]
+ },
+ {
+  "week": "2026-W53",
+  "pattern": "progression_ladder"
  }
 ]
