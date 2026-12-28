@@ -30,6 +30,17 @@
   }
   if (C.SUBSCRIBE_URL) document.querySelectorAll('[data-subscribe]').forEach(function (a) { a.href = C.SUBSCRIBE_URL; });
   if (C.PAYHIP_URL && C.PAYHIP_URL.indexOf('REPLACE') === -1) document.querySelectorAll('[data-buy-program]').forEach(function (a) { a.href = C.PAYHIP_URL; });
+  // --- Korean seller information (shown only when the registration number exists) ---
+  var B = C.BIZ || {};
+  if (B.REG_NO) {
+    var legal = document.querySelector('footer .legal');
+    if (legal && !document.getElementById('biz')) {
+      var parts = [['상호 · Business name', B.NAME], ['대표 · Owner', B.OWNER], ['사업자등록번호 · Business registration no.', B.REG_NO], ['통신판매업신고 · E-commerce registration', B.ECOM_NO], ['주소 · Address', B.ADDRESS], ['이메일 · Email', C.CONTACT_EMAIL], ['전화 · Phone', B.PHONE]]
+        .filter(function (p) { return p[1]; }).map(function (p) { return '<span class="biz-i"><b>' + p[0] + '</b> ' + p[1] + '</span>'; });
+      var el = document.createElement('p'); el.className = 'legal biz'; el.id = 'biz'; el.innerHTML = parts.join('');
+      legal.parentNode.insertBefore(el, legal.nextSibling);
+    }
+  }
   if (C.CONTACT_EMAIL) document.querySelectorAll('[data-mail]').forEach(function (a) { a.href = 'mailto:' + C.CONTACT_EMAIL; if (!a.closest('footer')) a.textContent = C.CONTACT_EMAIL; });
 
   // --- mobile nav ---

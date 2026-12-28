@@ -604,6 +604,7 @@ body.locked{overflow:hidden}
 .menu-meta .lang{justify-self:start;margin:0 0 6px}
 footer .cols{grid-template-columns:2fr 1fr 1fr 1fr}
 footer .legal{margin-top:26px;color:var(--mute);font-size:13px;max-width:90ch}
+footer .biz{margin-top:12px;font-size:12px;max-width:none;display:flex;flex-wrap:wrap;gap:4px 18px}footer .biz b{font-weight:600;color:var(--text);opacity:.8;margin-right:4px}
 @media (max-width:760px){footer .cols{grid-template-columns:1fr 1fr}footer .cols>div:first-child{grid-column:1/-1}}
 /* v4.4 gear flow */
 .linkish{appearance:none;border:0;background:none;padding:0;color:var(--mute);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline}
