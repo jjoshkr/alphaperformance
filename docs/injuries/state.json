@@ -33147,6 +33147,282 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "stadium:unknown": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "title": "Everton left to rue missed chances in goalless draw against Man City"
+  },
+  "title:evertonlefttoruemissedchancesingoallessdrawagainstmancity": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": "Stadium",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fourmanunitedstarsmisstrainingaheadofsunderlandclash": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "villaliverpool:unknown": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "title": "Aston Villa-Liverpool on Wednesday: 12 players missing"
+  },
+  "title:astonvillaliverpoolonwednesday12playersmissing": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": "Villa-Liverpool",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:injuryravagedhullcitysufferfirsthomepremierleaguedefeattoleedsunited": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brightonclaimpointatspursasmarmoushscoresthenmissessitter": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:xabialonsoconfirmsmarcopalestrainjuryblowaheadofchelseastriptoipswicht": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": "Palestra",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "starfelt:unknown": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "title": "Carl Starfelt out again with a semimembranosus injury at Celta"
+  },
+  "title:carlstarfeltoutagainwithasemimembranosusinjuryatcelta": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": "Carl Starfelt",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "messias:calf": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "title": "Junior Messias out with a calf problem, misses Cagliari"
+  },
+  "title:juniormessiasoutwithacalfproblemmissescagliari": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": "Junior Messias",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalaceandrealmadriddefendersfeatureamongeuropesmostinjuryhitpla": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:coventryvsbrentfordkeithandrewsconfirmsfreshinjuryblowaheadofpremierle": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:dimarziogenoaforwardjuniormessiassuffersmoderatecalfinjuryexpectedoutf": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": "Junior Messias",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "calf",
+    "severity": "severe",
+    "duration_weeks": 8.6,
+    "duration_phrase": "two months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "rudoni:unknown": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "title": "Lampard provides update on Rudoni’s injury ahead of Brentford clash"
+  },
+  "title:lampardprovidesupdateonrudonisinjuryaheadofbrentfordclash": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": "Rudoni",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cancellieritakesheavykneeknockinlaziotrainingdoubtforfiorentinaon2janu": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "knee_other",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:andoniiraolaonliverpoolinjuriesandillnessaverydifficultweek": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:giovaneonlyonsradaroutwithhamstringinjuryuntilfebruary": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ipswichvchelsea2biginjuryupdatesbeforekickoff": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "wirtz:unknown": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "title": "Florian Wirtz injury update ahead of Aston Villa vs Liverpool"
+  },
+  "title:florianwirtzinjuryupdateaheadofastonvillavsliverpool": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": "Florian Wirtz",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ademolalookmanmissesatleticotrainingwithillnessafterninegamesoutwithkn": {
+   "first_seen": "2026-12-29T23:13:18.022999+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
