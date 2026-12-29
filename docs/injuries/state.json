@@ -32811,6 +32811,130 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "lee:unknown": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "title": "Atletico's forward injuries and goal drought put heavier burden on Kang-in Lee"
+  },
+  "title:atleticosforwardinjuriesandgoaldroughtputheavierburdenonkanginlee": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "facts": {
+    "player": "Kang-in Lee",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:noroomforhasterealmadridaddtorodrygoandmilitaoswoesafterinjury": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "lejeune:unknown": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "title": "Florian Lejeune Injury: Uncertain for Atletico clash"
+  },
+  "title:florianlejeuneinjuryuncertainforatleticoclash": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "facts": {
+    "player": "Florian Lejeune",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolcaptainvandijkmissesseventhstraightmatchasgakpopicksupfreshin": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "facts": {
+    "player": "Gakpo",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:staggeringamountofhullcityplayersruledoutofpremierleagueshowdownwithle": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "raises:unknown": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "title": "Jurrien Timber Raises Arsenal Injury Concern After Crystal Palace Draw"
+  },
+  "title:jurrientimberraisesarsenalinjuryconcernaftercrystalpalacedraw": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "facts": {
+    "player": "Raises",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:federicodimarcodoubtfulforsassuoloandlaziogames": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "facts": {
+    "player": "Federico Dimarco",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalsotherstarinjured": {
+   "first_seen": "2026-12-29T06:21:11.476116+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
