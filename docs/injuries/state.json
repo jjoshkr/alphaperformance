@@ -32935,6 +32935,218 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:odsonnedouardbackinlenstrainingafteradductorsurgery": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "groin",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "view:unknown": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "title": "Opposition View: Injury Latest, What To Expect & How Sunderland Will Play vs Man Utd"
+  },
+  "title:oppositionviewinjurylatestwhattoexpecthowsunderlandwillplayvsmanutd": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": "View",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "still:unknown": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "title": "Crystal Palace Injury News: Jean-Philippe Mateta Still Out as Thomas Frank Prepares for Bournemouth"
+  },
+  "title:crystalpalaceinjurynewsjeanphilippematetastilloutasthomasfrankprepares": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": "Mateta Still",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:astonvillainjuryupdatealyssonandlindelflatest": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "palestra:unknown": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "title": "Italy star Palestra out ‘for a few weeks’ with new injury, confirm Chelsea"
+  },
+  "title:italystarpalestraoutforafewweekswithnewinjuryconfirmchelsea": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": "Palestra",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "a few weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chelseamarcopalestrasuffersanotherinjuryoutforafewweeks": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": "Palestra",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "a few weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "yearold:unknown": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "title": "Xabi Alonso Confirms Fresh Chelsea Injury Blow As 21-Year-old Ruled Out For 'A Few Weeks"
+  },
+  "title:xabialonsoconfirmsfreshchelseainjuryblowas21yearoldruledoutforafewweek": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": "Year-old",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "a few weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cunhamartnezmountmanutdinjurylatestvssunderlandpremierleague": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:xabialonsoconfirmsfreshchelseainjuryblowinthreeplayerupdateandjoaopedr": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chelsealatestjoaopedroavoidsseriouskneeinjury": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chelseareceiveupdateonjoaopedrosinjuryafterscansbeforeipswichclashrepo": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:evertoninjurynewsmoyesonmancityabsences": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:whatarebayernmunichsoptionstoreplacetheinjuredharrykanein2027": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:rodrygocalmlyawaitsrealmadridcontractextensiontalksafterinjurysetback": {
+   "first_seen": "2026-12-29T16:59:43.247010+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
