@@ -33511,6 +33511,252 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:barcelonaveteranduoruledoutofcatalanderbyvsespanyol": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lucienagoummissesvillarrealgameafteryellowcardaccumulation": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:dejongandchristensenruledoutofespanyolderby": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": "Christensen",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joopedroinjury3keyreasonschelseashouldresthim": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": "Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romapellegriniandwesleyavailablehermosoindoubt": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bukayosakainjurynewswillarsenalstarplayvsfulham": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": "Bukayo Saka",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": 0.1,
+    "duration_phrase": "a today",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolinjurylatestvandijkgakpobarcolaupdatesbeforeastonvillaclash": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:federicodimarcosidelinedforatleasttwointermatches": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": "Federico Dimarco",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:rabiotoutformonzamilanasamorimstickswithpulisicandcisse": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": "Rabiot",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:exclusivejrmiealiadireonarsenalifeellikerightnowweremissingthatsparkin": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:themanutdandsunderlandteamandinjurynewswithtenruledoutandsixdoubts": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:thenextvandijkthrivingafterbarcaandchelseasetbacks": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "antwi:unknown": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "title": "Strasbourg eye €5m Romania full-back Tony Strata as Genesis Antwi injury cover"
+  },
+  "title:strasbourgeye5mromaniafullbacktonystrataasgenesisantwiinjurycover": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": "Genesis Antwi",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "serious:knee_other": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "title": "Chelsea News Today: Joao Pedro Avoids Serious Knee Injury, Schade Interest and Fofana Apology"
+  },
+  "title:chelseanewstodayjoaopedroavoidsseriouskneeinjuryschadeinterestandfofan": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": "Serious",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kudusgetsnewkneeinjuryastonaliisillfortottenham": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:zarzisvsmarsakickofftimetvchannelformh2hinjuriestunisianligue1": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:aspsgtargetkenanyldzandamaddiallotocoverforinjuredduo": {
+   "first_seen": "2026-12-30T13:49:46.755381+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
