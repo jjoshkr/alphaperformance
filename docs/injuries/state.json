@@ -33423,6 +33423,94 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "passports:unknown": {
+   "first_seen": "2026-12-30T05:28:11.073615+00:00",
+   "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe"
+  },
+  "title:passportsoutforfarkewhyleedsfansaredreamingofeurope": {
+   "first_seen": "2026-12-30T05:28:11.073615+00:00",
+   "facts": {
+    "player": "Passports",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:laziowingerrisksmissingfiorentinamatchaftertraininggroundknock": {
+   "first_seen": "2026-12-30T05:28:11.073615+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:marcusrashfordemergesasbayerntargetafterkaneinjury": {
+   "first_seen": "2026-12-30T05:28:11.073615+00:00",
+   "facts": {
+    "player": "Kane",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crbelouizdadvscsconstantinekickofftimetvchannelformh2hinjuriesalgerian": {
+   "first_seen": "2026-12-30T05:28:11.073615+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:watchlampardrevealslatestonrudoniinjury": {
+   "first_seen": "2026-12-30T05:28:11.073615+00:00",
+   "facts": {
+    "player": "Rudoni",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:chelseaslatestinjuryupdateaheadofipswichmatch": {
+   "first_seen": "2026-12-30T05:28:11.073615+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
