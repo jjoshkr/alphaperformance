@@ -33757,6 +33757,228 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:manunitedaceruledoutforafewweeksasmauriciopochettinoconfirmsinjuryblow": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "a few weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:masonmountruledoutforafewweeksinmanutdinjuryblowasmidfielderissettomis": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": "Mason Mount",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "a few weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "face:unknown": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "title": "Manchester United Face Injury Concerns Before Sunderland Clash"
+  },
+  "title:manchesterunitedfaceinjuryconcernsbeforesunderlandclash": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": "Face",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manutdrockedbynewinjuryblowasstarruledoutforweeksbymauriciopochettino": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mountoutforafewweeksaslatestmanunitedinjuryblowconfirmed": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": "Mount",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joaopedromissesoutonchelseastartatipswichaftercruellytimedinjury": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "jensen:unknown": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "title": "Brentford Face Coventry With Jensen Ruled Out Injured"
+  },
+  "title:brentfordfacecoventrywithjensenruledoutinjured": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": "With Jensen",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fernandesatonesforpenaltymissasmanutdleadsunderlandlive": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolfacegrowinginjuryconcernsaheadofastonvillaclash": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hurzelerconfirmsmalickyalcouyeoutofmanchesterunitedclashwithkneeinjury": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": "Malick Yalcouye",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonaencounterawkwardjoangarciaproblem10daysafterfacialinjury": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": "After Facial",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": 1.4,
+    "duration_phrase": "10 days",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:profilepsgsdsirdoufleetinglyenterstheelitebeforecruelblow": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:osasunagetaitorfernndezbackandhavenoinjuriesleft": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "cunha:unknown": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "title": "Matheus Cunha out of Manchester United vs Sunderland with illness and minor injury"
+  },
+  "title:matheuscunhaoutofmanchesterunitedvssunderlandwithillnessandminorinjury": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": "Matheus Cunha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fcbarcelonareceivesespanyolderbyinjuryupdate": {
+   "first_seen": "2026-12-30T21:06:38.591294+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
