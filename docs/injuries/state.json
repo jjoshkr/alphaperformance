@@ -33979,6 +33979,168 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:forlrouttorinowithoutinjuredberdinicutplayoffgapto4points": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:limpingbradleybarcolahelpedofffieldasliverpoolhandedinjuryworry": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "welbeck:unknown": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "title": "Danny Welbeck injured: Xabi Alonso explains Chelsea absence"
+  },
+  "title:dannywelbeckinjuredxabialonsoexplainschelseaabsence": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": "Danny Welbeck",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "what:unknown": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "title": "What has happened to Mohammed Kudus at Tottenham? The injury, his estimated £150,000 wage and the goals"
+  },
+  "title:whathashappenedtomohammedkudusattottenhamtheinjuryhisestimated150000wa": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": "What",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:danndoyegoesoffinjuredafter17minutesagainstnewcastle": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manchesteruniteddealtfreshinjuryblowasmidfielderruledoutforafewweeks": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "a few weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonastarremainsadoubttofaceespanyol": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:masonmountoutforafewweeksasmanutdinjuryruleshimoutofchelseafacupreunio": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": "Mason Mount",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "a few weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayerneyefourkanereplacementsaskanefacesweeksoutwithankleinjury": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": "Kane",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:aspsgeyewinterforwardafterinjuriesnusatoptargetandyldzlinked": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:adilbourabaamisseslemanslyonwithanankleproblem": {
+   "first_seen": "2026-12-31T05:29:16.622717+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
