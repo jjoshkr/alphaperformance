@@ -28,8 +28,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/insights/ig tools/content_planner/benchmarks.json
-          if git diff --cached --quiet; then echo "No changes"; else
+          for p in docs/insights/ig tools/content_planner/benchmarks.json; do [ -e "$p" ] && git add "$p"; done
+          if git diff --cached --quiet; then echo "No changes (no token yet, or nothing new)"; else
             git commit -m "Instagram insights: $(TZ=Asia/Seoul date +%F)"
             git pull --rebase origin "${GITHUB_REF_NAME}" || true
             git push
