@@ -34487,6 +34487,480 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:endrickfootfracturederailsmilanjanuarymoveasromanoseespessimism": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brightoninjuryupdatelewisdunkoutagainstmanutdashurzelerurgespatiencewi": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Lewis Dunk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "severe:unknown": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Severe injury strikes Endrick and rules him out for Real Madrid for around five months"
+  },
+  "title:severeinjurystrikesendrickandruleshimoutforrealmadridforaroundfivemont": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Severe",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 21.5,
+    "duration_phrase": "five months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "remains:unknown": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Man City Injury Update: Mateo Kovacic Remains Out Ahead of Tottenham Visit"
+  },
+  "title:mancityinjuryupdatemateokovacicremainsoutaheadoftottenhamvisit": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Kovacic Remains",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridforwardendricktoundergoleftfootsurgery": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridconfirmthibautcourtoisanklesprainoutforweeksasluninstepsin": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Thibaut Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "massive:foot": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Massive injury blow for Real Madrid! Endrick ruled out after suffering fractured foot"
+  },
+  "title:massiveinjuryblowforrealmadridendrickruledoutaftersufferingfracturedfo": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Massive",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "endrick:foot": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Endrick Suffers Foot Fracture and Requires Surgery: What Happens to His Potential Real Madrid Exit?"
+  },
+  "title:endricksuffersfootfractureandrequiressurgerywhathappenstohispotentialr": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:thibautcourtoisinjuryblowhowlongrealmadridsno1willbeoutandwhostepsup": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Thibaut Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:twistoffateendrickwantedtoleaverealmadridbeforeseriousinjury": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridsuffermajorinjuryblowasendrickfacesfourmonthsonsidelines": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 17.2,
+    "duration_phrase": "four months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalaceinjuryupdatejeanphilippematetaremainsoutasfranksinjurylis": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Mateta Remains",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romanomorettoendrickinjurypessimismcomplicatesmilansattackplans": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "belgian:unknown": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Will Thibaut Courtois Play Against Getafe? Real Madrid Confirm Belgian Goalkeeper's Injury"
+  },
+  "title:willthibautcourtoisplayagainstgetaferealmadridconfirmbelgiangoalkeeper": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Belgian",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "eddahchouri:unknown": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Zakaria Eddahchouri ruled out of Celta Vigo derby after fresh Deportivo injury"
+  },
+  "title:zakariaeddahchouriruledoutofceltavigoderbyafterfreshdeportivoinjury": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Zakaria Eddahchouri",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:tottenhaminjuryupdatemohammedkudusandsandrotonaliexpectedbackformanche": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridgoalkeepercourtoissuffersankleinjury": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "provides:unknown": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "PSG Star Khvicha Kvaratskhelia Provides Major Injury Recovery Update"
+  },
+  "title:psgstarkhvichakvaratskheliaprovidesmajorinjuryrecoveryupdate": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Provides",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "barcola:unknown": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Bradley Barcola injury update: Liverpool receive positive news ahead of Coventry clash"
+  },
+  "title:bradleybarcolainjuryupdateliverpoolreceivepositivenewsaheadofcoventryc": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Bradley Barcola",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:seriearound17napolimissingsevenplayersincludingdebruyneandmeret": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "hollerbach:achilles": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Mainz confirm Benedict Hollerbach is out for the season after second Achilles injury"
+  },
+  "title:mainzconfirmbenedicthollerbachisoutfortheseasonaftersecondachillesinju": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Benedict Hollerbach",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "achilles",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:hugoekitikespottedbackontrainingpitchwithmohamedsalahinmajorinjuryupda": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bayernskanewinsballondorthensuffersankleligamenttearasclubendsyearfour": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "ankle",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:manutdinjuryupdatemasonmountoutforafewweeksaspochettinosinjuryproblems": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Mount",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "a few weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:harrykaneoutformonthsankleinjuryhitsbayern": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Harry Kane",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "ankle",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lamineyamalwinslaligamvpat19afterdubairecoveryfromthighinjury": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "quad",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "svilar:unknown": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "title": "Roma Set to Extend Gollini's Contract Until June 2029 After Svilar Injury Cover"
+  },
+  "title:romasettoextendgolliniscontractuntiljune2029aftersvilarinjurycover": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "After Svilar",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brentfordsseppvandenberginjuryrecoverywasmentallyarollercoaster": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joaopedroinjuryupdateaheadofchelseavsnewcastle": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": "Joao Pedro",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:capelloonlyinjuriescanstoplaziowatchoutforitalianteamsincups": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mykneeisgoodpsgwingerkvaratskheliaoffersencouraginginjuryupdate": {
+   "first_seen": "2026-12-31T21:14:29.528286+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
