@@ -34141,6 +34141,352 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "welbeck:knee_other": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "title": "Chelsea Injury Update: Danny Welbeck Picks Up Injury as Reece James Progresses After Knee Surgery"
+  },
+  "title:chelseainjuryupdatedannywelbeckpicksupinjuryasreecejamesprogressesafte": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Danny Welbeck",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "courtois:unknown": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "title": "Thibaut Courtois injury scare interrupts Real Madrid training"
+  },
+  "title:thibautcourtoisinjuryscareinterruptsrealmadridtraining": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Thibaut Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "hollerbach:unknown": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "title": "Benedict Hollerbach injured again as Mainz lose striker"
+  },
+  "title:benedicthollerbachinjuredagainasmainzlosestriker": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Benedict Hollerbach",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "hill:unknown": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "title": "Marco Rose provides James Hill injury update ahead of Bournemouth vs Aston Villa clash"
+  },
+  "title:marcoroseprovidesjameshillinjuryupdateaheadofbournemouthvsastonvillacl": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "James Hill",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "courtois:ankle": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "title": "Real Madrid confirm Courtois ankle injury"
+  },
+  "title:realmadridconfirmcourtoisankleinjury": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialrealmadridconfirmthibautcourtoisinjurycouldbeoutforonemonth": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Thibaut Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 4.3,
+    "duration_phrase": "one month",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:laligarealmadridsuffermajorinjuryaheadofgetafeclash": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridconfirmcourtoisanklesprainaftertraininginjury": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridsuperstarsuffersankleinjuryintrainingsettomiss3weeksreports": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "3 weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:jameshillinjuryupdateisthebournemouthdefenderavailabletofaceastonvilla": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "zakaria:muscle_general": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "title": "Zakaria out vs Celta with muscle injury at Deportivo"
+  },
+  "title:zakariaoutvsceltawithmuscleinjuryatdeportivo": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Zakaria",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:endrickmissestrainingwithaknockandstillonlythinksofmilan": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridsthibautcourtoisexpectedtomissaroundthreeweeksduetoankleinju": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:justinrealmadridsuperstaroutforthreeweeksafterankleinjuryintraining": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridgoalkeepercourtoissuffersankleinjuryduringtraining": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridduomissfestivetrainingsessionthroughinjury": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bigblowforrealmadridasthibautcourtoissuffersankleinjuryaheadofcruciall": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": "Thibaut Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bukayosakainjuryupdateaheadofarsenalvsipswichtownclash": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:frenchmediaendrickmissestrainingwithaknockasmilanmonitorinjury": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kudustonaliandtosintottenhaminjuryupdateaheadofmancityclash": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:alonsogiveschelseainjuryreportasbluesfield18yearoldsensationinemphatic": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:khvichakvaratskheliainformedparissaintgermainabouttheconditionofhisinj": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:eplmanutdsufferfreshinjuryblowaheadofbrightonclash": {
+   "first_seen": "2026-12-31T14:00:44.528147+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
