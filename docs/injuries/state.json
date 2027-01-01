@@ -34961,6 +34961,196 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:realmadridhitbydoubleinjuryblowthibautcourtoisoutwithanklesprainendric": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": "Thibaut Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:romanoendrickinjurydoesnotforcemastantuonobacktorealmadridnapolistilla": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:musialasidelinedagainasillnessandhighwagecontractsparkturmoilatbayern": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": "Musiala",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:tmwinterstillplanalhanolurenewaldespite50dayinjurylayoff": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 7.1,
+    "duration_phrase": "50-day",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridstarcouldmiss5monthsthroughinjury": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": 21.5,
+    "duration_phrase": "5 months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "marcolino:ankle": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "title": "Rennes' Do Marcolino out vs Troyes with ankle injury as Regragui hints at 'pleasant surprise'"
+  },
+  "title:rennesdomarcolinooutvstroyeswithankleinjuryasregraguihintsatpleasantsu": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": "Marcolino",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:endrickinjuryforcesmilantoreallocate70mastresoldikalimuendoleadstriker": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "from:unknown": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "title": "From injury struggles to Barcelona regular: Dani Olmo's 2026 resurgence"
+  },
+  "title:frominjurystrugglestobarcelonaregulardaniolmos2026resurgence": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": "From",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridgoalkeeperthibautcourtoisexpectedtomissthreeweekswithanklein": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridsendrickfracturesfootintrainingandfacesthreetofivemonthsout": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": 21.5,
+    "duration_phrase": "five months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridsendrickfacingsurgeryafterfootinjury": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalhistoryarsenewengerturnstotheinjuredkimkallstromondeadlineday": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:endricksmetatarsalinjuryendsseasonandcollapses70mmilanmove": {
+   "first_seen": "2027-01-01T05:50:32.693185+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "foot",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
