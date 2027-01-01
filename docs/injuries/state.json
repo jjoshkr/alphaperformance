@@ -35151,6 +35151,500 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:frenkiedejongoutforbarasderbyvsespanyolwithcalfinjury": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Jong",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cunhadeligtekomauriciopochettinoslatestinjuryupdatesvsbrightonpremierl": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolhandedvirgilvandijkinjuryupdateaheadofpremierleagueclashagain": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Virgil van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lfcinjuryupdatenewsonbarcolagakpomunozvandijkandmore": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Barcola",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ipswichsufferanotherinjurysetbackjustdaysbeforefacingarsenal": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:dannynamasofaceslongabsencewithauxerreankleinjury": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Danny Namaso",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "rovella:unknown": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "title": "Gattuso confirms Rovella will miss the Fiorentina game"
+  },
+  "title:gattusoconfirmsrovellawillmissthefiorentinagame": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Rovella",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mandragora:unknown": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "title": "Mandragora out for Torino-Venezia, Bragança in line"
+  },
+  "title:mandragoraoutfortorinoveneziabraganainline": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Mandragora",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:couldamaddiallojoinacmilanafterendrickinjury": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:kvaratskheliainjuredaspsgprepareapayriseandnewdeal": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:sportericgarcasurprisinglymissesbarcelonatrainingderbydoubt": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fullhullcityinjuryroundupaheadofpremierleagueclashatsunderland": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Full Hull",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:newsulihoenessdismissesbayerncrisistalkasheaddressesinjuryconcernsandj": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:rasmusnicolaisenstillouttoulousedefendermissesangersgame": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:joangarciasmaskindoubtasbaraprepareforespanyolderby": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:fiveplayerscouldmissarsenalvsipswichasteamleadersuffersnightmareblow": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:januarymovetomilanruledoutasendricksuffersseriousinjuryintraining": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:frenkiedejongmissestrainingandissettositoutbarcelonasespanyolderby": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:milancouldswitchjanuaryfocustoamadafterendricksseriousinjuryreports": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadriddealthugenewyearblowasthibautcourtoissuffersankleinjuryafter": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Thibaut Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "potential:unknown": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "title": "Real Madrid Handed More Potential Injury Concerns to Deal With"
+  },
+  "title:realmadridhandedmorepotentialinjuryconcernstodealwith": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "More Potential",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolinjurylatestbradleybarcolavirgilvandijkandmore": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mourinhosendsmessageofconfidencetorealmadridgoalkeeperaftercourtoisinj": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "chase:unknown": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "title": "Big Injury Force Causes Milan to Abandon Endrick Chase"
+  },
+  "title:biginjuryforcecausesmilantoabandonendrickchase": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Endrick Chase",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridstart2027withoutcourtoisandendrickaftertraininggroundinjurie": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cardinaletargetsserieaandeuropaleagueasmilanplanwintermoveforinjuredgi": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "samba:muscle_general": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "title": "Samba out with muscle injury as Lemaître set for first Rennes start against Le Mans"
+  },
+  "title:sambaoutwithmuscleinjuryaslematresetforfirstrennesstartagainstlemans": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Samba",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "muscle_general",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridgoalkeeperthibautcourtoissuffersankleinjuryduringtrainingthe": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Thibaut Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "davis:unknown": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "title": "Udinese eye Nzola as first of four Zanetti signings after Davis injury blow"
+  },
+  "title:udineseeyenzolaasfirstoffourzanettisigningsafterdavisinjuryblow": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Davis",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridscourtoisoutthreeweekswithankleinjuryasclubfaceslunindecisio": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pulisicmilanmustbeatmonzaforinjuredgila": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "sessegnon:unknown": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "title": "Fulham injury news: Alvaro Arbeloa issues Ryan Sessegnon, Josh King, Oscar Bobb updates before Nottingham Forest trip"
+  },
+  "title:fulhaminjurynewsalvaroarbeloaissuesryansessegnonjoshkingoscarbobbupdat": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Ryan Sessegnon",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "oyono:ankle": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "title": "Ankle injury rules Anthony Oyono out of Roma clash"
+  },
+  "title:ankleinjuryrulesanthonyoyonooutofromaclash": {
+   "first_seen": "2027-01-01T14:40:45.562921+00:00",
+   "facts": {
+    "player": "Anthony Oyono",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
