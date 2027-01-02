@@ -36233,6 +36233,390 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:trentalexanderarnoldsuffersinjurysetbackasrealmadridnightmarecontinues": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridconfirmcalfinjuryfortrentalexanderarnold": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "gurtner:unknown": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "title": "Didier Digard: Gurtner out, Cuisance doubtful for PSG clash"
+  },
+  "title:didierdigardgurtneroutcuisancedoubtfulforpsgclash": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Gurtner",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:bukayosakainjuryupdateasarsenalstarsspottedaheadofipswichgame": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Bukayo Saka",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridstrentalexanderarnoldruledoutforthreeweekswithinjury": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mourinhobacksrealmadridssquaddespiteinjuriesandrulesoutjanuarybusiness": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:endricks70macmilandreamshatteredhowgoodistheinjuredrealmadridjeweljose": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:villarrealvssevillakickofftimetvchannelformh2hinjurieslaliga": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "ruibal:ankle": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "title": "Aitor Ruibal doubtful for Real Betis vs Alavés after ankle problem; Antony and Dani Ceballos out"
+  },
+  "title:aitorruibaldoubtfulforrealbetisvsalavsafterankleproblemantonyanddanice": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Aitor Ruibal",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:endrickfootfractureforcesmilantoturntodialloaspsgtargetyildizandgattus": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:willbukayosakaplayagainstipswichlatestinjurynewsforarsenalwinger": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:featurewhymarkmckenziesexitcouldbeakillerblowfortoulouse": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridoffered50mratedmanchesterunitedwingerafterendricksinjuryrepo": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridstrentalexanderarnoldoutforthreeweekswithinjuryjosemourinhot": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridnotplanningtorecall19yearoldloaneedespiteendrickinjuryromano": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:levantevsvalenciakickofftimetvchannelformh2hinjurieslaliga": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridlosetrentalexanderarnoldanddeanhuijsenforgetafesixoutinjured": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridnotlookingfornewwintersigningdespiterecentinjuries": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:vandijksettomissseventhstraightgameaskneeinjurykeepsliverpoolcaptainou": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realsociedadvsosasunakickofftimetvchannelformh2hinjurieslaliga": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "mendy:hamstring": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "title": "Hull City's Nobel Mendy out up to four weeks after hamstring injury vs Liverpool"
+  },
+  "title:hullcitysnobelmendyoutuptofourweeksafterhamstringinjuryvsliverpool": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Nobel Mendy",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "moderate",
+    "duration_weeks": 4,
+    "duration_phrase": "four weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:endrickoutformonthsasmilanturntoamaddiallo": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:virgilvandijksinjuryexplainedeverythingweknowaboutwhyliverpoolstarismi": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Virgil van Dijk",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "time:unknown": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "title": "Le Mans vs Lyon Kick-off Time, TV Channel, Form, H2H & Injuries | Ligue 1"
+  },
+  "title:lemansvslyonkickofftimetvchannelformh2hinjuriesligue1": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Kick-off Time",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arbeloagivesinjurynewsonthreeplayers": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "set:knee_other": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "title": "Liverpool Captain Virgil Van Dijk Set To Miss Coventry Clash As Knee Injury Rules Him Out For Seventh Straight"
+  },
+  "title:liverpoolcaptainvirgilvandijksettomisscoventryclashaskneeinjuryruleshi": {
+   "first_seen": "2027-01-02T13:13:55.452123+00:00",
+   "facts": {
+    "player": "Dijk Set",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
