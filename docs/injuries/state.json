@@ -36617,6 +36617,516 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:romastarwesleyinhospitalfortestsafternastyknocktohead": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "jacquet:unknown": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "title": "Liverpool defender Jeremy Jacquet injured and could be out for 'weeks'"
+  },
+  "title:liverpooldefenderjeremyjacquetinjuredandcouldbeoutforweeks": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Jeremy Jacquet",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "reitz:unknown": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "title": "RB Leipzig update: Reitz suffers injury blow, Gruda misses team training"
+  },
+  "title:rbleipzigupdatereitzsuffersinjuryblowgrudamissesteamtraining": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Reitz",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:jeremyjacquetinjuryupdate": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Jeremy Jacquet",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:jeremyjacquethamstringinjuryliverpooldefenderoutforweeks": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolsjeremyjacquetfacingweeksoutwithhamstringinjuryandoniiraolasa": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "reitz:knee_other": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "title": "Rocco Reitz Faces Long Absence at RB Leipzig With Knee Injury"
+  },
+  "title:roccoreitzfaceslongabsenceatrbleipzigwithkneeinjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Rocco Reitz",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:thesunliverpooldefenderjacquetforcedoffwithsuspectedhamstringinjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolsufferfreshinjuryblowasjacquetlimpsoffagainstcoventry": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Jacquet",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpoolvscoventryhighlightspremierleaguemacallisterscoresinjurytimew": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:liverpooldealtmajorinjuryblowasjeremyjacquetforcedoffvscoventry": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridvsgetafecourtoisoutwithankleinjuryasmourinhossidechasebarcel": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Courtois",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "ankle",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialleipzigmidfielderroccoreitzsuffersleftkneecapsuleinjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Rocco Reitz",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:acmilanwontgiveuponendrickplansanothermovedespitehisinjuryandjosmourin": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:roccoreitzoutforrbleipzigwithkneecapsuleinjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Rocco Reitz",
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "knee_other",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:acmilanrefusetogiveuponendrickdespiteinjuryreports": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "alexanderarnold:calf": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "title": "Real Madrid's Trent Alexander-Arnold to miss three weeks due to calf injury"
+  },
+  "title:realmadridstrentalexanderarnoldtomissthreeweeksduetocalfinjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalstarruledoutwithinjuryasmikelartetaclearsupsquadmystery": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mourinhohitsoutafterendrickinjuryandmilanlinksnowstoptalkingabouthisde": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:arsenalissuemyleslewisskellyandpierohincapieinjuryupdate": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:intersufferfreshinjuryblowsasjohnstonesandjosepmartinezmisssassuolocla": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:gdsmilanstillplansummermoveforendrickdespiteseasonendinginjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mourinhonamesrealmadridsquadforgetafederbywithsixinjuredoutandcesterop": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridbackupstarsetforninematchauditionasinjurychangesmourinhospla": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:withbigplayersmissingcanceltichaltinformrangers": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:realmadridsalexanderarnoldsufferscalfinjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:trentalexanderarnoldinjuryrealmadridconfirmdiagnosis": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:mourinhotrentalexanderarnoldoutthreeweeksleastimportantofrealmadridsth": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:barcelonagetlamineyamalbackfromhamstringinjuryforespanyollaligaderby": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "hamstring",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:lillebossdavideancelottihamzaigamaneandtanguynianzoubackfrominjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialrealmadridconfirmtrentalexanderarnoldinjuryasplayerfacesthreew": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 3,
+    "duration_phrase": "three weeks",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:officialrealmadridconfirmtrentalexanderarnoldsoleusinjury": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Trent Alexander-Arnold",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "calf",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:psghavenonewinjuriesaheadofrclensclashreports": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "marcolino:unknown": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "title": "Walid Regragui begins Rennes reign at Troyes with Samba, Merlin and Do Marcolino out injured"
+  },
+  "title:walidregraguibeginsrennesreignattroyeswithsambamerlinanddomarcolinoout": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": "Marcolino",
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:koulierakisstartsforromaashermosomissesfrosinoneclashafterthreestraigh": {
+   "first_seen": "2027-01-02T19:54:31.310077+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
