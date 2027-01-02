@@ -35993,6 +35993,246 @@
     "summary_en": null,
     "extractor": "rules"
    }
+  },
+  "title:thesunderlandandhullcityteamandinjurynewswithtwelveruledoutandfivedoub": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:crystalpalaceinjurylatestfrankupdateonfiveplayers": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:brightonvsmanutdinjurynews2midfieldersruledout": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:stadebrestois29vsmarseillekickofftimetvchannelformh2hinjuriesligue1": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Ligue 1",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pochettinosayscunhabackinseparatetrainingasmanunitedmonitorfourinjurie": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "littler:unknown": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "title": "Littler reveals doubts over Premier League Darts participation"
+  },
+  "title:littlerrevealsdoubtsoverpremierleaguedartsparticipation": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": "Luke Littler",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "minor",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "reds:unknown": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "title": "Liverpool vs Coventry injury news – 3 Reds ruled out"
+  },
+  "title:liverpoolvscoventryinjurynews3redsruledout": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": "Reds",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:cagliaricoachpisacanekevincarlosisrecoveringfrominjurybuthasntmetexpec": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:frosinonelevelwithjuventuson27pointsfaceromaattheolimpicoonsaturday": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "replace:unknown": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "title": "‘The Club Will Hope’—Real Madrid’s Unorthodox Plan to Replace Injured Endrick"
+  },
+  "title:theclubwillhoperealmadridsunorthodoxplantoreplaceinjuredendrick": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": "Replace",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "livramento:unknown": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "title": "Newcastle United concerning five-word Tino Livramento injury update after defender ruled out for a month"
+  },
+  "title:newcastleunitedconcerningfivewordtinolivramentoinjuryupdateafterdefend": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": "Tino Livramento",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "moderate",
+    "duration_weeks": 4.3,
+    "duration_phrase": "a month",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:pochettinogivesinjuryupdateoncunhamountandothers": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": "Cunha",
+    "club": null,
+    "league": "Premier League",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:outformonthsrealmadridsendrickforcedtoshelvehopesofamove": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "La Liga",
+    "body_part": "unknown",
+    "severity": "severe",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:endricksuffersfootfracturerealmadridcouldusehissquadslotifheisoutoverf": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": "Endrick",
+    "club": null,
+    "league": "La Liga",
+    "body_part": "foot",
+    "severity": "severe",
+    "duration_weeks": 17.2,
+    "duration_phrase": "four months",
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:ulihoenessdismissesbayerncrisistalkasheaddressesinjuryconcernsandjanua": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Bundesliga",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
+  },
+  "title:capellosaysonlyinjuriescanstoplaziowhoare16unbeatenand13winsfrom16": {
+   "first_seen": "2027-01-02T05:16:58.284803+00:00",
+   "facts": {
+    "player": null,
+    "club": null,
+    "league": "Serie A",
+    "body_part": "unknown",
+    "severity": "unknown",
+    "duration_weeks": null,
+    "duration_phrase": null,
+    "summary_en": null,
+    "extractor": "rules"
+   }
   }
  },
  "alerts_started": "2026-11-06T02:10:19.141584+00:00",
